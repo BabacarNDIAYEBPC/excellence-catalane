@@ -634,6 +634,334 @@ export const POSTS: Post[] = [
       { q: "Quel est le ratio le plus important ?", a: "Aucun en isolation. Mais en cas de course contre la montre, le ratio Endettement net / EBITDA donne souvent l'image la plus parlante de la santé financière." },
     ],
   },
+
+  {
+    slug: "cours-maths-seconde-perpignan",
+    title: "Maths en seconde à Perpignan : comment ne pas décrocher en début de lycée",
+    description:
+      "La seconde est souvent l'année où les bases en maths s'effondrent. Guide complet pour réussir en maths en seconde à Perpignan : programmes, pièges, méthode.",
+    date: "2026-05-15",
+    category: "Mathématiques",
+    readingMinutes: 7,
+    cover: "/images/hero-photo.jpg",
+    intro:
+      "La seconde générale est une rupture. Le rythme change, le niveau monte, et les lacunes accumulées depuis la 4ème remontent toutes en même temps. À Perpignan, je vois chaque rentrée le même scénario : des élèves brillants au brevet qui se retrouvent en grande difficulté dès octobre. Voici comment éviter ça — et comment s'en sortir quand c'est déjà arrivé.",
+    body: (
+      <>
+        <P>La classe de seconde concentre en un an des notions qui préparent à un choix décisif : la spécialité maths en première. Mal abordée, elle ferme des portes. Bien travaillée, elle ouvre la voie aux spécialités les plus valorisées au bac.</P>
+
+        <H2>1. Ce qui change vraiment entre la 3ème et la seconde</H2>
+        <P>Au collège, les maths sont découpées en chapitres bien délimités, avec des exercices qui ressemblent beaucoup au cours. En seconde, trois choses changent :</P>
+        <UL>
+          <LI><strong>La vitesse.</strong> On avance deux fois plus vite qu'au collège. Un chapitre mal compris n'est pas revu — on passe au suivant.</LI>
+          <LI><strong>L'abstraction.</strong> Les fonctions, les vecteurs, les probabilités demandent un niveau de raisonnement qui n'était pas attendu en 3ème.</LI>
+          <LI><strong>L'autonomie.</strong> Les professeurs font moins de "hold-on" — ils attendent que l'élève pose les bonnes questions.</LI>
+        </UL>
+        <P>Ce n'est pas un problème d'intelligence. C'est un problème d'adaptation — et elle peut se faire avec méthode.</P>
+
+        <H2>2. Les chapitres qui font tomber les élèves perpignanais</H2>
+        <P>Dans les lycées de Perpignan — Arago, François Arago, Aristide Maillol, Pablo Picasso, Notre-Dame de Bon-Secours — les mêmes chapitres créent les mêmes blocages :</P>
+        <UL>
+          <LI><strong>Les fonctions et la notion de variation.</strong> Comprendre qu'une fonction peut être croissante sur un intervalle et décroissante sur un autre demande un effort conceptuel rarement préparé en 3ème.</LI>
+          <LI><strong>Les équations et inéquations du second degré.</strong> Le discriminant est su, mais son interprétation reste floue.</LI>
+          <LI><strong>Les vecteurs et la géométrie repérée.</strong> Le passage du repère à la droite, à la distance, au vecteur directeur déstabilise la majorité des élèves.</LI>
+          <LI><strong>Les probabilités conditionnelles.</strong> La notion d'indépendance et les arbres à deux étages sont sous-estimés par beaucoup d'élèves avant les devoirs.</LI>
+        </UL>
+
+        <H2>3. Faut-il choisir la spé maths en première ?</H2>
+        <P>C'est la question que beaucoup de parents me posent en fin de seconde. Ma réponse est nuancée :</P>
+        <P><strong>Prenez la spé maths si :</strong> votre enfant est à l'aise sur les fonctions et les raisonnements logiques, même sans être le premier de la classe. La spé maths ouvre des portes (prépa, école d'ingénieurs, école de commerce par la voie scientifique) qui valent souvent l'effort.</P>
+        <P><strong>Évitez-la si :</strong> votre enfant est à 7 de moyenne en seconde avec des blocages profonds sur les bases. Prendre la spé pour "voir" sans travail sérieux mène souvent à un abandon en première qui complique le dossier Parcoursup.</P>
+        <P>Dans le doute, une ou deux séances de diagnostic avec un prof particulier permettent de répondre à cette question de façon claire et honnête.</P>
+
+        <H2>4. La méthode pour redresser la barre en cours d'année</H2>
+        <P>Si la moyenne chute sous 10 dès le premier trimestre à Perpignan, voici l'approche que j'applique :</P>
+        <UL>
+          <LI><strong>Semaine 1 :</strong> diagnostic sur un devoir récent. Identifier les trois chapitres les plus défaillants.</LI>
+          <LI><strong>Semaines 2-5 :</strong> reprise ciblée de ces trois chapitres, en partant des bases du collège si nécessaire.</LI>
+          <LI><strong>Semaines 6-10 :</strong> travail sur les chapitres en cours, aligné sur le programme de la classe.</LI>
+          <LI><strong>À partir de janvier :</strong> introduction progressive des annales et des exercices type DS.</LI>
+        </UL>
+        <P>Dans 80 % des cas, une heure de soutien hebdomadaire bien ciblée suffit à remonter de 3 à 5 points de moyenne entre le premier et le troisième trimestre.</P>
+
+        <Q>"En septembre, ma fille était à 8 en maths en seconde. Elle trouvait ça incompréhensible — elle avait eu 14 au brevet. En mars, elle était à 13 et a pris la spé maths en première sans hésiter." — Parent d'une élève au lycée François Arago</Q>
+
+        <H2>Conclusion</H2>
+        <P>La seconde n'est pas une fatalité. C'est une transition qui se gère — à condition de ne pas attendre le deuxième semestre pour réagir. Si les premières notes sont décevantes, le plus efficace reste de poser un diagnostic rapide et de corriger le tir sans tarder. La première rencontre est offerte.</P>
+      </>
+    ),
+    faq: [
+      { q: "À quel moment s'inquiéter en seconde ?", a: "Dès la fin octobre, si la moyenne du premier devoir est sous 10 et que l'élève ne comprend pas ses erreurs. Ne pas attendre le bulletin de novembre." },
+      { q: "Mon enfant a eu 15 au brevet mais galère en seconde, c'est normal ?", a: "Oui, très fréquent. Le brevet et la seconde n'évaluent pas les mêmes compétences. La rupture pédagogique est réelle — elle se gère, mais il faut l'anticiper." },
+      { q: "Faut-il prendre maths expertes si on choisit la spé maths ?", a: "Pas automatiquement. Maths expertes (+3h/semaine) est utile pour viser prépa ou certaines filières sélectives. Pour la majorité des élèves, la spé maths seule est suffisante." },
+      { q: "Cours à domicile ou déplacement ?", a: "Je me déplace à domicile dans tout Perpignan et les communes du 66. Pour les élèves plus éloignés, la visio fonctionne très bien." },
+    ],
+  },
+
+  {
+    slug: "soutien-maths-premiere-terminale-perpignan",
+    title: "Spé maths en première et terminale à Perpignan : garder le cap jusqu'au bac",
+    description:
+      "Programme, méthode et organisation pour réussir la spécialité maths en première et terminale à Perpignan. Conseils d'un prof particulier local avec 10 ans d'expérience.",
+    date: "2026-04-28",
+    category: "Mathématiques",
+    readingMinutes: 8,
+    cover: "/images/hero-photo.jpg",
+    intro:
+      "La spécialité maths est l'une des plus choisies dans les lycées de Perpignan — et l'une des plus exigeantes. Entre la première et la terminale, le programme double en difficulté. Voici comment la travailler efficacement pour arriver serein au bac.",
+    body: (
+      <>
+        <P>Chaque année, je suis des élèves de première et de terminale spé maths dans les lycées perpignanais. Le constat est toujours le même : les élèves qui réussissent ne sont pas nécessairement ceux qui travaillent le plus — ce sont ceux qui travaillent le mieux. La méthode compte plus que le volume.</P>
+
+        <H2>1. Ce que couvre le programme de première spé maths</H2>
+        <P>La première est dense. Les chapitres fondamentaux :</P>
+        <UL>
+          <LI><strong>Suites numériques</strong> — suites arithmétiques, géométriques, raisonnement par récurrence. Premier chapitre de l'année, souvent bâclé, pourtant incontournable au bac.</LI>
+          <LI><strong>Dérivation et applications</strong> — dérivée des fonctions de référence, opérations sur les dérivées, variations, extrema. La base de tout ce qui suit.</LI>
+          <LI><strong>Second degré</strong> — résolution, signe de trinôme, applications en physique et en optimisation.</LI>
+          <LI><strong>Probabilités conditionnelles</strong> — formule des probabilités totales, indépendance, simulation.</LI>
+          <LI><strong>Produit scalaire</strong> — définitions, propriétés, applications géométriques.</LI>
+          <LI><strong>Fonctions trigonométriques</strong> — cosinus, sinus, cercle trigonométrique, équations.</LI>
+        </UL>
+
+        <H2>2. La transition vers la terminale : ce qui change</H2>
+        <P>En terminale, le programme suppose que tout ce qui précède est acquis. C'est rarement le cas — et c'est le premier problème à régler dès septembre.</P>
+        <P>Les chapitres de terminale les plus exigeants :</P>
+        <UL>
+          <LI><strong>Limites et continuité</strong> — notion de limite, formes indéterminées, comparaison de fonctions. Très abstrait pour beaucoup d'élèves.</LI>
+          <LI><strong>Dérivation avancée, intégration</strong> — primitives, calcul d'aire, intégrale de référence. L'intégration est souvent le chapitre le plus redouté.</LI>
+          <LI><strong>Fonction exponentielle et logarithme</strong> — propriétés, équations, inéquations, croissance comparée.</LI>
+          <LI><strong>Géométrie dans l'espace</strong> — vecteurs 3D, droites et plans, distances. Les exercices combinent plusieurs notions, ce qui déroute.</LI>
+          <LI><strong>Probabilités — lois continues</strong> — loi normale, loi exponentielle, intervalles de fluctuation.</LI>
+        </UL>
+
+        <H2>3. L'organisation qui marche sur deux ans</H2>
+        <P>Voici le rythme que j'applique avec mes élèves perpignanais :</P>
+        <UL>
+          <LI><strong>En première</strong> : une séance d'1h par semaine en suivi régulier, deux en période de DS. Objectif : ne jamais laisser un chapitre incompris plus de deux semaines.</LI>
+          <LI><strong>Été entre la première et la terminale</strong> : deux ou trois séances de consolidation sur les chapitres les plus fragiles. Un été bien ciblé vaut un trimestre de rattrappage.</LI>
+          <LI><strong>En terminale (sept. à mars)</strong> : suivi hebdomadaire, introduction progressive des annales à partir de janvier.</LI>
+          <LI><strong>Avril-mai</strong> : annales en conditions réelles, correction en direct, travail sur la gestion du temps.</LI>
+        </UL>
+
+        <H2>4. Les erreurs qui coûtent des points au bac</H2>
+        <UL>
+          <LI><strong>Sauter les justifications.</strong> Le bac maths note la rédaction. Une bonne réponse sans justification perd des points.</LI>
+          <LI><strong>Abandonner un exercice dès la question 2.</strong> Les sous-questions d'un exercice sont souvent indépendantes — il faut toujours lire la suite.</LI>
+          <LI><strong>Négliger les probabilités.</strong> Le chapitre probabilités représente souvent 25 à 30 % de la note finale. C'est là que se joue la mention.</LI>
+          <LI><strong>Oublier les hypothèses.</strong> Théorème des valeurs intermédiaires, théorème de Rolle — invoquer un théorème sans ses hypothèses, c'est perdre le point.</LI>
+        </UL>
+
+        <Q>"J'ai accompagné un élève du lycée Aristide Maillol qui était à 9 en première. En terminale, il a eu 17 au bac de spé maths. La différence ? Il a appris à rédiger ses démonstrations et a fait une annale par semaine à partir de janvier." — Témoignage d'un suivi sur deux ans</Q>
+
+        <H2>Conclusion</H2>
+        <P>La spé maths se gagne sur deux ans, pas dans les trois dernières semaines. Si votre enfant est en première ou en terminale à Perpignan et que les résultats ne correspondent pas à son potentiel, n'hésitez pas à m'appeler. La première séance de 30 minutes est offerte.</P>
+      </>
+    ),
+    faq: [
+      { q: "À partir de quel niveau prendre un soutien en spé maths ?", a: "Dès que la moyenne est sous 12 et que l'élève ne comprend pas ses erreurs en devoir. Sous 10, c'est urgent." },
+      { q: "Peut-on rattraper une première année faible en terminale ?", a: "Oui, mais ça demande un travail ciblé dès juillet. J'ai vu des rattrapages spectaculaires — à condition de ne pas attendre octobre." },
+      { q: "Comment se prépare le grand oral en maths ?", a: "Choix d'une question (liée au programme + curiosité personnelle), structure de la présentation de 10 minutes, anticipation des questions du jury. Je prépare cet oral avec mes élèves à partir de février." },
+      { q: "Cours individuels ou en groupe ?", a: "Exclusivement individuels. Les besoins en spé maths sont trop spécifiques pour qu'un cours collectif soit réellement efficace." },
+    ],
+  },
+
+  {
+    slug: "cours-maths-college-perpignan",
+    title: "Soutien en maths au collège à Perpignan : intervenir tôt pour éviter le décrochage",
+    description:
+      "Quand et comment prendre un prof particulier en maths au collège à Perpignan ? De la 6ème à la 3ème, méthode et conseils pour éviter que les lacunes s'accumulent.",
+    date: "2026-04-14",
+    category: "Mathématiques",
+    readingMinutes: 6,
+    cover: "/images/hero-photo.jpg",
+    intro:
+      "Les lacunes en maths au collège ne disparaissent pas — elles s'accumulent. Un blocage en 5ème sur les fractions devient une catastrophe en 3ème sur les équations. À Perpignan, j'interviens régulièrement dès la 6ème pour éviter que ces lacunes s'installent. Voici quand agir et comment.",
+    body: (
+      <>
+        <P>Dans les collèges de Perpignan — Jean Moulin, Pons, La Garrigole, Joseph Sébastien Pons à Toulouges, les collèges de Cabestany ou de Saint-Estève — le décrochage en maths suit toujours le même chemin : une notion mal comprise, jamais totalement résolue, qui devient le point aveugle sur lequel tous les chapitres suivants vont buter.</P>
+
+        <H2>1. Les points de rupture par niveau</H2>
+        <H3>6ème — La transition primaire/collège</H3>
+        <P>Les fractions et les nombres décimaux sont les premiers pièges. Un élève qui n'a pas automatisé les opérations sur les fractions en 6ème va souffrir en 5ème sur les nombres relatifs et en 4ème sur les équations.</P>
+
+        <H3>5ème — Les nombres relatifs et la proportionnalité</H3>
+        <P>La règle des signes dans la multiplication est étonnamment mal maîtrisée encore en 3ème. La proportionnalité, elle, revient sous toutes ses formes jusqu'en terminale.</P>
+
+        <H3>4ème — Le calcul littéral et les équations</H3>
+        <P>C'est ici que la rupture est la plus nette. Développer, factoriser, résoudre une équation : des compétences fondamentales que beaucoup d'élèves abordent la 3ème sans les maîtriser.</P>
+
+        <H3>3ème — Le brevet et la préparation à la seconde</H3>
+        <P>Le brevet de maths se prépare dès la 5ème, mais se rattrape encore en 3ème si l'intervention est ciblée. Le vrai enjeu de la 3ème, c'est la seconde qui suit.</P>
+
+        <H2>2. Les signaux qui doivent alerter les parents</H2>
+        <UL>
+          <LI>Une moyenne qui descend sous 10 sur un trimestre.</LI>
+          <LI>L'élève dit ne "rien comprendre" au cours depuis plusieurs semaines.</LI>
+          <LI>Les devoirs maison sont copiés ou laissés en blanc.</LI>
+          <LI>L'élève évite les interrogations ou invente des raisons d'absence.</LI>
+          <LI>Les notes des devoirs surveillés sont systématiquement inférieures à celles des devoirs maison.</LI>
+        </UL>
+
+        <H2>3. Pourquoi agir tôt change tout</H2>
+        <P>La différence entre une intervention en 5ème et une intervention en 3ème, c'est souvent :</P>
+        <UL>
+          <LI>En 5ème : 6 à 8 séances pour combler les lacunes et reprendre confiance.</LI>
+          <LI>En 3ème : 15 à 20 séances pour rattraper trois ans de lacunes accumulées, souvent dans l'urgence du brevet.</LI>
+        </UL>
+        <P>Le coût — en temps, en énergie et en argent — d'une intervention tardive est toujours bien supérieur à celui d'une intervention préventive.</P>
+
+        <H2>4. Ce qu'on travaille en soutien au collège</H2>
+        <UL>
+          <LI>Reprise des bases manquantes (parfois jusqu'à deux ou trois années en arrière).</LI>
+          <LI>Décorticage du cours du jour, refait autrement quand il est mal compris.</LI>
+          <LI>Exercices gradués, du plus simple au type brevet.</LI>
+          <LI>Méthode de rédaction : comment présenter une réponse proprement pour ne pas perdre les points de forme.</LI>
+          <LI>Préparation spécifique au brevet pour les 3ème.</LI>
+        </UL>
+
+        <Q>"Mon fils était à 7 en maths en 4ème, en grande souffrance. Cinq séances ont suffi à débloquer les fractions et les équations — les deux nœuds qui bloquaient tout. Il a fini l'année à 13." — Parent d'un élève au collège Jean Moulin, Perpignan</Q>
+
+        <H2>Conclusion</H2>
+        <P>Le collège est le moment où les lacunes en maths s'installent ou se règlent. Agir tôt, ciblé, avec méthode, évite des années de souffrance scolaire — et prépare un lycée serein. Si vous êtes dans cette situation, appelez-moi : la première rencontre de 30 minutes est offerte et permet de poser un plan clair dès la première séance.</P>
+      </>
+    ),
+    faq: [
+      { q: "Peut-on prendre un soutien en maths dès la 6ème ?", a: "Oui — et c'est souvent là que c'est le plus efficace. Une intervention courte en 6ème ou 5ème évite des années de difficulté." },
+      { q: "Comment différencier une difficulté passagère d'un vrai blocage ?", a: "Si la difficulté dure plus d'un chapitre et que l'élève ne peut pas expliquer ce qu'il ne comprend pas, c'est généralement un blocage plus profond qui mérite un diagnostic." },
+      { q: "Mon enfant ne veut pas de cours particuliers, que faire ?", a: "C'est fréquent. Le plus souvent, la résistance tient à la peur de se retrouver face à ses lacunes. La première séance, informelle et sans pression, désamorce souvent ça." },
+      { q: "Une heure par semaine suffit-elle ?", a: "Dans la grande majorité des cas au collège, oui — à condition que ce soit régulier et accompagné d'un travail personnel entre les séances." },
+    ],
+  },
+
+  {
+    slug: "preparer-brevet-maths-perpignan",
+    title: "Préparer le brevet des collèges en maths à Perpignan : méthode et planning",
+    description:
+      "Comment préparer efficacement l'épreuve de maths au brevet des collèges à Perpignan ? Programme, planning, annales, pièges à éviter. Guide par un prof particulier local.",
+    date: "2026-03-28",
+    category: "Mathématiques",
+    readingMinutes: 6,
+    cover: "/images/hero-photo.jpg",
+    intro:
+      "Le brevet des collèges en maths est souvent sous-estimé. Pourtant, c'est le premier examen officiel — et la façon dont on le prépare conditionne souvent les habitudes de travail pour le lycée. Voici comment l'aborder sereinement, depuis Perpignan.",
+    body: (
+      <>
+        <P>Le brevet de maths compte pour 100 points sur les 800 du diplôme national du brevet (DNB). Ce n'est pas l'épreuve la plus lourde — mais c'est celle qui révèle le plus clairement l'état réel des acquis mathématiques d'un élève avant le lycée.</P>
+
+        <H2>1. Ce que couvre le brevet de maths</H2>
+        <P>L'épreuve dure 2h et comporte plusieurs exercices indépendants couvrant l'ensemble du programme de 3ème. Les grands thèmes :</P>
+        <UL>
+          <LI><strong>Calcul numérique et algébrique</strong> — fractions, puissances, racines, développement/factorisation.</LI>
+          <LI><strong>Équations et systèmes</strong> — résolution d'équations du premier et second degré, systèmes d'équations.</LI>
+          <LI><strong>Géométrie</strong> — Thalès, Pythagore, trigonométrie (sin, cos, tan), cercles, transformations.</LI>
+          <LI><strong>Fonctions</strong> — lecture graphique, calcul d'images et d'antécédents, fonctions linéaires et affines.</LI>
+          <LI><strong>Statistiques et probabilités</strong> — tableaux, diagrammes, moyenne, médiane, fréquences.</LI>
+          <LI><strong>Algorithmique</strong> — lecture et complétion d'un programme simple (Scratch ou pseudo-code).</LI>
+        </UL>
+
+        <H2>2. Un planning réaliste de janvier à juin</H2>
+        <UL>
+          <LI><strong>Janvier</strong> : diagnostic sur une annale récente. Identifier les 3 chapitres les plus fragiles.</LI>
+          <LI><strong>Février</strong> : reprise ciblée de ces 3 chapitres. Exercices du manuel, pas encore d'annales entières.</LI>
+          <LI><strong>Mars</strong> : travail sur les chapitres en cours (dernier trimestre), suivi du cours de classe.</LI>
+          <LI><strong>Avril</strong> : introduction des annales. Une annale complète par semaine, corrigée en détail.</LI>
+          <LI><strong>Mai</strong> : annales en conditions réelles (chronomètre, sans aide). Identification des derniers points faibles.</LI>
+          <LI><strong>Deux semaines avant</strong> : relecture des fiches, calcul mental, gestion du stress.</LI>
+        </UL>
+
+        <H2>3. Les pièges classiques au brevet de maths</H2>
+        <UL>
+          <LI><strong>Mal lire l'énoncé.</strong> Beaucoup d'erreurs viennent d'une lecture trop rapide — confondre "développer" et "factoriser", oublier une condition de l'exercice.</LI>
+          <LI><strong>Abandonner trop vite.</strong> Le brevet est conçu pour que chaque question soit atteignable. Même partiellement répondue, une question rapporte des points.</LI>
+          <LI><strong>Négliger la présentation.</strong> Une réponse juste mal présentée perd des points. Une réponse fausse mais bien rédigée en gagne.</LI>
+          <LI><strong>Oublier les unités.</strong> En géométrie, en statistiques — toujours préciser l'unité de la réponse.</LI>
+          <LI><strong>Ne pas vérifier.</strong> Les 10 dernières minutes d'une épreuve de 2h permettent souvent de corriger des erreurs d'étourderie.</LI>
+        </UL>
+
+        <H2>4. Les ressources gratuites pour s'entraîner</H2>
+        <P>Quelques outils que je recommande à mes élèves perpignanais :</P>
+        <UL>
+          <LI><strong>Annales officielles</strong> — disponibles sur eduscol.education.fr, avec corrigés.</LI>
+          <LI><strong>Mathenpoche / Labomep</strong> — exercices interactifs par chapitre, gratuits.</LI>
+          <LI><strong>YouTube (chaînes maths)</strong> — Yvan Monka et e-math pour des vidéos de cours courtes et claires.</LI>
+        </UL>
+
+        <Q>"Ma fille avait raté son brevet blanc de maths en mars avec 8/20. Six séances de préparation ciblée plus tard — focus sur Thalès, les équations et les probabilités — elle a eu 15 au vrai brevet. Le changement de méthode a tout fait." — Maman d'une élève en 3ème à Perpignan</Q>
+
+        <H2>Conclusion</H2>
+        <P>Le brevet de maths se prépare avec méthode et régularité. Six à dix séances bien ciblées entre janvier et juin suffisent dans la plupart des cas à passer d'une moyenne fragile à une note solide. Si vous voulez poser un diagnostic et construire un plan de travail pour votre enfant, la première rencontre est offerte.</P>
+      </>
+    ),
+    faq: [
+      { q: "Quelle note viser au brevet de maths ?", a: "Idéalement au-dessus de 12 pour aborder la seconde avec confiance. En dessous de 10, c'est un signal fort que des lacunes importantes persistent." },
+      { q: "Le brevet de maths est-il difficile ?", a: "L'épreuve est accessible si on a suivi le programme de 3ème. Les difficultés viennent souvent de lacunes du collège plus que de la 3ème elle-même." },
+      { q: "Combien de séances pour préparer le brevet ?", a: "En général 6 à 10 séances, selon le niveau de départ et la régularité du travail entre les séances." },
+      { q: "Faut-il refaire toutes les annales ?", a: "Non — mieux vaut 4 annales bien analysées et corrigées que 10 annales faites rapidement sans retour. La qualité prime sur la quantité." },
+    ],
+  },
+
+  {
+    slug: "cours-maths-prepa-hec-perpignan",
+    title: "Maths en prépa HEC à Perpignan : survivre aux maths sup et maths spé",
+    description:
+      "Cours particuliers de maths en prépa HEC voie scientifique et ECG à Perpignan. Analyse, algèbre, probabilités, oraux : méthode et conseils d'un ancien préparationnaire.",
+    date: "2026-03-20",
+    category: "Mathématiques",
+    readingMinutes: 8,
+    cover: "/images/hero-photo.jpg",
+    intro:
+      "La prépa HEC voie scientifique, c'est deux ans intenses de maths qui ne ressemblent à rien de ce qu'on a fait au lycée. J'y suis passé — maths sup et maths spé à Emmanuel d'Alzon, Nîmes — et j'accompagne depuis dix ans des préparationnaires du Roussillon et d'ailleurs. Voici ce qu'il faut savoir.",
+    body: (
+      <>
+        <P>La classe préparatoire HEC voie scientifique (et depuis 2021 la voie ECG) fait des maths un outil de sélection redoutable. Pas parce que les notions sont inaccessibles — mais parce que la vitesse, la profondeur et les exigences de rédaction dépassent tout ce qu'on a connu avant.</P>
+
+        <H2>1. Ce qui change entre le lycée et la prépa en maths</H2>
+        <UL>
+          <LI><strong>Le rythme.</strong> En prépa, on avance trois fois plus vite qu'en terminale. Un chapitre mal digéré en semaine 2 vous poursuit jusqu'aux concours.</LI>
+          <LI><strong>La profondeur.</strong> En terminale, savoir appliquer une formule suffit souvent. En prépa, il faut comprendre pourquoi elle fonctionne, connaître ses conditions d'application, et savoir la démontrer.</LI>
+          <LI><strong>La rédaction.</strong> Les copies de prépa sont lues par des correcteurs exigeants. Une démonstration juste mais mal rédigée perd la moitié de ses points.</LI>
+          <LI><strong>Les oraux.</strong> Les concours des grandes écoles de commerce (HEC, ESSEC, ESCP) incluent des oraux de maths. Ce sont souvent les oraux qui font la différence à niveau de copie égal.</LI>
+        </UL>
+
+        <H2>2. Le programme de maths sup (1ère année)</H2>
+        <P>Voici les grands chapitres que j'ai travaillés en prépa et que j'accompagne maintenant :</P>
+        <UL>
+          <LI><strong>Analyse</strong> : suites et séries, limites, continuité, dérivabilité, développements limités, intégration (Riemann, intégrales généralisées).</LI>
+          <LI><strong>Algèbre</strong> : structures algébriques, espaces vectoriels, applications linéaires, matrices, déterminants, réduction des endomorphismes.</LI>
+          <LI><strong>Probabilités</strong> : variables aléatoires discrètes et continues, lois usuelles, convergence (loi des grands nombres, théorème central limite).</LI>
+          <LI><strong>Géométrie</strong> : géométrie euclidienne et affine, produit scalaire, produit vectoriel, courbes paramétrées.</LI>
+        </UL>
+
+        <H2>3. Les pièges les plus fréquents en maths sup</H2>
+        <UL>
+          <LI><strong>Bachoter les résultats sans comprendre les démonstrations.</strong> En oral, un jury HEC vous demandera de justifier chaque étape. Si vous ne comprenez pas pourquoi un théorème est vrai, vous ne saurez pas le redémontrer sous pression.</LI>
+          <LI><strong>Négliger l'algèbre linéaire.</strong> Les matrices et les espaces vectoriels semblent abstraits en début d'année. Ils pèsent pourtant lourd aux concours.</LI>
+          <LI><strong>Sous-estimer les développements limités.</strong> Outil de calcul redoutablement efficace, les DL sont systématiquement présents aux concours. Les maîtriser à la perfection fait gagner un temps précieux.</LI>
+          <LI><strong>Attendre d'être perdu pour chercher de l'aide.</strong> En prépa, être perdu pendant deux semaines peut prendre un mois à rattraper. Il faut agir dès la première incompréhension.</LI>
+        </UL>
+
+        <H2>4. Comment je travaille avec les préparationnaires</H2>
+        <P>Mon accompagnement des étudiants en prépa HEC se fait sur deux axes :</P>
+        <P><strong>Axe 1 — Suivi hebdomadaire :</strong> on reprend le chapitre en cours, on refait les exercices qui ont bloqué, on anticipe la suite. Une ou deux heures par semaine, en visio ou en présentiel.</P>
+        <P><strong>Axe 2 — Préparation aux oraux :</strong> à partir de la deuxième année, on travaille spécifiquement le format oral des concours. Résoudre un exercice à voix haute, gérer le silence du jury, rebondir quand on est bloqué — ça s'apprend.</P>
+
+        <Q>"J'étais en maths spé à Perpignan, les oraux de concours me terrifiaient. Quatre séances de préparation ciblées — résolution à voix haute, gestion du jury, reformulation — ont totalement changé ma façon d'aborder l'épreuve. J'ai intégré une école du top 5." — Étudiant en prépa HEC, Perpignan</Q>
+
+        <H2>5. Prépa ou pas prépa depuis Perpignan ?</H2>
+        <P>Une question que me posent souvent les lycéens perpignanais et leurs parents : vaut-il mieux faire une prépa à Perpignan, à Montpellier ou ailleurs ? La réponse honnête : les classes prépas parisiennes ou lyonnaises ont plus de ressources, mais une bonne prépa de province avec un étudiant motivé et bien encadré donne d'excellents résultats. L'accompagnement local, en maths comme dans les autres matières, peut faire toute la différence.</P>
+
+        <H2>Conclusion</H2>
+        <P>Les maths de prépa HEC ne sont pas impossibles — elles sont exigeantes. La différence entre ceux qui tiennent et ceux qui décrochent n'est pas une question de talent brut : c'est une question de méthode, de régularité, et d'un encadrement qui connaît les pièges. Si vous êtes en prépa ou si vous vous y préparez depuis Perpignan, je suis disponible pour un premier échange.</P>
+      </>
+    ),
+    faq: [
+      { q: "Donnez-vous des cours à des étudiants en prépa hors Perpignan ?", a: "Oui, principalement en visio pour les préparationnaires de Montpellier, Toulouse ou Paris. Le format visio est parfaitement adapté à ce niveau." },
+      { q: "Préparez-vous spécifiquement les oraux de concours ?", a: "Oui — c'est l'un de mes axes principaux. J'ai passé ces oraux, je sais ce que les jurys cherchent. On travaille la résolution à voix haute, la gestion du temps et le rebond en cas de blocage." },
+      { q: "Voie scientifique ou ECG en prépa HEC ?", a: "Les deux ont leurs spécificités en maths. La voie scientifique est plus intensive en analyse et algèbre. L'ECG intègre plus de statistiques et de maths appliquées à l'économie. Je travaille les deux." },
+      { q: "À quel rythme prendre des cours particuliers en prépa ?", a: "Une à deux heures par semaine suffisent en suivi régulier. En période de concours blancs ou à l'approche des écrits, on peut passer à deux ou trois heures ponctuellement." },
+    ],
+  },
 ];
 
 export const POST_BY_SLUG: Record<string, Post> = Object.fromEntries(

@@ -11,7 +11,7 @@ export const POSTAL_CODE = "66000";
 export const REGION = "Pyrénées-Orientales";
 export const COUNTRY = "France";
 
-export const SITE_URL = "https://excellence-catalane.fr";
+export const SITE_URL = "https://www.excellence-catalane.fr";
 
 export const PRICE_HOURLY = 30;
 export const TRAVEL_SURCHARGE = 5;

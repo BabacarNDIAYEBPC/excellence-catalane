@@ -30,3 +30,9 @@ id = "hogKA9dK5bKyqVM_W4XnB"
 uri = "file://public/opengraph.jpg"
 type = "image"
 title = "Image Open Graph"
+
+[[outputs]]
+id = "gU3XsjZkafDWK4aDOmxEx"
+uri = "file://public/logo.png"
+type = "image"
+title = "Logo PNG (512x512)"

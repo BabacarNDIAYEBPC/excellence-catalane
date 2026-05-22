@@ -28,7 +28,7 @@ title = "étudiant bureau travail"
 id = "_nqjec01O6cD5Y_8ixGfa"
 uri = "file://public/favicon.svg"
 type = "image"
-title = "Logo (favicon SVG)"
+title = "Favicon SVG — sans fond"
 
 [[outputs]]
 id = "ufMJizZOPwBS3c8iy6Me7"
@@ -58,7 +58,7 @@ title = "Photo 4 — Open Graph"
 id = "gU3XsjZkafDWK4aDOmxEx"
 uri = "file://public/logo.png"
 type = "image"
-title = "Logo PNG (1024x1024 — 12 Ko)"
+title = "Logo PNG — sans fond (transparent)"
 
 [[outputs]]
 id = "easixAOjUCMQPDJKqkQh8"

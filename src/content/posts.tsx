@@ -962,6 +962,335 @@ export const POSTS: Post[] = [
       { q: "À quel rythme prendre des cours particuliers en prépa ?", a: "Une à deux heures par semaine suffisent en suivi régulier. En période de concours blancs ou à l'approche des écrits, on peut passer à deux ou trois heures ponctuellement." },
     ],
   },
+
+  {
+    slug: "de-7-a-15-spe-maths-terminale-perpignan",
+    title: "De 7 à 15 en spé maths terminale à Perpignan : le parcours de Lucas en 4 mois",
+    description:
+      "Comment Lucas, élève au lycée François Arago à Perpignan, est passé de 7 à 15 en spé maths terminale en 4 mois. Méthode, organisation et déclic.",
+    date: "2026-05-22",
+    category: "Mathématiques",
+    readingMinutes: 7,
+    cover: "/images/hero-photo.jpg",
+    intro:
+      "En novembre, la mère de Lucas m'a contacté. Son fils était à 7 de moyenne en spé maths en terminale au lycée François Arago. Il voulait faire une prépa. Il avait quatre mois pour tout renverser. Voici exactement ce qu'on a fait — et ce que ça a donné.",
+    body: (
+      <>
+        <P>Lucas n'était pas un mauvais élève. Il avait eu 13 au bac de première, s'était bien débrouillé en français et en philo. Mais les maths de terminale l'avaient perdu quelque part entre septembre et octobre — et il ne savait pas exactement où.</P>
+
+        <H2>La première séance : poser le vrai diagnostic</H2>
+        <P>La première heure n'a pas servi à faire des exercices. On a repris ensemble son dernier devoir noté — un 6/20 sur les suites et les fonctions exponentielles — et on a cherché ensemble ce qui avait vraiment bloqué.</P>
+        <P>Le résultat du diagnostic était clair : Lucas maîtrisait mal la dérivation, qu'il avait pourtant vue en première. Comme il n'avait jamais vraiment automatisé les formules de dérivée, chaque exercice de terminale qui nécessitait une dérivée — c'est-à-dire presque tous — lui coûtait un temps et une énergie excessifs. Il n'avait pas un problème de terminale. Il avait un problème de première.</P>
+
+        <H2>Les 4 premières semaines : reprendre les bases sans dramatiser</H2>
+        <P>On a passé les quatre premières séances sur un seul objectif : rendre les dérivées automatiques. Pas en les apprenant par cœur — en les comprenant. Pourquoi la dérivée de x² est 2x. Ce que ça représente géométriquement. Comment ça se comporte sur un tableau de variations.</P>
+        <P>Résultat du premier DS après ce travail : 11/20. Lucas était surpris. Il avait l'impression de ne pas avoir "fait" de terminale depuis un mois. Pourtant, les points étaient là.</P>
+
+        <H2>Décembre-janvier : entrer dans le programme de terminale</H2>
+        <P>À partir de décembre, les bases étant consolidées, on a pu attaquer le programme de terminale à vitesse normale. Fonctions exponentielle et logarithme, intégration, probabilités.</P>
+        <P>La méthode : chaque semaine, une heure de cours particulier le jeudi soir, et un exercice type DS à faire seul le week-end. Pas plus. La régularité prime sur l'intensité.</P>
+        <P>En janvier, Lucas avait 13 à son DS de probabilités. Il commençait à voir que les maths, c'était de la logique — pas de la magie réservée à quelques-uns.</P>
+
+        <H2>Février-mars : les annales et la gestion du temps</H2>
+        <P>À partir de février, on a introduit les annales. Pas pour "faire des annales" — pour apprendre à lire un sujet de bac, à repérer les questions accessibles, à ne pas s'enliser sur une sous-question difficile.</P>
+        <P>C'est souvent là que se joue la note finale : pas sur la maîtrise des notions, mais sur la stratégie d'examen. Lucas apprenait à sauter une question bloquante pour revenir dessus plus tard, à soigner sa présentation même sur les exercices partiellement réussis, à relire les 15 dernières minutes.</P>
+
+        <H2>Le résultat</H2>
+        <P>Bac de spécialité mathématiques, juin 2026 : <strong>15/20</strong>.</P>
+        <P>Lucas a pris une prépa ECG à Montpellier à la rentrée. Il m'a envoyé un message la semaine après les résultats : "Je pensais que les maths c'était pas pour moi. En fait c'était juste que personne ne m'avait expliqué pourquoi ça marchait."</P>
+
+        <Q>"Mon fils était à 7 en novembre. Je ne pensais pas qu'on pouvait encore sauver quelque chose. 15 au bac, c'est au-delà de ce qu'on espérait." — Maman de Lucas, lycée François Arago, Perpignan</Q>
+
+        <H2>Ce qu'on peut retenir</H2>
+        <P>Le parcours de Lucas illustre quelque chose que je vois régulièrement : les difficultés en terminale ont presque toujours une origine plus ancienne. Corriger la bonne chose au bon moment — même tardivement — change tout. Si votre enfant est dans une situation similaire, la première rencontre est offerte. On pose le diagnostic ensemble.</P>
+      </>
+    ),
+    faq: [
+      { q: "Est-il trop tard pour commencer en novembre ou décembre en terminale ?", a: "Non — Lucas en est la preuve. Quatre mois bien utilisés peuvent transformer une trajectoire. Plus tôt c'est mieux, mais il n'est jamais trop tard pour agir." },
+      { q: "Est-ce que tous les élèves peuvent progresser autant ?", a: "La progression dépend du niveau de départ, de la régularité du travail et de l'investissement de l'élève. Une remontée de 7 à 10 est accessible à presque tous. Une remontée à 15 demande en plus de la discipline et une vraie motivation." },
+      { q: "Une heure par semaine suffit vraiment ?", a: "Oui, si l'heure est bien ciblée et accompagnée d'un travail personnel entre les séances. L'efficacité prime sur le volume." },
+      { q: "Mon enfant est en novembre avec une mauvaise moyenne. Par où commencer ?", a: "Par un diagnostic. Appelez-moi — la première séance de 30 minutes est offerte et permet de poser un plan clair." },
+    ],
+  },
+
+  {
+    slug: "remonter-bts-cg-perpignan-premier-trimestre-rate",
+    title: "BTS CG à Perpignan : comment Camille a sauvé son année après un premier trimestre raté",
+    description:
+      "Camille était à 8 de moyenne en BTS Comptabilité Gestion après le premier trimestre à Perpignan. Voici comment elle a redressé la barre et validé son BTS à la première session.",
+    date: "2026-05-21",
+    category: "Comptabilité",
+    readingMinutes: 7,
+    cover: "/images/portrait.jpg",
+    intro:
+      "En janvier, Camille m'a contacté après son bulletin du premier trimestre de BTS CG à Perpignan : 8 de moyenne générale, 6 en comptabilité financière, 7 en contrôle de gestion. Elle était à deux doigts d'abandonner. Six mois plus tard, elle valide son BTS à la première session. Voici ce qui s'est passé.",
+    body: (
+      <>
+        <P>Camille avait fait un bac STMG sans option comptabilité. Elle avait choisi le BTS CG parce qu'elle voulait travailler en cabinet d'expertise comptable — le métier de sa tante, qui lui avait dit que c'était un secteur qui recrutait. Ce qu'on ne lui avait pas dit, c'est que sans bases comptables solides, la première année de BTS CG est un mur.</P>
+
+        <H2>Le diagnostic : pas de bases, mais une vraie motivation</H2>
+        <P>Quand on s'est rencontrés en janvier, la première chose que j'ai faite, c'est de lui poser une question simple : "Est-ce que tu sais ce que raconte une écriture comptable ?"</P>
+        <P>Elle ne savait pas. Comme beaucoup d'étudiants en BTS CG, elle avait appris à "passer des écritures" — débiter 411, créditer 707 — sans comprendre ce que ça signifiait sur la réalité de l'entreprise. Et sans ce sens-là, le reste ne tient pas.</P>
+        <P>Bonne nouvelle : Camille était motivée, disciplinée, et elle avait six mois devant elle. C'était suffisant.</P>
+
+        <H2>Janvier-février : repartir du sens</H2>
+        <P>On a passé les premières séances sur une seule question : à quoi sert la comptabilité ? Pas les règles, pas les comptes — le sens. Qu'est-ce qu'un achat raconte sur l'entreprise ? Pourquoi on sépare le bilan du compte de résultat ? Qu'est-ce qu'une charge, un produit, une dette ?</P>
+        <P>Quand ces questions ont trouvé leurs réponses, quelque chose s'est débloqué. Camille a commencé à "voir" les écritures au lieu de les mémoriser. Les opérations d'inventaire, les amortissements, les provisions — tout est devenu logique.</P>
+
+        <H2>Mars-avril : entrer dans le programme des épreuves</H2>
+        <P>À partir de mars, on a travaillé directement sur les épreuves. E4 (traitement comptable et fiscal), E5 (contrôle de gestion et analyse financière). Une annale par semaine, corrigée en direct la séance suivante.</P>
+        <P>Le contrôle de gestion lui faisait peur — les coûts complets, le point mort, les budgets. On a pris le problème par le sens encore une fois : pourquoi calcule-t-on un coût complet ? Pour qui ? Avec quelle décision derrière ? Une fois ces questions claires, les calculs sont devenus mécaniques.</P>
+
+        <H2>Mai : la préparation de l'oral E6</H2>
+        <P>L'épreuve E6 — l'oral professionnel — est souvent négligée par les étudiants qui se concentrent sur les écrits. C'est une erreur : c'est souvent là que se jouent les points qui font la différence entre un 10 et un 12.</P>
+        <P>On a travaillé ensemble la structure de son dossier de stage, les situations professionnelles à présenter, les questions classiques du jury. Trois séances ont suffi à transformer une présentation brouillon en exposé structuré et convaincant.</P>
+
+        <H2>Le résultat</H2>
+        <P>BTS CG, session juin 2026 : <strong>validé à la première session</strong>. E4 : 12/20. E5 : 11/20. E6 : 14/20.</P>
+        <P>Camille a décroché un poste de collaboratrice comptable dans un cabinet de Perpignan dès le mois de juillet. Elle y est toujours.</P>
+
+        <Q>"En janvier je voulais abandonner. Je ne comprenais rien à la compta et je me disais que c'était pas fait pour moi. Ce qui a tout changé, c'est quand j'ai enfin compris pourquoi on faisait ce qu'on faisait." — Camille, BTS CG Perpignan</Q>
+
+        <H2>Ce qu'on peut retenir</H2>
+        <P>Un premier trimestre raté en BTS CG ne condamne pas l'année — à condition d'agir vite et de s'attaquer aux vrais blocages, pas aux symptômes. Si vous êtes étudiant en BTS CG à Perpignan et que vous vous reconnaissez dans cette situation, appelez-moi. La première rencontre est offerte.</P>
+      </>
+    ),
+    faq: [
+      { q: "Peut-on vraiment récupérer un BTS CG après un premier trimestre à 8 de moyenne ?", a: "Oui — c'est faisable avec méthode et régularité. Le BTS CG n'est pas un marathon de connaissances ; c'est un diplôme de méthode. La méthode s'apprend." },
+      { q: "Combien de séances faut-il pour préparer le BTS CG en rattrappage ?", a: "En général 1 à 2 heures par semaine de janvier à juin, soit 20 à 30 heures au total. C'est suffisant si le travail entre les séances suit." },
+      { q: "Faut-il préparer l'E6 avec un prof particulier ?", a: "Pas obligatoirement — mais 2 à 3 séances ciblées sur la structure du dossier et les questions du jury peuvent faire gagner 2 à 3 points sur l'oral." },
+      { q: "Mon enfant est en BTS CG et décroche. Quand réagir ?", a: "Dès le premier bulletin inquiétant. Plus on attend, plus le rattrapage est difficile à compresser dans le temps restant." },
+    ],
+  },
+
+  {
+    slug: "enfant-decroche-maths-college-que-faire",
+    title: "Mon enfant décroche en maths au collège : par où commencer ?",
+    description:
+      "Votre enfant décroche en maths au collège à Perpignan ? Ce guide concret pour parents explique comment identifier les vraies causes et agir efficacement — sans dramatiser.",
+    date: "2026-05-19",
+    category: "Mathématiques",
+    readingMinutes: 6,
+    cover: "/images/hero-photo.jpg",
+    intro:
+      "C'est une des situations les plus difficiles pour un parent : voir son enfant souffrir en maths, ne pas comprendre ce qui se passe, et ne pas savoir par où commencer. Ce guide est là pour vous aider à y voir clair — concrètement, sans jargon.",
+    body: (
+      <>
+        <P>Chaque année, je reçois des dizaines d'appels de parents perpignanais dont l'enfant décroche en maths au collège. La question qui revient toujours : "On fait quoi maintenant ?" Voici les étapes que je recommande systématiquement.</P>
+
+        <H2>Étape 1 : ne pas paniquer, mais ne pas attendre non plus</H2>
+        <P>Le décrochage en maths au collège est rarement soudain. Il s'installe progressivement — un chapitre mal compris ici, une notion jamais vraiment acquise là. Quand la moyenne tombe sous 10, c'est souvent le signal que la lacune est là depuis plusieurs mois.</P>
+        <P>La bonne nouvelle : ces lacunes sont toujours récupérables. La mauvaise : elles ne se récupèrent pas seules — et elles ne disparaissent pas si on ignore le problème.</P>
+
+        <H2>Étape 2 : comprendre la vraie cause du blocage</H2>
+        <P>Avant de chercher un soutien, essayez de comprendre ce qui bloque vraiment. Posez à votre enfant quelques questions simples :</P>
+        <UL>
+          <LI>"C'est quel chapitre que tu ne comprends pas ?"</LI>
+          <LI>"Est-ce que tu comprends le cours en classe ou tu décroches pendant l'explication ?"</LI>
+          <LI>"Tu arrives à faire les exercices du manuel seul, ou tu bloques dès le début ?"</LI>
+        </UL>
+        <P>Si votre enfant ne sait pas répondre à ces questions — s'il dit "je comprends rien" de façon globale — c'est généralement le signe d'un blocage profond qui remonte à plusieurs chapitres ou plusieurs années en arrière.</P>
+
+        <H2>Étape 3 : regarder les devoirs et les copies rendues</H2>
+        <P>Demandez à voir les derniers devoirs surveillés. Cherchez des patterns :</P>
+        <UL>
+          <LI>Les erreurs sont-elles toujours dans les mêmes types d'exercices ?</LI>
+          <LI>Y a-t-il des erreurs de calcul basiques (multiplication, fractions) sur des exercices du niveau du cours ?</LI>
+          <LI>Les exercices sont-ils laissés en blanc ou tentés sans méthode ?</LI>
+          <LI>Les corrections du professeur sont-elles comprises ou ignorées ?</LI>
+        </UL>
+        <P>Ces indices permettent souvent de localiser précisément le niveau où la difficulté s'est installée.</P>
+
+        <H2>Étape 4 : choisir le bon type de soutien</H2>
+        <P>Tout dépend de la gravité de la situation :</P>
+        <UL>
+          <LI><strong>Moyenne entre 10 et 13, difficultés sur un ou deux chapitres :</strong> un soutien léger (une heure toutes les deux semaines) suffit souvent à maintenir le cap.</LI>
+          <LI><strong>Moyenne entre 7 et 10, difficultés étendues :</strong> un suivi hebdomadaire est recommandé, avec reprise des bases.</LI>
+          <LI><strong>Moyenne sous 7, blocage global :</strong> il faut un diagnostic approfondi et un plan de travail structuré. Souvent, on remonte 1 à 2 ans en arrière pour trouver le vrai point de départ.</LI>
+        </UL>
+
+        <H2>Étape 5 : impliquer votre enfant, pas juste l'inscrire</H2>
+        <P>Un soutien imposé à un élève qui n'y voit pas d'intérêt marche rarement. Avant de chercher un prof particulier, parlez à votre enfant :</P>
+        <UL>
+          <LI>Expliquez-lui que ce n'est pas une punition, mais une aide pour débloquer quelque chose de précis.</LI>
+          <LI>Demandez-lui ce qu'il voudrait comprendre, ce qui lui manque.</LI>
+          <LI>Proposez-lui d'assister à la première séance de diagnostic — souvent, voir qu'on avance déjà sur le premier rendez-vous est le déclic.</LI>
+        </UL>
+
+        <Q>"Ma fille refusait catégoriquement de prendre des cours. Elle a accepté de 'juste essayer une fois'. La première séance, elle a enfin compris Thalès — quelque chose qui bloquait depuis des mois. Elle a continué d'elle-même." — Maman d'une élève en 4ème, Perpignan</Q>
+
+        <H2>La première rencontre : sans engagement, avec un plan</H2>
+        <P>La façon dont je travaille : la première rencontre de 30 minutes est offerte. On regarde ensemble un devoir récent, on identifie ce qui bloque vraiment, et on pose un plan clair pour la suite. Si on décide de continuer, c'est sans engagement — séance par séance. Si une autre solution convient mieux, je l'oriente vers elle sans regret.</P>
+      </>
+    ),
+    faq: [
+      { q: "À quel moment le décrochage devient-il sérieux ?", a: "Quand la moyenne est sous 10 depuis plus d'un trimestre et que l'élève ne peut pas expliquer ses erreurs. En dessous de 8, il faut agir sans attendre." },
+      { q: "Faut-il prévenir le professeur de la classe ?", a: "Oui, c'est utile. Le prof peut indiquer précisément ce qu'il attend et les erreurs récurrentes qu'il observe. Je travaille en cohérence avec le cours de classe, pas en parallèle." },
+      { q: "Mon enfant dit qu'il comprend en classe mais ne sait pas faire les exercices. Pourquoi ?", a: "C'est très fréquent. Comprendre une explication et pouvoir l'appliquer seul sont deux compétences différentes. Il manque généralement des automatismes qui se construisent avec la pratique." },
+      { q: "Peut-on faire les séances en visio si on est loin de Perpignan ?", a: "Oui, pour les collégiens avec un bon niveau d'autonomie. Pour les plus jeunes ou les cas de blocage profond, le présentiel est souvent plus efficace." },
+    ],
+  },
+
+  {
+    slug: "reconversion-comptabilite-42-ans-perpignan",
+    title: "Se reconvertir en comptabilité à 42 ans à Perpignan : le parcours de Nathalie",
+    description:
+      "Nathalie, ancienne commerciale à Perpignan, s'est reconvertie en comptabilité à 42 ans. DCG, financement CPF, organisation : son parcours concret, sans filtre.",
+    date: "2026-05-17",
+    category: "Reconversion",
+    readingMinutes: 8,
+    cover: "/images/portrait-fondateur.jpg",
+    intro:
+      "Nathalie avait 42 ans, quinze ans d'expérience comme commerciale dans une entreprise de négoce de Perpignan, et une certitude : elle voulait changer de métier. Elle avait repéré que les cabinets comptables du 66 cherchaient désespérément du monde. Elle m'a contacté en septembre. En juin, elle avait validé ses trois premières UE du DCG.",
+    body: (
+      <>
+        <P>La question que Nathalie m'a posée lors de notre premier échange était directe : "J'ai zéro base en comptabilité. Est-ce que c'est réaliste à mon âge ?" Ma réponse, tout aussi directe : oui — à condition d'avoir un plan clair et d'être prête à travailler sérieusement.</P>
+
+        <H2>Le point de départ : zéro base, mais de vrais atouts</H2>
+        <P>Nathalie n'avait jamais fait de comptabilité. Mais elle avait quinze ans d'expérience commerciale, elle savait lire un compte de résultat sommairement, elle était organisée et disciplinée. Dans mon expérience, ce profil réussit souvent mieux en reconversion qu'un étudiant de 20 ans — parce qu'il sait pourquoi il fait ce qu'il fait.</P>
+        <P>On a commencé par poser deux questions fondamentales : quel diplôme viser, et comment financer.</P>
+
+        <H2>Le choix du diplôme : DCG en candidat libre</H2>
+        <P>Pour Nathalie, le DCG en candidat libre était la meilleure option. Voici pourquoi :</P>
+        <UL>
+          <LI><strong>Les UE se passent une par une.</strong> Pas besoin de tout valider la même année. On construit le diplôme à son rythme.</LI>
+          <LI><strong>Les frais d'inscription sont modiques.</strong> Environ 100 € par UE auprès de l'académie. L'essentiel du budget va au soutien et aux manuels.</LI>
+          <LI><strong>Le diplôme est reconnu.</strong> Le DCG grade Licence est respecté dans les cabinets d'expertise comptable — plus que beaucoup de formations courtes.</LI>
+          <LI><strong>On peut travailler en même temps.</strong> Nathalie a continué à travailler à mi-temps pendant sa première année de préparation.</LI>
+        </UL>
+
+        <H2>Le financement : CPF + débrouillardise</H2>
+        <P>Nathalie avait accumulé environ 3 800 € sur son Compte Personnel de Formation. On a utilisé cette somme pour financer une partie du soutien et les manuels. Pour le reste, elle a négocié un accompagnement avec France Travail (elle était en transition professionnelle) qui a complété le financement.</P>
+        <P>Coût total de sa première année de préparation au DCG, tout compris : environ 2 200 € à sa charge. Pour une reconversion dans un métier qui recrute, c'est un investissement raisonnable.</P>
+
+        <H2>L'organisation : deux heures par semaine, régulièrement</H2>
+        <P>Nathalie travaillait encore à mi-temps. On a calé deux heures de soutien par semaine — le mardi soir et le samedi matin. Entre les séances, elle faisait environ deux heures de travail personnel : reprendre le cours, refaire les exercices, avancer sur les annales.</P>
+        <P>On a commencé par l'UE 9 (Introduction à la comptabilité) — la plus accessible — pour construire la confiance et les bases. Puis l'UE 1 (Gestion juridique) et l'UE 4 (Droit fiscal), deux UE où son expérience commerciale lui donnait un avantage réel.</P>
+
+        <H2>Le déclic : quand la compta devient logique</H2>
+        <P>Nathalie m'a dit quelque chose d'important lors de notre cinquième séance : "Je commençais à me demander si j'allais y arriver. Et là, tout d'un coup, j'ai compris ce que raconte un bilan. Pas juste les chiffres — ce qu'il dit sur l'entreprise. Et tout le reste a commencé à s'emboîter."</P>
+        <P>C'est le moment dont je parle avec tous mes élèves en reconversion. Il arrive toujours — à condition de ne pas lâcher avant.</P>
+
+        <H2>Le résultat</H2>
+        <P>Juin 2026 : Nathalie valide ses trois premières UE du DCG. UE 9 : 13/20. UE 1 : 11/20. UE 4 : 12/20. Elle reprend deux UE supplémentaires en septembre, tout en faisant ses premiers stages en cabinet à Perpignan.</P>
+
+        <Q>"À 42 ans, reprendre les études c'est intimidant. Ce qui m'a aidée, c'est d'avoir quelqu'un qui n'a jamais sous-estimé ma capacité à y arriver — et qui m'a donné un plan concret dès le premier jour." — Nathalie, ancienne commerciale en reconversion comptable, Perpignan</Q>
+
+        <H2>Ce qu'on peut retenir</H2>
+        <P>La reconversion en comptabilité à l'âge adulte est réaliste — à condition d'avoir un plan, un financement et un accompagnement adapté. Si vous êtes dans cette situation à Perpignan, je vous propose une première rencontre offerte pour évaluer votre situation et construire un plan concret.</P>
+      </>
+    ),
+    faq: [
+      { q: "Est-il trop tard pour se reconvertir en comptabilité à 40 ans ou plus ?", a: "Non — les cabinets d'expertise comptable du 66 recrutent activement, y compris des profils en reconversion. L'expérience professionnelle est souvent un atout." },
+      { q: "Combien de temps faut-il pour valider le DCG complet ?", a: "En moyenne 3 à 5 ans en candidat libre, selon le rythme de validation des UE. Les candidats les plus motivés valident 3 à 4 UE par an." },
+      { q: "Le CPF couvre-t-il les cours particuliers pour le DCG ?", a: "Pas directement. Le CPF finance des formations référencées. En revanche, il peut financer une formation officielle (école, CFA) dont le soutien particulier vient en complément." },
+      { q: "Faut-il s'inscrire dans une école ou peut-on se préparer seul avec un prof particulier ?", a: "Les deux sont possibles. En candidat libre, on se prépare avec des manuels et un soutien ciblé, sans frais d'école. Ça demande plus de discipline mais c'est souvent plus efficace et moins cher." },
+    ],
+  },
+
+  {
+    slug: "preparer-dcg-en-travaillant-perpignan",
+    title: "Préparer le DCG en travaillant à plein temps : comment Thomas a validé 4 UE en un an",
+    description:
+      "Thomas, salarié à Perpignan, a préparé et validé 4 UE du DCG en un an tout en travaillant. Organisation, méthode, sacrifices : son témoignage honnête.",
+    date: "2026-05-16",
+    category: "Comptabilité",
+    readingMinutes: 7,
+    cover: "/images/portrait.jpg",
+    intro:
+      "Thomas avait 29 ans, un poste de comptable auxiliaire dans une PME de Cabestany, et une ambition : valider le DCG pour évoluer vers un poste de chef comptable. Problème : il travaillait 35 heures par semaine et avait peu de temps. Voici comment il a validé 4 UE en un an — sans sacrifier sa vie personnelle.",
+    body: (
+      <>
+        <P>Thomas n'était pas parti de zéro. Il avait fait un BTS CG cinq ans plus tôt, et les 3 UE du DCG validées d'office (UE 2, UE 3, UE 6 partiellement) lui donnaient un avantage. Mais reprendre des études après cinq ans de travail, c'est une autre discipline que d'être étudiant à temps plein.</P>
+
+        <H2>L'organisation : quand travailler sur le DCG quand on travaille à plein temps ?</H2>
+        <P>C'est la question centrale. Thomas m'a présenté son emploi du temps dès la première séance. On a identifié ensemble quatre créneaux réalistes :</P>
+        <UL>
+          <LI><strong>Le lundi soir</strong> (séance avec moi, 1h30) — reprise du chapitre de la semaine, questions bloquantes.</LI>
+          <LI><strong>Le mercredi soir</strong> (travail seul, 1h) — exercices du manuel sur le chapitre vu le lundi.</LI>
+          <LI><strong>Le samedi matin</strong> (travail seul, 2h) — annale ou cas pratique complet.</LI>
+          <LI><strong>Le dimanche</strong> (pas de maths) — coupure totale. La régularité tient sur la durée, pas sur le sacrifice permanent.</LI>
+        </UL>
+        <P>Total : environ 5h de travail par semaine. Pas spectaculaire — mais régulier sur 9 mois, ça représente plus de 180 heures de travail effectif. C'est suffisant pour 4 UE du DCG si le travail est bien ciblé.</P>
+
+        <H2>Le choix des UE : dans quel ordre ?</H2>
+        <P>Thomas avait plusieurs UE à valider. On a choisi de commencer par celles où son expérience professionnelle lui donnait une longueur d'avance :</P>
+        <UL>
+          <LI><strong>UE 9 — Introduction à la comptabilité</strong> : déjà partiellement maîtrisée grâce au BTS. Travail de mise à niveau et de consolidation. Validée avec 14.</LI>
+          <LI><strong>UE 10 — Comptabilité approfondie</strong> : plus complexe, mais logique avec les bases du BTS. Validée avec 11.</LI>
+          <LI><strong>UE 11 — Contrôle de gestion</strong> : sa spécialité — il faisait déjà du contrôle budgétaire dans son poste. Validée avec 13.</LI>
+          <LI><strong>UE 4 — Droit fiscal</strong> : plus théorique, mais très structurée. Validée avec 10.</LI>
+        </UL>
+
+        <H2>Les moments de doute : il y en a eu</H2>
+        <P>Thomas m'a dit honnêtement qu'en mars, il avait sérieusement envisagé d'abandonner. La charge du travail + les études + la vie de famille (il a deux enfants) était lourde. On a eu une conversation franche : est-ce que l'objectif final valait l'effort ?</P>
+        <P>Sa réponse : oui. Mais il a aussi décidé de renoncer à la cinquième UE qu'on avait envisagée, pour ne pas mettre en danger les quatre qui étaient engagées. C'est une décision intelligente — mieux vaut valider 4 UE solidement que d'en rater 5 en s'épuisant.</P>
+
+        <H2>Le résultat</H2>
+        <P>Session juin 2026 : <strong>4 UE du DCG validées</strong>. Thomas reprend 3 nouvelles UE en septembre, avec un objectif de finir le DCG complet d'ici deux ans. Il a déjà eu une conversation avec son employeur sur une évolution de poste.</P>
+
+        <Q>"Ce qui a marché, c'est d'avoir un plan réaliste dès le début — pas idéaliste. Je savais exactement quoi faire chaque semaine. Les semaines où j'ai lâché le planning, ça s'est vu immédiatement sur le travail du week-end." — Thomas, salarié en poste et candidat DCG, Perpignan</Q>
+
+        <H2>Ce qu'on peut retenir</H2>
+        <P>Préparer le DCG en travaillant, c'est possible — mais ça demande une organisation millimétrée et une sélection rigoureuse des UE à attaquer chaque année. Si vous êtes dans cette situation à Perpignan, je propose un premier diagnostic pour évaluer votre situation, vos UE validées, et construire un plan adapté à votre emploi du temps réel.</P>
+      </>
+    ),
+    faq: [
+      { q: "Combien d'UE peut-on raisonnablement préparer par an en travaillant ?", a: "En général 2 à 3 UE par an est un rythme soutenable. 4 est possible avec une bonne organisation, mais demande de bien choisir lesquelles." },
+      { q: "Le BTS CG permet-il de valider des UE du DCG d'office ?", a: "Oui : l'UE 2 (Droit des sociétés), l'UE 3 (Management), et une partie de l'UE 6 sont validées d'office avec un BTS CG. C'est un vrai avantage de départ." },
+      { q: "Faut-il s'inscrire dans une école pour préparer le DCG ?", a: "Non — le statut de candidat libre permet de se présenter aux épreuves sans formation officielle. Le coût est réduit (environ 100 € par UE d'inscription) et on s'organise à son rythme." },
+      { q: "Quelle UE du DCG commencer en priorité ?", a: "Cela dépend de votre profil. Pour quelqu'un qui vient du BTS CG, l'UE 9 ou l'UE 11 sont souvent les plus accessibles en premier. On fait ce choix ensemble au premier diagnostic." },
+    ],
+  },
+
+  {
+    slug: "de-6-en-seconde-a-spe-maths-premiere-perpignan",
+    title: "De 6 en seconde à la spé maths en première : comment Inès a tout renversé à Perpignan",
+    description:
+      "Inès avait 6 de moyenne en maths en seconde au lycée Aristide Maillol à Perpignan. Elle a pris la spé maths en première et s'est maintenue à 12. Le récit d'un renversement.",
+    date: "2026-05-13",
+    category: "Mathématiques",
+    readingMinutes: 6,
+    cover: "/images/hero-photo.jpg",
+    intro:
+      "Quand la mère d'Inès m'a appelé en octobre, Inès avait 6 de moyenne en maths en seconde au lycée Aristide Maillol. Sa fille voulait prendre la spé maths en première. Tout le monde autour d'elle lui déconseillait. On a quand même essayé. Voici pourquoi — et ce que ça a donné.",
+    body: (
+      <>
+        <P>Inès n'aimait pas les maths. Elle me l'a dit clairement lors de notre première séance : "Je comprends pas, j'ai jamais compris, et je veux quand même prendre la spé parce que je veux faire médecine." Ce mélange de blocage et de détermination, c'est exactement le profil qui me donne envie de travailler.</P>
+
+        <H2>Le diagnostic : un blocage sur les fonctions, pas sur les maths</H2>
+        <P>En regardant ses devoirs, quelque chose est apparu clairement : Inès était à l'aise sur le calcul numérique et les équations simples. Elle n'était pas "nulle en maths". Elle avait un blocage spécifique sur les fonctions — la notion de variation, de tableau de signes, d'étude graphique. Or en seconde, les fonctions représentent environ 40 % du programme.</P>
+        <P>Ce n'était pas un problème de fond. C'était un problème de représentation : personne n'avait jamais pris le temps de lui expliquer ce qu'une fonction représentait concrètement — pas juste comment la calculer.</P>
+
+        <H2>Novembre-décembre : reconstruire l'intuition des fonctions</H2>
+        <P>On a passé cinq séances sur un seul sujet : comprendre les fonctions. Pas les calculer — les comprendre. Ce que représente f(x). Ce que signifie "f est croissante sur [2;5]". Pourquoi le tableau de variations raconte quelque chose sur la forme d'une courbe.</P>
+        <P>On a utilisé des exemples physiques — la vitesse d'une voiture en fonction du temps, la hauteur d'une balle en fonction de la distance — pour rendre abstraite la notion concrète. Et quelque chose s'est débloqué.</P>
+        <P>Le devoir de décembre : 13/20 sur un chapitre fonctions. La première bonne note d'Inès de l'année.</P>
+
+        <H2>Janvier-mars : finir la seconde et préparer la décision</H2>
+        <P>On a continué le suivi jusqu'en juin. La moyenne d'Inès est montée progressivement : 9 au deuxième trimestre, 11 au troisième. Pas suffisant pour figurer parmi les meilleurs — mais suffisant pour que son professeur reconnaisse une progression réelle et soutienne sa demande de spé maths.</P>
+        <P>La vraie question, à partir de mars, était : est-ce qu'Inès était prête pour la spé maths ? Ma réponse : oui — à condition de continuer le suivi en première, et d'attaquer l'été pour consolider les bases de la seconde avant la rentrée.</P>
+
+        <H2>L'été entre la seconde et la première</H2>
+        <P>On a fait quatre séances en juillet. Objectif : revoir tous les chapitres clés de la seconde avant la rentrée de première. Fonctions, vecteurs, probabilités. Pas pour tout réviser — pour identifier et combler les deux ou trois points encore fragiles.</P>
+        <P>C'est souvent là que se joue la réussite en première : les élèves qui prennent la spé maths sans préparer l'été arrivent en septembre déjà en retard.</P>
+
+        <H2>Le résultat</H2>
+        <P>Inès est en première spé maths à Aristide Maillol. À la mi-année, sa moyenne est de <strong>12/20</strong>. Elle suit le rythme, elle comprend les cours, elle fait ses devoirs. Elle n'est pas la première de la classe — mais elle est là, elle avance, et elle sait pourquoi.</P>
+
+        <Q>"Quand j'ai vu 6 sur son bulletin en octobre, j'ai cru que la spé maths était impossible. Ce qui m'a convaincue de continuer, c'est quand j'ai vu son 13 en décembre — et la façon dont elle nous a expliqué l'exercice à table." — Maman d'Inès, lycée Aristide Maillol, Perpignan</Q>
+
+        <H2>Ce qu'on peut retenir</H2>
+        <P>Une mauvaise note en seconde n'est pas une condamnation — c'est un diagnostic. Ce qu'il faut, c'est identifier précisément ce qui bloque, travailler dessus avec méthode, et construire la suite sur des bases solides. Si votre enfant est dans cette situation, la première rencontre est offerte.</P>
+      </>
+    ),
+    faq: [
+      { q: "Peut-on prendre la spé maths avec une mauvaise moyenne en seconde ?", a: "Oui, si la progression est réelle et que les bases sont en cours de consolidation. Un professeur particulier peut souvent appuyer la demande avec un bilan de progression." },
+      { q: "Faut-il forcément travailler pendant l'été entre la seconde et la première ?", a: "Fortement recommandé pour les élèves qui ont eu des difficultés en seconde. Quatre à six séances ciblées en juillet suffisent à consolider les points fragiles avant la rentrée." },
+      { q: "Mon enfant veut faire médecine. Faut-il absolument prendre la spé maths ?", a: "Ce n'est pas obligatoire — mais la spé maths est fortement conseillée pour PASS, L.AS et les filières scientifiques. Elle renforce la rigueur de raisonnement utile dans toutes les sciences." },
+      { q: "Comment convaincre un enfant réticent de travailler les maths ?", a: "En trouvant un lien entre les maths et ce qui l'intéresse. Pour Inès, c'était la médecine. Relier les maths à un projet concret change souvent le rapport à la matière." },
+    ],
+  },
 ];
 
 export const POST_BY_SLUG: Record<string, Post> = Object.fromEntries(

@@ -1,0 +1,32 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "_nqjec01O6cD5Y_8ixGfa"
+uri = "file://public/favicon.svg"
+type = "image"
+title = "Logo (favicon SVG)"
+
+[[outputs]]
+id = "ufMJizZOPwBS3c8iy6Me7"
+uri = "file://public/images/portrait.jpg"
+type = "image"
+title = "Portrait"
+
+[[outputs]]
+id = "ckiwjWAB4FRPjkwAbXby1"
+uri = "file://public/images/portrait-fondateur.jpg"
+type = "image"
+title = "Portrait fondateur"
+
+[[outputs]]
+id = "hNuBj3YKkS13ETaTfAwJ2"
+uri = "file://public/images/hero-photo.jpg"
+type = "image"
+title = "Photo hero"
+
+[[outputs]]
+id = "hogKA9dK5bKyqVM_W4XnB"
+uri = "file://public/opengraph.jpg"
+type = "image"
+title = "Image Open Graph"

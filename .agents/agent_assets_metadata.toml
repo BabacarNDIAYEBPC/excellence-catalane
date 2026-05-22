@@ -83,3 +83,9 @@ id = "cmAtb-926zS8JpE848OtZ"
 uri = "file://public/images/generated-etudiant-travail.png"
 type = "image"
 title = "Étudiant au travail"
+
+[[outputs]]
+id = "3MjizjDMbUvp3nJ0ie9rV"
+uri = "file://public/sitemap.xml"
+type = "unspecified"
+title = "sitemap.xml — Excellence Catalane"

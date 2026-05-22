@@ -11,25 +11,25 @@ title = "Logo (favicon SVG)"
 id = "ufMJizZOPwBS3c8iy6Me7"
 uri = "file://public/images/portrait.jpg"
 type = "image"
-title = "Portrait"
+title = "Photo 3 — Portrait"
 
 [[outputs]]
 id = "ckiwjWAB4FRPjkwAbXby1"
 uri = "file://public/images/portrait-fondateur.jpg"
 type = "image"
-title = "Portrait fondateur"
+title = "Photo 2 — Portrait fondateur"
 
 [[outputs]]
 id = "hNuBj3YKkS13ETaTfAwJ2"
 uri = "file://public/images/hero-photo.jpg"
 type = "image"
-title = "Photo hero"
+title = "Photo 1 — Hero"
 
 [[outputs]]
 id = "hogKA9dK5bKyqVM_W4XnB"
 uri = "file://public/opengraph.jpg"
 type = "image"
-title = "Image Open Graph"
+title = "Photo 4 — Open Graph"
 
 [[outputs]]
 id = "gU3XsjZkafDWK4aDOmxEx"

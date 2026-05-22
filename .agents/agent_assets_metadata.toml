@@ -1,5 +1,28 @@
 uploads = []
-generated = []
+
+[[generated]]
+id = "OpjCDKqnNnYxk-t4E3Z33"
+uri = "file://public/images/generated-cours-particulier.png"
+type = "image"
+title = "cours particulier tuteur élève"
+
+[[generated]]
+id = "T2RVXZ70MGmkr2Rh2P7BU"
+uri = "file://public/images/generated-maths-tableau.png"
+type = "image"
+title = "tableau maths formules"
+
+[[generated]]
+id = "D4tpV5WGJiSEiKS3ov6t2"
+uri = "file://public/images/generated-comptabilite-bureau.png"
+type = "image"
+title = "comptabilité bureau professionnel"
+
+[[generated]]
+id = "o1RECUBaH7I-1B_X9UTMx"
+uri = "file://public/images/generated-etudiant-travail.png"
+type = "image"
+title = "étudiant bureau travail"
 
 [[outputs]]
 id = "_nqjec01O6cD5Y_8ixGfa"
@@ -36,3 +59,27 @@ id = "gU3XsjZkafDWK4aDOmxEx"
 uri = "file://public/logo.png"
 type = "image"
 title = "Logo PNG (1024x1024 — 12 Ko)"
+
+[[outputs]]
+id = "easixAOjUCMQPDJKqkQh8"
+uri = "file://public/images/generated-cours-particulier.png"
+type = "image"
+title = "Cours particulier — tuteur et élève"
+
+[[outputs]]
+id = "PujyyLBs3jnURwpOJpGSs"
+uri = "file://public/images/generated-maths-tableau.png"
+type = "image"
+title = "Tableau de maths"
+
+[[outputs]]
+id = "p_amEp3yvodTZWNGC6t0J"
+uri = "file://public/images/generated-comptabilite-bureau.png"
+type = "image"
+title = "Bureau comptabilité"
+
+[[outputs]]
+id = "cmAtb-926zS8JpE848OtZ"
+uri = "file://public/images/generated-etudiant-travail.png"
+type = "image"
+title = "Étudiant au travail"

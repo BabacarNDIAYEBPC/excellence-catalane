@@ -1291,6 +1291,1311 @@ export const POSTS: Post[] = [
       { q: "Comment convaincre un enfant réticent de travailler les maths ?", a: "En trouvant un lien entre les maths et ce qui l'intéresse. Pour Inès, c'était la médecine. Relier les maths à un projet concret change souvent le rapport à la matière." },
     ],
   },
+
+  // ── ARTICLES MÉTHODE : DE LA 4ÈME À LA TERMINALE ──────────────────────────
+
+  {
+    slug: "identites-remarquables-developper-factoriser",
+    title: "Identités remarquables en 4ème — développer et factoriser sans erreur",
+    description: "Maîtrisez les trois identités remarquables : (a+b)², (a-b)² et (a+b)(a-b). Méthode pas à pas, exemples corrigés et erreurs classiques à éviter.",
+    date: "2026-05-12",
+    category: "Mathématiques",
+    readingMinutes: 6,
+    cover: "/images/hero-photo.jpg",
+    intro: "Les identités remarquables sont au cœur du programme de 4ème et de 3ème. Mal comprises, elles génèrent des erreurs en cascade jusqu'au lycée. Bien comprises, elles deviennent un outil redoutable pour simplifier n'importe quel calcul algébrique.",
+    body: (
+      <>
+        <H2>Les trois identités à connaître</H2>
+        <P>Il n'y en a que trois. Voici comment les lire et pourquoi elles sont vraies :</P>
+        <UL>
+          <LI><strong>(a + b)² = a² + 2ab + b²</strong> — le carré d'une somme n'est jamais la somme des carrés.</LI>
+          <LI><strong>(a − b)² = a² − 2ab + b²</strong> — le carré d'une différence garde le terme du milieu positif.</LI>
+          <LI><strong>(a + b)(a − b) = a² − b²</strong> — produit d'une somme et d'une différence = différence de carrés.</LI>
+        </UL>
+        <svg viewBox="0 0 300 165" width="100%" style={{maxWidth:"380px",display:"block",margin:"1.5rem auto",borderRadius:"8px",border:"1px solid #e2e8f0",background:"white"}} aria-label="Démonstration géométrique de (a+b)²">
+          <rect x="40" y="20" width="90" height="90" fill="#fecaca" stroke="#D42E25" strokeWidth="1.5"/>
+          <rect x="130" y="20" width="40" height="90" fill="#fef3c7" stroke="#F9BC15" strokeWidth="1.5"/>
+          <rect x="40" y="110" width="90" height="40" fill="#fef3c7" stroke="#F9BC15" strokeWidth="1.5"/>
+          <rect x="130" y="110" width="40" height="40" fill="#fee2e2" stroke="#D42E25" strokeWidth="1.5"/>
+          <text x="85" y="70" textAnchor="middle" fill="#D42E25" fontSize="13" fontWeight="bold">a²</text>
+          <text x="150" y="70" textAnchor="middle" fill="#92400e" fontSize="12">ab</text>
+          <text x="85" y="135" textAnchor="middle" fill="#92400e" fontSize="12">ab</text>
+          <text x="150" y="135" textAnchor="middle" fill="#D42E25" fontSize="12">b²</text>
+          <text x="85" y="14" textAnchor="middle" fill="#475569" fontSize="11">a</text>
+          <text x="150" y="14" textAnchor="middle" fill="#475569" fontSize="11">b</text>
+          <text x="30" y="70" textAnchor="middle" fill="#475569" fontSize="11">a</text>
+          <text x="30" y="135" textAnchor="middle" fill="#475569" fontSize="11">b</text>
+          <text x="230" y="75" textAnchor="middle" fill="#1e293b" fontSize="13" fontWeight="bold">(a+b)²</text>
+          <text x="230" y="95" textAnchor="middle" fill="#475569" fontSize="11">= a²+2ab+b²</text>
+        </svg>
+
+        <H2>Développer — étape par étape</H2>
+        <P><strong>Exemple 1 :</strong> Développer (3x + 2)²</P>
+        <UL>
+          <LI>On identifie : a = 3x, b = 2</LI>
+          <LI>(3x + 2)² = (3x)² + 2 × 3x × 2 + 2²</LI>
+          <LI>= 9x² + 12x + 4 ✓</LI>
+        </UL>
+        <P><strong>Exemple 2 :</strong> Développer (5x − 3)²</P>
+        <UL>
+          <LI>a = 5x, b = 3 → (5x)² − 2×5x×3 + 3² = 25x² − 30x + 9</LI>
+        </UL>
+
+        <H2>Factoriser — reconnaître la forme</H2>
+        <P>Factoriser c'est l'opération inverse : on part d'une expression développée et on la réécrit comme un produit.</P>
+        <P><strong>Exemple :</strong> Factoriser 9x² − 4</P>
+        <UL>
+          <LI>On reconnaît : 9x² = (3x)² et 4 = 2²</LI>
+          <LI>9x² − 4 = (3x + 2)(3x − 2) ✓</LI>
+        </UL>
+        <P><strong>Exemple :</strong> Factoriser x² + 6x + 9</P>
+        <UL>
+          <LI>9 = 3², 6x = 2 × x × 3 → carré parfait : (x + 3)²</LI>
+        </UL>
+
+        <H2>Les erreurs classiques</H2>
+        <UL>
+          <LI><strong>(a + b)² ≠ a² + b²</strong> — oublier le terme 2ab est l'erreur numéro 1.</LI>
+          <LI><strong>Dans (a − b)², le +b² final est positif</strong> — pas négatif.</LI>
+          <LI><strong>Mal identifier a et b</strong> quand l'expression est complexe. Toujours les écrire explicitement avant de commencer.</LI>
+        </UL>
+      </>
+    ),
+    faq: [
+      { q: "Faut-il apprendre les identités par cœur ?", a: "Oui — elles réapparaissent dans presque chaque chapitre de 3ème et du lycée. Le réflexe doit devenir automatique." },
+      { q: "Comment savoir si je dois développer ou factoriser ?", a: "L'énoncé le précise toujours. Développer = partir d'un produit, arriver à une somme. Factoriser = l'inverse." },
+      { q: "La différence de carrés fonctionne aussi pour des calculs numériques ?", a: "Oui : 99 × 101 = (100−1)(100+1) = 10 000 − 1 = 9 999. Très utile en calcul mental." },
+    ],
+  },
+
+  {
+    slug: "fractions-simplifier-additionner-multiplier",
+    title: "Les fractions en 4ème — simplifier, additionner, multiplier sans se tromper",
+    description: "Comment simplifier, additionner et multiplier des fractions en 4ème. Méthode claire, exemples corrigés pas à pas et erreurs fréquentes à éviter.",
+    date: "2026-05-10",
+    category: "Mathématiques",
+    readingMinutes: 5,
+    cover: "/images/hero-photo.jpg",
+    intro: "Les fractions bloquent beaucoup d'élèves de 4ème — et les erreurs faites ici persistent souvent jusqu'au lycée. La bonne nouvelle : il n'y a que trois opérations à maîtriser, et chacune suit une règle claire.",
+    body: (
+      <>
+        <H2>Simplifier une fraction</H2>
+        <P>Simplifier, c'est diviser le numérateur et le dénominateur par le même nombre (leur PGCD) jusqu'à obtenir une fraction irréductible.</P>
+        <UL>
+          <LI><strong>Exemple :</strong> Simplifier 18/24</LI>
+          <LI>18 = 2 × 9 et 24 = 2 × 12. On divise par 2 → 9/12</LI>
+          <LI>9 = 3 × 3 et 12 = 3 × 4. On divise par 3 → 3/4</LI>
+          <LI>3 et 4 n'ont pas de diviseur commun : 3/4 est irréductible ✓</LI>
+        </UL>
+
+        <H2>Additionner des fractions</H2>
+        <P>On ne peut additionner des fractions que si elles ont le <strong>même dénominateur</strong>.</P>
+        <UL>
+          <LI>Étape 1 : trouver le dénominateur commun (le plus petit commun multiple)</LI>
+          <LI>Étape 2 : transformer chaque fraction pour qu'elle l'ait</LI>
+          <LI>Étape 3 : additionner uniquement les numérateurs</LI>
+        </UL>
+        <P><strong>Exemple :</strong> 2/3 + 5/4</P>
+        <UL>
+          <LI>PPCM(3, 4) = 12</LI>
+          <LI>2/3 = 8/12 et 5/4 = 15/12</LI>
+          <LI>8/12 + 15/12 = 23/12 ✓</LI>
+        </UL>
+
+        <H2>Multiplier des fractions</H2>
+        <P>La multiplication est plus simple : on multiplie les numérateurs ensemble, et les dénominateurs ensemble.</P>
+        <P><strong>Exemple :</strong> (3/5) × (10/9)</P>
+        <UL>
+          <LI>Numérateur : 3 × 10 = 30</LI>
+          <LI>Dénominateur : 5 × 9 = 45</LI>
+          <LI>30/45 → on simplifie par 15 → 2/3 ✓</LI>
+        </UL>
+        <P><strong>Astuce :</strong> simplifier en croix avant de multiplier pour éviter les grands nombres.</P>
+
+        <H2>Diviser par une fraction</H2>
+        <P>Diviser par une fraction = multiplier par son inverse.</P>
+        <UL>
+          <LI>(2/3) ÷ (4/5) = (2/3) × (5/4) = 10/12 = 5/6 ✓</LI>
+        </UL>
+
+        <H2>Les erreurs à ne jamais faire</H2>
+        <UL>
+          <LI><strong>Additionner numérateurs ET dénominateurs</strong> : 1/2 + 1/3 ≠ 2/5 !</LI>
+          <LI><strong>Oublier de réduire au même dénominateur</strong> avant d'additionner.</LI>
+          <LI><strong>Simplifier avant de multiplier</strong> n'est pas une erreur — c'est même conseillé pour simplifier les calculs.</LI>
+        </UL>
+      </>
+    ),
+    faq: [
+      { q: "Qu'est-ce que le PGCD et comment le trouver ?", a: "Le Plus Grand Commun Diviseur est le plus grand nombre qui divise à la fois le numérateur et le dénominateur. On le trouve en listant les diviseurs de chaque nombre et en prenant le plus grand commun." },
+      { q: "Une fraction peut-elle avoir un dénominateur négatif ?", a: "Techniquement oui, mais par convention on met le signe moins au numérateur : −3/4 plutôt que 3/(−4)." },
+      { q: "Comment vérifier qu'une fraction est bien irréductible ?", a: "Le numérateur et le dénominateur ne doivent avoir aucun diviseur commun autre que 1. Si leur PGCD vaut 1, la fraction est irréductible." },
+    ],
+  },
+
+  {
+    slug: "equations-premier-degre-methode",
+    title: "Équations du premier degré en 4ème — méthode pas à pas",
+    description: "Comment résoudre une équation du premier degré en 4ème. Méthode en 4 étapes, exemples corrigés et vérification systématique.",
+    date: "2026-05-08",
+    category: "Mathématiques",
+    readingMinutes: 5,
+    cover: "/images/hero-photo.jpg",
+    intro: "Une équation du premier degré, c'est une égalité avec une inconnue (souvent x) qu'on cherche à isoler. La méthode est toujours la même — et une fois qu'elle est comprise, elle s'applique à tous les exercices du même type.",
+    body: (
+      <>
+        <H2>La méthode en 4 étapes</H2>
+        <UL>
+          <LI><strong>Étape 1 — Développer</strong> si l'équation contient des parenthèses.</LI>
+          <LI><strong>Étape 2 — Regrouper</strong> les termes avec x d'un côté, les nombres de l'autre.</LI>
+          <LI><strong>Étape 3 — Simplifier</strong> chaque membre.</LI>
+          <LI><strong>Étape 4 — Diviser</strong> par le coefficient de x.</LI>
+        </UL>
+
+        <H2>Exemple 1 : équation simple</H2>
+        <P>Résoudre : 3x + 7 = 22</P>
+        <UL>
+          <LI>3x + 7 = 22</LI>
+          <LI>3x = 22 − 7 (on passe +7 de l'autre côté en − 7)</LI>
+          <LI>3x = 15</LI>
+          <LI>x = 15 ÷ 3 = <strong>5</strong></LI>
+          <LI>Vérification : 3 × 5 + 7 = 15 + 7 = 22 ✓</LI>
+        </UL>
+
+        <H2>Exemple 2 : avec parenthèses</H2>
+        <P>Résoudre : 2(x − 3) = 4x + 2</P>
+        <UL>
+          <LI>Développer : 2x − 6 = 4x + 2</LI>
+          <LI>Regrouper : 2x − 4x = 2 + 6</LI>
+          <LI>Simplifier : −2x = 8</LI>
+          <LI>x = 8 ÷ (−2) = <strong>−4</strong></LI>
+          <LI>Vérification : 2(−4−3) = 2×(−7) = −14 et 4×(−4)+2 = −16+2 = −14 ✓</LI>
+        </UL>
+
+        <H2>Exemple 3 : avec fractions</H2>
+        <P>Résoudre : x/2 + 1 = x/3 + 3</P>
+        <UL>
+          <LI>Multiplier tout par 6 (PPCM de 2 et 3) : 3x + 6 = 2x + 18</LI>
+          <LI>3x − 2x = 18 − 6</LI>
+          <LI>x = <strong>12</strong> ✓</LI>
+        </UL>
+
+        <H2>Règles d'or à retenir</H2>
+        <UL>
+          <LI><strong>On fait la même opération des deux côtés</strong> de l'égalité — toujours.</LI>
+          <LI><strong>On vérifie toujours</strong> en remplaçant x par la valeur trouvée dans l'équation de départ.</LI>
+          <LI><strong>Un signe change quand on passe de l'autre côté</strong> : + devient −, × devient ÷.</LI>
+        </UL>
+      </>
+    ),
+    faq: [
+      { q: "Peut-il y avoir plusieurs solutions à une équation du premier degré ?", a: "Non — une équation du premier degré a toujours une unique solution (sauf cas particuliers : pas de solution si on obtient 0 = 5, ou une infinité si on obtient 0 = 0)." },
+      { q: "Que faire si x se retrouve des deux côtés ?", a: "On regroupe tous les termes avec x du même côté et tous les nombres de l'autre. La méthode reste la même." },
+      { q: "Comment savoir si ma solution est correcte ?", a: "En remplaçant x par ta valeur dans l'équation de départ et en vérifiant que les deux membres sont égaux. C'est le seul moyen sûr." },
+    ],
+  },
+
+  {
+    slug: "theoreme-pythagore-applications",
+    title: "Théorème de Pythagore en 3ème — méthode, applications et erreurs à éviter",
+    description: "Comment utiliser le théorème de Pythagore pour calculer un côté d'un triangle rectangle. Méthode en 3 étapes, exemples corrigés et réciproque.",
+    date: "2026-05-05",
+    category: "Mathématiques",
+    readingMinutes: 5,
+    cover: "/images/hero-photo.jpg",
+    intro: "Le théorème de Pythagore est l'un des outils les plus utilisés en géométrie. Il permet de calculer un côté manquant d'un triangle rectangle — à condition de l'appliquer dans le bon sens et avec la bonne méthode.",
+    body: (
+      <>
+        <H2>L'énoncé et la formule</H2>
+        <P>Dans tout triangle rectangle, le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés.</P>
+        <svg viewBox="0 0 280 170" width="100%" style={{maxWidth:"340px",display:"block",margin:"1.5rem auto",borderRadius:"8px",border:"1px solid #e2e8f0",background:"white"}} aria-label="Triangle rectangle avec Pythagore">
+          <polygon points="50,140 220,140 50,40" fill="#fee2e2" stroke="#D42E25" strokeWidth="2"/>
+          <rect x="50" y="120" width="20" height="20" fill="none" stroke="#94a3b8" strokeWidth="1.5"/>
+          <text x="135" y="160" textAnchor="middle" fill="#1e293b" fontSize="13" fontWeight="bold">a</text>
+          <text x="35" y="95" textAnchor="middle" fill="#1e293b" fontSize="13" fontWeight="bold">b</text>
+          <text x="145" y="80" textAnchor="middle" fill="#D42E25" fontSize="14" fontWeight="bold">c</text>
+          <text x="190" y="130" fill="#475569" fontSize="10">angle droit</text>
+          <text x="60" y="165" fill="#1e293b" fontSize="12">a² + b² = c²</text>
+        </svg>
+        <P>L'<strong>hypoténuse</strong> (c) est le côté opposé à l'angle droit — toujours le plus grand des trois côtés.</P>
+
+        <H2>Calculer l'hypoténuse</H2>
+        <P><strong>Exemple :</strong> Triangle rectangle avec a = 6 cm et b = 8 cm. Calculer c.</P>
+        <UL>
+          <LI>c² = a² + b² = 6² + 8² = 36 + 64 = 100</LI>
+          <LI>c = √100 = <strong>10 cm</strong> ✓</LI>
+        </UL>
+
+        <H2>Calculer un côté de l'angle droit</H2>
+        <P><strong>Exemple :</strong> c = 13 cm, a = 5 cm. Calculer b.</P>
+        <UL>
+          <LI>b² = c² − a² = 13² − 5² = 169 − 25 = 144</LI>
+          <LI>b = √144 = <strong>12 cm</strong> ✓</LI>
+        </UL>
+
+        <H2>La réciproque : vérifier qu'un triangle est rectangle</H2>
+        <P>Si a² + b² = c² (avec c le plus grand côté), alors le triangle est rectangle en face de c.</P>
+        <P><strong>Exemple :</strong> Triangle avec côtés 9, 12, 15. Est-il rectangle ?</P>
+        <UL>
+          <LI>9² + 12² = 81 + 144 = 225 = 15² ✓ → le triangle est bien rectangle.</LI>
+        </UL>
+
+        <H2>Les erreurs classiques</H2>
+        <UL>
+          <LI><strong>Confondre hypoténuse et côté de l'angle droit</strong> — l'hypoténuse est toujours le côté le plus long, opposé à l'angle droit.</LI>
+          <LI><strong>Oublier la racine carrée</strong> à la fin : on trouve c², pas c.</LI>
+          <LI><strong>Appliquer Pythagore à un triangle non rectangle</strong> — vérifier d'abord qu'il y a bien un angle droit.</LI>
+        </UL>
+      </>
+    ),
+    faq: [
+      { q: "Comment identifier l'hypoténuse dans un triangle rectangle ?", a: "C'est le côté opposé à l'angle droit — toujours le plus long des trois. Sur un schéma, l'angle droit est marqué par un petit carré." },
+      { q: "Peut-on utiliser Pythagore dans un triangle non rectangle ?", a: "Non — Pythagore ne s'applique que dans les triangles rectangles. Pour les autres, on utilise la loi des cosinus ou des sinus (lycée)." },
+      { q: "À quoi sert la réciproque ?", a: "Elle permet de prouver qu'un triangle est rectangle sans mesurer les angles — utile dans les démonstrations et les problèmes de géométrie." },
+    ],
+  },
+
+  {
+    slug: "theoreme-thales-methode-pieges",
+    title: "Théorème de Thalès en 3ème — méthode complète et pièges classiques",
+    description: "Comment appliquer le théorème de Thalès pour calculer une longueur inconnue. Méthode pas à pas, configuration à reconnaître et erreurs fréquentes.",
+    date: "2026-05-02",
+    category: "Mathématiques",
+    readingMinutes: 6,
+    cover: "/images/hero-photo.jpg",
+    intro: "Le théorème de Thalès fait peur à beaucoup d'élèves — pas parce qu'il est difficile, mais parce que la configuration géométrique à reconnaître est souvent mal comprise. Une fois qu'on la voit clairement, le calcul est simple.",
+    body: (
+      <>
+        <H2>La configuration à reconnaître</H2>
+        <P>Thalès s'applique quand deux droites sont coupées par deux droites parallèles. Il existe deux configurations classiques : le triangle avec une parallèle à l'un des côtés, et le papillon (deux triangles en position de Thalès).</P>
+        <svg viewBox="0 0 280 180" width="100%" style={{maxWidth:"340px",display:"block",margin:"1.5rem auto",borderRadius:"8px",border:"1px solid #e2e8f0",background:"white"}} aria-label="Configuration de Thalès">
+          <polygon points="140,20 40,150 240,150" fill="none" stroke="#94a3b8" strokeWidth="1.5"/>
+          <line x1="80" y1="97" x2="200" y2="97" stroke="#D42E25" strokeWidth="2" strokeDasharray="4"/>
+          <text x="140" y="15" textAnchor="middle" fill="#1e293b" fontSize="12" fontWeight="bold">S</text>
+          <text x="30" y="158" textAnchor="middle" fill="#1e293b" fontSize="12">A</text>
+          <text x="250" y="158" textAnchor="middle" fill="#1e293b" fontSize="12">B</text>
+          <text x="75" y="93" textAnchor="end" fill="#D42E25" fontSize="12">M</text>
+          <text x="207" y="93" fill="#D42E25" fontSize="12">N</text>
+          <text x="140" y="175" textAnchor="middle" fill="#475569" fontSize="11">MN ∥ AB</text>
+        </svg>
+
+        <H2>L'énoncé et les égalités de rapports</H2>
+        <P>Si MN est parallèle à AB, alors :</P>
+        <UL>
+          <LI>SM/SA = SN/SB = MN/AB</LI>
+        </UL>
+        <P>Ces trois rapports sont égaux — c'est la clé du calcul.</P>
+
+        <H2>Méthode en 4 étapes</H2>
+        <UL>
+          <LI><strong>Étape 1 :</strong> Identifier la droite parallèle et les deux droites sécantes.</LI>
+          <LI><strong>Étape 2 :</strong> Nommer les points et écrire les trois rapports égaux.</LI>
+          <LI><strong>Étape 3 :</strong> Choisir les deux rapports qui contiennent la longueur inconnue.</LI>
+          <LI><strong>Étape 4 :</strong> Résoudre l'équation obtenue.</LI>
+        </UL>
+
+        <H2>Exemple corrigé</H2>
+        <P>SA = 8, SM = 5, SB = 12. MN ∥ AB. Calculer SN.</P>
+        <UL>
+          <LI>SM/SA = SN/SB</LI>
+          <LI>5/8 = SN/12</LI>
+          <LI>SN = (5 × 12)/8 = 60/8 = <strong>7,5</strong> ✓</LI>
+        </UL>
+
+        <H2>Les pièges classiques</H2>
+        <UL>
+          <LI><strong>Confondre les rapports</strong> — SM/MA ≠ SM/SA. On utilise toujours les longueurs depuis le sommet S.</LI>
+          <LI><strong>Oublier de vérifier le parallélisme</strong> — Thalès ne s'applique que si les droites sont effectivement parallèles.</LI>
+          <LI><strong>Inverser le rapport</strong> — si SM/SA = 5/8, alors SA/SM = 8/5 (pas la même chose).</LI>
+        </UL>
+      </>
+    ),
+    faq: [
+      { q: "Comment savoir quelle paire de rapports utiliser ?", a: "On choisit les deux rapports qui contiennent la longueur inconnue et une longueur connue. On évite le troisième rapport si on n'a pas besoin de MN/AB." },
+      { q: "Thalès peut-il servir à démontrer un parallélisme ?", a: "Oui — c'est la réciproque. Si les trois rapports sont égaux, alors les droites sont parallèles." },
+      { q: "Y a-t-il plusieurs façons d'écrire les rapports de Thalès ?", a: "Oui, plusieurs formulations sont acceptées. L'important est d'être cohérent — toujours les longueurs depuis le même sommet, dans le même ordre." },
+    ],
+  },
+
+  {
+    slug: "trigonometrie-sin-cos-tan-triangle-rectangle",
+    title: "Trigonométrie en 3ème — sin, cos, tan dans le triangle rectangle",
+    description: "Comment utiliser sin, cos et tan pour calculer un angle ou un côté dans un triangle rectangle. Méthode mnémotechnique, exemples corrigés et calculatrice.",
+    date: "2026-04-29",
+    category: "Mathématiques",
+    readingMinutes: 6,
+    cover: "/images/hero-photo.jpg",
+    intro: "La trigonométrie fait son apparition en 3ème et revient dans tous les niveaux du lycée. Bien comprise, elle se réduit à trois formules simples et une méthode claire. Voici comment ne plus jamais confondre sin, cos et tan.",
+    body: (
+      <>
+        <H2>Les trois rapports trigonométriques</H2>
+        <P>Dans un triangle rectangle, pour un angle aigu α :</P>
+        <svg viewBox="0 0 300 175" width="100%" style={{maxWidth:"360px",display:"block",margin:"1.5rem auto",borderRadius:"8px",border:"1px solid #e2e8f0",background:"white"}} aria-label="Triangle rectangle avec trigonométrie">
+          <polygon points="50,145 230,145 50,45" fill="#fee2e2" stroke="#D42E25" strokeWidth="2"/>
+          <rect x="50" y="125" width="20" height="20" fill="none" stroke="#94a3b8" strokeWidth="1.5"/>
+          <path d="M 230,145 A 30,30 0 0,0 215,118" fill="none" stroke="#F9BC15" strokeWidth="2"/>
+          <text x="200" y="135" fill="#92400e" fontSize="12" fontWeight="bold">α</text>
+          <text x="135" y="162" textAnchor="middle" fill="#475569" fontSize="11">adjacent</text>
+          <text x="33" y="100" textAnchor="middle" fill="#475569" fontSize="11">opposé</text>
+          <text x="155" y="87" textAnchor="middle" fill="#D42E25" fontSize="12" fontWeight="bold">hyp.</text>
+        </svg>
+        <UL>
+          <LI><strong>sin(α) = opposé / hypoténuse</strong></LI>
+          <LI><strong>cos(α) = adjacent / hypoténuse</strong></LI>
+          <LI><strong>tan(α) = opposé / adjacent</strong></LI>
+        </UL>
+        <P><strong>Mnémotechnique :</strong> <em>SOH-CAH-TOA</em> (Sin Opposé Hyp / Cos Adjacent Hyp / Tan Opposé Adjacent)</P>
+
+        <H2>Calculer un côté inconnu</H2>
+        <P><strong>Exemple :</strong> α = 35°, hypoténuse = 10 cm. Calculer le côté opposé.</P>
+        <UL>
+          <LI>On utilise sin(35°) = opposé / 10</LI>
+          <LI>opposé = 10 × sin(35°) = 10 × 0,574 ≈ <strong>5,74 cm</strong></LI>
+        </UL>
+
+        <H2>Calculer un angle inconnu</H2>
+        <P><strong>Exemple :</strong> Adjacent = 6, hypoténuse = 9. Trouver α.</P>
+        <UL>
+          <LI>cos(α) = 6/9 = 0,667</LI>
+          <LI>α = cos⁻¹(0,667) ≈ <strong>48,2°</strong></LI>
+          <LI>Sur la calculatrice : touche arccos ou cos⁻¹</LI>
+        </UL>
+
+        <H2>Comment choisir sin, cos ou tan ?</H2>
+        <UL>
+          <LI>On repère les deux côtés impliqués (connu + inconnu) par rapport à l'angle α.</LI>
+          <LI>Si c'est l'opposé et l'hypoténuse → <strong>sin</strong></LI>
+          <LI>Si c'est l'adjacent et l'hypoténuse → <strong>cos</strong></LI>
+          <LI>Si c'est l'opposé et l'adjacent → <strong>tan</strong></LI>
+        </UL>
+
+        <H2>Erreurs fréquentes</H2>
+        <UL>
+          <LI><strong>Confondre opposé et adjacent</strong> — l'adjacent touche l'angle α, l'opposé est en face.</LI>
+          <LI><strong>Calculatrice en mauvais mode</strong> — vérifier que la calculatrice est en degrés (DEG), pas en radians (RAD).</LI>
+          <LI><strong>Oublier d'utiliser arcsin/arccos/arctan</strong> pour trouver un angle à partir d'un rapport.</LI>
+        </UL>
+      </>
+    ),
+    faq: [
+      { q: "Faut-il connaître les valeurs exactes de sin 30°, cos 45°, etc. ?", a: "En 3ème non, mais en terminale oui. Il est utile de les connaître : sin 30° = 0,5, cos 60° = 0,5, tan 45° = 1." },
+      { q: "La trigonométrie s'applique dans tous les triangles ?", a: "Avec sin, cos, tan comme vu ici : non, uniquement dans les triangles rectangles. Pour les autres triangles, on utilise la loi des sinus et des cosinus (lycée)." },
+      { q: "Comment ne pas se tromper entre sin et cos ?", a: "Le truc : cos c'est le côté adjacent à l'angle (le côté qui 'colle' à l'angle), et sin c'est le côté opposé. Adjacent → cos. Opposé → sin." },
+    ],
+  },
+
+  {
+    slug: "fonctions-lineaires-affines-methode",
+    title: "Fonctions linéaires et affines en 3ème — comprendre, représenter, calculer",
+    description: "Comprendre les fonctions affines f(x)=ax+b en 3ème : coefficient directeur, ordonnée à l'origine, représentation graphique et calcul d'équation.",
+    date: "2026-04-25",
+    category: "Mathématiques",
+    readingMinutes: 6,
+    cover: "/images/hero-photo.jpg",
+    intro: "Les fonctions affines sont la base de tout ce qu'on fera en maths jusqu'au lycée. Comprendre f(x) = ax + b — vraiment comprendre, pas juste appliquer — c'est poser les fondations de l'algèbre, de la géométrie et même des probabilités.",
+    body: (
+      <>
+        <H2>La forme générale et ce qu'elle signifie</H2>
+        <P>Une fonction affine s'écrit <strong>f(x) = ax + b</strong> où :</P>
+        <UL>
+          <LI><strong>a</strong> est le coefficient directeur (la pente) — il dit de combien monte ou descend la droite quand x augmente de 1.</LI>
+          <LI><strong>b</strong> est l'ordonnée à l'origine — c'est la valeur de f(0), là où la droite coupe l'axe des y.</LI>
+        </UL>
+        <svg viewBox="0 0 280 200" width="100%" style={{maxWidth:"340px",display:"block",margin:"1.5rem auto",borderRadius:"8px",border:"1px solid #e2e8f0",background:"white"}} aria-label="Représentation d'une fonction affine">
+          <line x1="20" y1="100" x2="260" y2="100" stroke="#94a3b8" strokeWidth="1.5"/>
+          <line x1="100" y1="10" x2="100" y2="190" stroke="#94a3b8" strokeWidth="1.5"/>
+          <line x1="20" y1="165" x2="240" y2="35" stroke="#D42E25" strokeWidth="2.5"/>
+          <circle cx="100" cy="130" r="4" fill="#F9BC15"/>
+          <text x="108" y="134" fill="#92400e" fontSize="11">b (ordonnée origine)</text>
+          <line x1="160" y1="75" x2="200" y2="75" stroke="#1e293b" strokeWidth="1" strokeDasharray="3"/>
+          <line x1="200" y1="75" x2="200" y2="55" stroke="#1e293b" strokeWidth="1" strokeDasharray="3"/>
+          <text x="165" y="90" fill="#475569" fontSize="10">+1</text>
+          <text x="204" y="68" fill="#475569" fontSize="10">a (pente)</text>
+          <text x="130" y="15" fill="#D42E25" fontSize="12" fontWeight="bold">f(x) = ax + b</text>
+        </svg>
+
+        <H2>Calculer des images et des antécédents</H2>
+        <P>Soit f(x) = 2x + 3.</P>
+        <UL>
+          <LI><strong>Image de 4 :</strong> f(4) = 2×4 + 3 = <strong>11</strong></LI>
+          <LI><strong>Antécédent de 9 :</strong> on résout 2x + 3 = 9 → 2x = 6 → x = <strong>3</strong></LI>
+        </UL>
+
+        <H2>Trouver l'équation depuis deux points</H2>
+        <P>On connaît deux points : A(1 ; 5) et B(3 ; 9). Trouver f(x) = ax + b.</P>
+        <UL>
+          <LI>a = (9 − 5)/(3 − 1) = 4/2 = <strong>2</strong></LI>
+          <LI>On remplace dans f(x) = 2x + b avec le point A : 5 = 2×1 + b → b = <strong>3</strong></LI>
+          <LI>Donc f(x) = 2x + 3 ✓</LI>
+        </UL>
+
+        <H2>Fonctions linéaires : le cas particulier</H2>
+        <P>Une fonction linéaire est une fonction affine avec b = 0 : f(x) = ax. Sa droite passe toujours par l'origine.</P>
+
+        <H2>Sens de variation</H2>
+        <UL>
+          <LI>Si a {">"} 0 : f est <strong>croissante</strong> (la droite monte de gauche à droite).</LI>
+          <LI>Si a {"<"} 0 : f est <strong>décroissante</strong> (la droite descend).</LI>
+          <LI>Si a = 0 : f est <strong>constante</strong> (droite horizontale).</LI>
+        </UL>
+      </>
+    ),
+    faq: [
+      { q: "Quelle est la différence entre une fonction linéaire et une fonction affine ?", a: "Une fonction linéaire est f(x) = ax (b = 0, passe par l'origine). Une fonction affine est f(x) = ax + b (cas général). Toute fonction linéaire est affine, mais pas l'inverse." },
+      { q: "Comment tracer la droite représentative ?", a: "On calcule deux images (par exemple f(0) et f(1)), on place les deux points correspondants, et on trace la droite qui passe par ces points." },
+      { q: "Le coefficient directeur peut-il être négatif ?", a: "Oui — un coefficient directeur négatif signifie que la fonction est décroissante : quand x augmente, f(x) diminue." },
+    ],
+  },
+
+  {
+    slug: "statistiques-moyenne-mediane-quartiles-3eme",
+    title: "Statistiques en 3ème — moyenne, médiane, quartiles et étendue expliqués",
+    description: "Calculer et interpréter la moyenne, la médiane, les quartiles et l'étendue en 3ème. Méthode pas à pas avec un exemple complet corrigé.",
+    date: "2026-04-20",
+    category: "Mathématiques",
+    readingMinutes: 5,
+    cover: "/images/hero-photo.jpg",
+    intro: "Les statistiques au collège se résument à quelques indicateurs clés. L'essentiel n'est pas de savoir les calculer mécaniquement — c'est de comprendre ce qu'ils disent sur une série de données.",
+    body: (
+      <>
+        <H2>Les indicateurs à maîtriser</H2>
+        <UL>
+          <LI><strong>La moyenne</strong> — la valeur équilibrée de la série.</LI>
+          <LI><strong>La médiane</strong> — la valeur qui partage la série en deux moitiés égales.</LI>
+          <LI><strong>Les quartiles Q1 et Q3</strong> — les valeurs qui partagent la série en quarts.</LI>
+          <LI><strong>L'étendue</strong> — la différence entre la valeur max et la valeur min.</LI>
+        </UL>
+
+        <H2>Exemple complet</H2>
+        <P>Série de notes d'une classe : 8, 12, 14, 10, 18, 11, 15, 9, 13, 16</P>
+        <P><strong>Étape 1 — Trier la série dans l'ordre croissant :</strong></P>
+        <P>8, 9, 10, 11, 12, 13, 14, 15, 16, 18 (10 valeurs)</P>
+
+        <P><strong>Étape 2 — Calculer la moyenne :</strong></P>
+        <UL>
+          <LI>Somme = 8+9+10+11+12+13+14+15+16+18 = 126</LI>
+          <LI>Moyenne = 126/10 = <strong>12,6</strong></LI>
+        </UL>
+
+        <P><strong>Étape 3 — Trouver la médiane :</strong></P>
+        <UL>
+          <LI>10 valeurs → la médiane est la moyenne des 5e et 6e valeurs.</LI>
+          <LI>5e valeur = 12, 6e valeur = 13</LI>
+          <LI>Médiane = (12 + 13)/2 = <strong>12,5</strong></LI>
+        </UL>
+
+        <P><strong>Étape 4 — Calculer Q1 et Q3 :</strong></P>
+        <UL>
+          <LI>Q1 = médiane de la moitié inférieure (8, 9, 10, 11, 12) = <strong>10</strong></LI>
+          <LI>Q3 = médiane de la moitié supérieure (13, 14, 15, 16, 18) = <strong>15</strong></LI>
+          <LI>Intervalle interquartile = Q3 − Q1 = 15 − 10 = <strong>5</strong></LI>
+        </UL>
+
+        <P><strong>Étape 5 — Étendue :</strong></P>
+        <UL>
+          <LI>Étendue = 18 − 8 = <strong>10</strong></LI>
+        </UL>
+
+        <H2>Interpréter les résultats</H2>
+        <UL>
+          <LI>La moyenne (12,6) et la médiane (12,5) sont très proches → la série est bien équilibrée, sans valeur aberrante.</LI>
+          <LI>50 % des élèves ont une note entre Q1 = 10 et Q3 = 15.</LI>
+          <LI>L'étendue de 10 points montre une dispersion modérée.</LI>
+        </UL>
+
+        <H2>Erreurs classiques</H2>
+        <UL>
+          <LI><strong>Oublier de trier la série</strong> avant de chercher la médiane et les quartiles.</LI>
+          <LI><strong>Confondre médiane et moyenne</strong> — ce sont deux indicateurs différents.</LI>
+          <LI><strong>Médiane avec un nombre pair de valeurs</strong> : c'est la moyenne des deux valeurs centrales.</LI>
+        </UL>
+      </>
+    ),
+    faq: [
+      { q: "Quand utilise-t-on la médiane plutôt que la moyenne ?", a: "Quand la série contient des valeurs extrêmes (très hautes ou très basses). La médiane n'est pas influencée par ces valeurs, contrairement à la moyenne." },
+      { q: "Qu'est-ce que l'écart interquartile ?", a: "C'est Q3 − Q1. Il mesure la dispersion des 50 % centraux de la série. Plus il est petit, plus les valeurs sont concentrées autour de la médiane." },
+      { q: "Y a-t-il une différence entre effectif et fréquence ?", a: "Oui : l'effectif est le nombre brut de fois qu'une valeur apparaît. La fréquence est ce nombre divisé par le total — c'est un pourcentage de la série." },
+    ],
+  },
+
+  {
+    slug: "fonctions-lecture-graphique-tableau-variations-2nde",
+    title: "Fonctions en 2nde — lecture graphique et tableau de variations expliqués",
+    description: "Comment lire un graphique de fonction en seconde : image, antécédent, sens de variation, extremums. Méthode illustrée et tableau de variations pas à pas.",
+    date: "2026-04-15",
+    category: "Mathématiques",
+    readingMinutes: 6,
+    cover: "/images/hero-photo.jpg",
+    intro: "En seconde, les fonctions ne se calculent plus seulement — elles se lisent, se décrivent, se représentent. Ce chapitre fait trébucher beaucoup d'élèves parce que le vocabulaire est nouveau. Voici comment le maîtriser complètement.",
+    body: (
+      <>
+        <H2>Le vocabulaire essentiel</H2>
+        <UL>
+          <LI><strong>Image de x par f</strong> : le résultat f(x). Sur le graphe : partir de x sur l'axe des abscisses, monter jusqu'à la courbe, lire la hauteur → y.</LI>
+          <LI><strong>Antécédent de y par f</strong> : la valeur x telle que f(x) = y. Sur le graphe : partir de y sur l'axe des ordonnées, aller horizontalement jusqu'à la courbe, descendre → x.</LI>
+          <LI><strong>Extremum</strong> : maximum ou minimum local d'une fonction.</LI>
+        </UL>
+        <svg viewBox="0 0 290 190" width="100%" style={{maxWidth:"360px",display:"block",margin:"1.5rem auto",borderRadius:"8px",border:"1px solid #e2e8f0",background:"white"}} aria-label="Lecture graphique d'une fonction">
+          <line x1="20" y1="100" x2="270" y2="100" stroke="#94a3b8" strokeWidth="1.5"/>
+          <line x1="100" y1="10" x2="100" y2="180" stroke="#94a3b8" strokeWidth="1.5"/>
+          <path d="M 30,160 C 70,160 80,40 145,40 C 210,40 230,140 265,130" fill="none" stroke="#D42E25" strokeWidth="2.5"/>
+          <circle cx="145" cy="40" r="4" fill="#F9BC15"/>
+          <text x="152" y="38" fill="#92400e" fontSize="10">maximum</text>
+          <line x1="190" y1="100" x2="190" y2="112" stroke="#475569" strokeWidth="1" strokeDasharray="3"/>
+          <line x1="100" y1="112" x2="190" y2="112" stroke="#475569" strokeWidth="1" strokeDasharray="3"/>
+          <text x="190" y="115" fill="#475569" fontSize="9" textAnchor="middle">x</text>
+          <text x="95" y="116" fill="#475569" fontSize="9" textAnchor="end">f(x)</text>
+          <text x="155" y="185" fill="#D42E25" fontSize="11" fontWeight="bold">y = f(x)</text>
+        </svg>
+
+        <H2>Construire un tableau de variations</H2>
+        <P>Le tableau de variations résume le comportement de la fonction : là où elle monte, là où elle descend, et ses valeurs aux extremums.</P>
+        <P><strong>Exemple :</strong> f est croissante sur [−3 ; 2] avec f(−3) = −4 et f(2) = 6, puis décroissante sur [2 ; 5] avec f(5) = 1.</P>
+        <UL>
+          <LI>Ligne x : −3 → 2 → 5</LI>
+          <LI>Ligne f(x) : flèche montante de −4 à 6, puis flèche descendante de 6 à 1</LI>
+          <LI>Maximum : f(2) = 6</LI>
+        </UL>
+
+        <H2>Résoudre f(x) = k graphiquement</H2>
+        <P>Pour résoudre f(x) = 3 graphiquement :</P>
+        <UL>
+          <LI>Tracer la droite horizontale y = 3</LI>
+          <LI>Repérer les intersections avec la courbe de f</LI>
+          <LI>Lire les abscisses des points d'intersection : ce sont les solutions</LI>
+        </UL>
+
+        <H2>Résoudre f(x) {">"} k graphiquement</H2>
+        <P>Pour f(x) {">"} 3 : repérer les intervalles où la courbe est <em>au-dessus</em> de la droite y = 3. Lire les bornes sur l'axe des x.</P>
+      </>
+    ),
+    faq: [
+      { q: "Comment savoir si une fonction est croissante ou décroissante sur un graphe ?", a: "On lit de gauche à droite : si la courbe monte, la fonction est croissante. Si elle descend, elle est décroissante." },
+      { q: "Un antécédent est-il toujours unique ?", a: "Non — une valeur y peut avoir plusieurs antécédents si la courbe croise plusieurs fois la hauteur y. Par exemple, un cosinus a une infinité d'antécédents pour chaque valeur." },
+      { q: "Quelle est la différence entre un maximum global et un maximum local ?", a: "Un maximum global est la plus grande valeur atteinte sur tout le domaine. Un maximum local est une valeur plus grande que tous les voisins proches, mais pas forcément la plus grande globalement." },
+    ],
+  },
+
+  {
+    slug: "systemes-equations-substitution-combinaison",
+    title: "Systèmes d'équations en 2nde — substitution et combinaison expliqués",
+    description: "Comment résoudre un système de deux équations à deux inconnues en seconde. Méthode de substitution et méthode par combinaison, avec exemples corrigés.",
+    date: "2026-04-10",
+    category: "Mathématiques",
+    readingMinutes: 6,
+    cover: "/images/hero-photo.jpg",
+    intro: "Un système d'équations, c'est deux équations avec deux inconnues (souvent x et y) à satisfaire simultanément. Il existe deux méthodes pour les résoudre : la substitution et la combinaison linéaire. On choisit la plus rapide selon la forme du système.",
+    body: (
+      <>
+        <H2>Méthode 1 — La substitution</H2>
+        <P>On isole une inconnue dans l'une des équations, puis on remplace dans l'autre.</P>
+        <P><strong>Exemple :</strong></P>
+        <UL>
+          <LI>{"(1) x + y = 10"}</LI>
+          <LI>{"(2) 3x − y = 6"}</LI>
+        </UL>
+        <UL>
+          <LI>De (1) : x = 10 − y</LI>
+          <LI>On substitue dans (2) : 3(10 − y) − y = 6</LI>
+          <LI>30 − 3y − y = 6 → −4y = −24 → <strong>y = 6</strong></LI>
+          <LI>x = 10 − 6 = <strong>4</strong></LI>
+          <LI>Vérification (2) : 3×4 − 6 = 12 − 6 = 6 ✓</LI>
+        </UL>
+
+        <H2>Méthode 2 — La combinaison linéaire</H2>
+        <P>On additionne (ou soustrait) les équations pour éliminer une inconnue.</P>
+        <P><strong>Exemple :</strong></P>
+        <UL>
+          <LI>{"(1) 2x + 3y = 13"}</LI>
+          <LI>{"(2) 2x − y = 1"}</LI>
+        </UL>
+        <UL>
+          <LI>(1) − (2) : (2x + 3y) − (2x − y) = 13 − 1</LI>
+          <LI>4y = 12 → <strong>y = 3</strong></LI>
+          <LI>Dans (2) : 2x − 3 = 1 → 2x = 4 → <strong>x = 2</strong></LI>
+          <LI>Vérification (1) : 2×2 + 3×3 = 4 + 9 = 13 ✓</LI>
+        </UL>
+
+        <H2>Quand utiliser quelle méthode ?</H2>
+        <UL>
+          <LI><strong>Substitution :</strong> quand une inconnue est facile à isoler (coefficient 1 ou −1).</LI>
+          <LI><strong>Combinaison :</strong> quand les coefficients d'une même inconnue sont identiques ou opposés dans les deux équations.</LI>
+        </UL>
+
+        <H2>Cas particuliers</H2>
+        <UL>
+          <LI><strong>Système sans solution :</strong> on obtient une absurdité comme 0 = 5. Les droites sont parallèles.</LI>
+          <LI><strong>Infinité de solutions :</strong> on obtient 0 = 0. Les deux équations représentent la même droite.</LI>
+        </UL>
+      </>
+    ),
+    faq: [
+      { q: "Un système peut-il avoir plus de deux solutions ?", a: "Un système de deux équations du premier degré à deux inconnues a soit une solution unique, soit aucune, soit une infinité — jamais exactement deux." },
+      { q: "Peut-on toujours vérifier la solution ?", a: "Oui, et c'est fortement conseillé. On remplace x et y trouvés dans les deux équations et on vérifie que les deux égalités sont satisfaites." },
+      { q: "Comment résoudre un système avec trois inconnues ?", a: "On applique la même logique en cascades : on élimine une inconnue entre deux paires d'équations pour se ramener à un système à deux inconnues." },
+    ],
+  },
+
+  {
+    slug: "vecteurs-introduction-calculs-2nde",
+    title: "Vecteurs en 2nde — coordonnées, norme et opérations expliquées",
+    description: "Introduction aux vecteurs en seconde : coordonnées, norme, addition, multiplication par un scalaire et colinéarité. Méthode et exemples corrigés.",
+    date: "2026-04-05",
+    category: "Mathématiques",
+    readingMinutes: 6,
+    cover: "/images/hero-photo.jpg",
+    intro: "Les vecteurs sont un outil fondamental qui traverse toutes les branches des maths et de la physique. En seconde, on en pose les bases : coordonnées, opérations, colinéarité. Ces notions reviendront en première et terminale — autant les comprendre bien dès maintenant.",
+    body: (
+      <>
+        <H2>Qu'est-ce qu'un vecteur ?</H2>
+        <P>Un vecteur représente un <strong>déplacement</strong> : il a une direction, un sens et une longueur (norme). Deux vecteurs sont égaux s'ils ont la même direction, le même sens et la même norme — peu importe leur position.</P>
+        <svg viewBox="0 0 280 170" width="100%" style={{maxWidth:"340px",display:"block",margin:"1.5rem auto",borderRadius:"8px",border:"1px solid #e2e8f0",background:"white"}} aria-label="Vecteur dans un repère">
+          <line x1="20" y1="120" x2="260" y2="120" stroke="#94a3b8" strokeWidth="1.5"/>
+          <line x1="100" y1="15" x2="100" y2="155" stroke="#94a3b8" strokeWidth="1.5"/>
+          <defs><marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#D42E25"/></marker></defs>
+          <line x1="60" y1="100" x2="190" y2="55" stroke="#D42E25" strokeWidth="2.5" markerEnd="url(#arrow)"/>
+          <circle cx="60" cy="100" r="3" fill="#1e293b"/>
+          <text x="50" y="113" fill="#1e293b" fontSize="11">A(1;2)</text>
+          <circle cx="190" cy="55" r="3" fill="#1e293b"/>
+          <text x="195" y="53" fill="#1e293b" fontSize="11">B(4;5)</text>
+          <text x="100" y="140" textAnchor="middle" fill="#D42E25" fontSize="12" fontWeight="bold">AB⃗ = (3 ; 3)</text>
+        </svg>
+
+        <H2>Coordonnées d'un vecteur</H2>
+        <P>Si A(x_A ; y_A) et B(x_B ; y_B), alors :</P>
+        <UL>
+          <LI>AB⃗ = (x_B − x_A ; y_B − y_A)</LI>
+          <LI><strong>Exemple :</strong> A(1 ; 2) et B(4 ; 5) → AB⃗ = (3 ; 3)</LI>
+        </UL>
+
+        <H2>Norme d'un vecteur</H2>
+        <P>La norme (longueur) de u⃗ = (a ; b) est :</P>
+        <UL>
+          <LI>‖u⃗‖ = √(a² + b²)</LI>
+          <LI><strong>Exemple :</strong> u⃗ = (3 ; 4) → ‖u⃗‖ = √(9 + 16) = √25 = <strong>5</strong></LI>
+        </UL>
+
+        <H2>Addition et multiplication par un scalaire</H2>
+        <UL>
+          <LI>u⃗ + v⃗ : on additionne les coordonnées. (2;3) + (1;−1) = (3;2)</LI>
+          <LI>k × u⃗ : on multiplie chaque coordonnée par k. 3×(2;1) = (6;3)</LI>
+        </UL>
+
+        <H2>Vecteurs colinéaires</H2>
+        <P>u⃗ = (a ; b) et v⃗ = (c ; d) sont colinéaires si et seulement si <strong>ad − bc = 0</strong>.</P>
+        <UL>
+          <LI><strong>Exemple :</strong> u⃗ = (2 ; 4) et v⃗ = (1 ; 2)</LI>
+          <LI>ad − bc = 2×2 − 4×1 = 4 − 4 = 0 → colinéaires ✓</LI>
+          <LI>Application : si AB⃗ et AC⃗ sont colinéaires, A, B, C sont alignés.</LI>
+        </UL>
+      </>
+    ),
+    faq: [
+      { q: "Quelle est la différence entre un vecteur et un segment ?", a: "Un segment a juste une longueur. Un vecteur a une longueur, une direction et un sens. Deux segments de même longueur mais d'orientations différentes sont différents en tant que vecteurs." },
+      { q: "Qu'est-ce que le vecteur nul ?", a: "C'est le vecteur de coordonnées (0;0), de norme 0. Il est colinéaire à n'importe quel vecteur." },
+      { q: "Comment démontrer que trois points sont alignés avec les vecteurs ?", a: "On calcule AB⃗ et AC⃗, puis on vérifie leur colinéarité avec le critère ad−bc = 0. Si c'est le cas, A, B, C sont alignés." },
+    ],
+  },
+
+  {
+    slug: "probabilites-vocabulaire-calculs-2nde",
+    title: "Probabilités en 2nde — vocabulaire, règles de calcul et exemples corrigés",
+    description: "Maîtriser les bases des probabilités en seconde : univers, événement, P(A∪B), P(A∩B), événement contraire. Méthode et exemples pas à pas.",
+    date: "2026-04-01",
+    category: "Mathématiques",
+    readingMinutes: 5,
+    cover: "/images/hero-photo.jpg",
+    intro: "Les probabilités en seconde introduisent un vocabulaire précis qu'il faut maîtriser avant de pouvoir calculer quoi que ce soit. Une fois ce vocabulaire en place, les calculs deviennent mécaniques.",
+    body: (
+      <>
+        <H2>Le vocabulaire fondamental</H2>
+        <UL>
+          <LI><strong>Expérience aléatoire :</strong> une expérience dont on ne peut pas prédire le résultat à l'avance (lancer un dé, tirer une carte…).</LI>
+          <LI><strong>Univers Ω :</strong> l'ensemble de tous les résultats possibles.</LI>
+          <LI><strong>Événement A :</strong> un sous-ensemble de Ω.</LI>
+          <LI><strong>P(A) :</strong> la probabilité de A — un nombre entre 0 et 1.</LI>
+        </UL>
+
+        <H2>Les règles de calcul</H2>
+        <UL>
+          <LI><strong>Événement contraire :</strong> P(Ā) = 1 − P(A)</LI>
+          <LI><strong>Réunion :</strong> P(A ∪ B) = P(A) + P(B) − P(A ∩ B)</LI>
+          <LI><strong>Événements incompatibles</strong> (A ∩ B = ∅) : P(A ∪ B) = P(A) + P(B)</LI>
+        </UL>
+
+        <H2>Exemple complet</H2>
+        <P>On tire une carte au hasard dans un jeu de 52 cartes. A = "obtenir un cœur", B = "obtenir un as".</P>
+        <UL>
+          <LI>P(A) = 13/52 = 1/4</LI>
+          <LI>P(B) = 4/52 = 1/13</LI>
+          <LI>A ∩ B = "as de cœur" → P(A ∩ B) = 1/52</LI>
+          <LI>P(A ∪ B) = 1/4 + 1/13 − 1/52 = 13/52 + 4/52 − 1/52 = <strong>16/52 = 4/13</strong></LI>
+        </UL>
+
+        <H2>Probabilité sur un tableau à double entrée</H2>
+        <P>On lit directement les effectifs dans le tableau, puis on divise par l'effectif total. Toujours vérifier que la somme de toutes les probabilités vaut bien 1.</P>
+
+        <H2>Les erreurs classiques</H2>
+        <UL>
+          <LI><strong>Oublier de soustraire P(A ∩ B)</strong> dans la formule de la réunion — sinon on compte deux fois l'intersection.</LI>
+          <LI><strong>Confondre "et" (∩) et "ou" (∪)</strong> — "A ou B" inclut les deux.</LI>
+          <LI><strong>P supérieure à 1</strong> — impossible. Si on trouve un résultat {">"} 1, il y a une erreur de calcul.</LI>
+        </UL>
+      </>
+    ),
+    faq: [
+      { q: "Quelle est la différence entre P(A ∩ B) et P(A) × P(B) ?", a: "P(A) × P(B) ne vaut P(A ∩ B) que si A et B sont indépendants. Toujours vérifier l'indépendance avant d'utiliser cette multiplication." },
+      { q: "Comment construire l'univers d'une expérience ?", a: "On liste tous les résultats possibles de façon exhaustive et sans répétition. Pour deux dés : 36 issues (6×6)." },
+      { q: "Qu'est-ce que l'équiprobabilité ?", a: "Quand tous les résultats ont la même probabilité. Dans ce cas, P(A) = nombre de résultats favorables / nombre total de résultats." },
+    ],
+  },
+
+  {
+    slug: "equation-second-degre-discriminant",
+    title: "Équation du second degré — méthode complète avec le discriminant",
+    description: "Comment résoudre une équation du second degré ax²+bx+c=0 en 1ère et terminale. Discriminant, trois cas, forme factorisée et exemples corrigés.",
+    date: "2026-03-25",
+    category: "Mathématiques",
+    readingMinutes: 7,
+    cover: "/images/hero-photo.jpg",
+    intro: "L'équation du second degré est l'une des plus importantes de tout le lycée. Elle revient dans l'étude des fonctions, les suites, les probabilités et même la physique. Voici la méthode complète, pas à pas, avec les trois cas du discriminant.",
+    body: (
+      <>
+        <H2>La forme générale</H2>
+        <P>Toute équation du second degré peut s'écrire sous la forme : <strong>ax² + bx + c = 0</strong> avec a ≠ 0.</P>
+        <svg viewBox="0 0 300 180" width="100%" style={{maxWidth:"360px",display:"block",margin:"1.5rem auto",borderRadius:"8px",border:"1px solid #e2e8f0",background:"white"}} aria-label="Parabole avec racines">
+          <line x1="20" y1="120" x2="280" y2="120" stroke="#94a3b8" strokeWidth="1.5"/>
+          <line x1="150" y1="10" x2="150" y2="170" stroke="#94a3b8" strokeWidth="1.5"/>
+          <path d="M 60,160 Q 150,30 240,160" fill="none" stroke="#D42E25" strokeWidth="2.5"/>
+          <circle cx="88" cy="120" r="5" fill="#F9BC15" stroke="#92400e" strokeWidth="1.5"/>
+          <circle cx="212" cy="120" r="5" fill="#F9BC15" stroke="#92400e" strokeWidth="1.5"/>
+          <text x="82" y="140" textAnchor="middle" fill="#92400e" fontSize="11">x₁</text>
+          <text x="218" y="140" textAnchor="middle" fill="#92400e" fontSize="11">x₂</text>
+          <text x="148" y="42" textAnchor="end" fill="#D42E25" fontSize="11">sommet</text>
+          <circle cx="150" cy="35" r="3" fill="#D42E25"/>
+          <text x="200" y="20" fill="#475569" fontSize="11">Δ {">"} 0 : deux racines</text>
+        </svg>
+
+        <H2>Le discriminant Δ</H2>
+        <P><strong>Δ = b² − 4ac</strong></P>
+
+        <H2>Cas 1 : Δ {">"} 0 — deux solutions distinctes</H2>
+        <UL>
+          <LI>x₁ = (−b − √Δ) / (2a)</LI>
+          <LI>x₂ = (−b + √Δ) / (2a)</LI>
+          <LI>Forme factorisée : a(x − x₁)(x − x₂)</LI>
+        </UL>
+
+        <H2>Cas 2 : Δ = 0 — une solution double</H2>
+        <UL>
+          <LI>x₀ = −b / (2a)</LI>
+          <LI>Forme factorisée : a(x − x₀)²</LI>
+        </UL>
+
+        <H2>Cas 3 : Δ {"<"} 0 — pas de solution réelle</H2>
+        <UL>
+          <LI>L'équation n'a pas de solution dans ℝ.</LI>
+          <LI>La parabole ne coupe pas l'axe des x.</LI>
+        </UL>
+
+        <H2>Exemple complet : résoudre 2x² − 7x + 3 = 0</H2>
+        <UL>
+          <LI>a = 2, b = −7, c = 3</LI>
+          <LI>Δ = (−7)² − 4×2×3 = 49 − 24 = <strong>25</strong></LI>
+          <LI>√Δ = 5</LI>
+          <LI>x₁ = (7 − 5)/4 = 2/4 = <strong>1/2</strong></LI>
+          <LI>x₂ = (7 + 5)/4 = 12/4 = <strong>3</strong></LI>
+          <LI>Forme factorisée : 2(x − 1/2)(x − 3) = (2x − 1)(x − 3)</LI>
+          <LI>Vérification : (2×3−1)(3−3) = 5×0 = 0 ✓ et (2×0,5−1)(0,5−3) = 0×(−2,5) = 0 ✓</LI>
+        </UL>
+
+        <H2>Les erreurs classiques</H2>
+        <UL>
+          <LI><strong>Oublier a dans la formule</strong> — le dénominateur est 2a, pas 2.</LI>
+          <LI><strong>Signe de b</strong> — dans −b/(2a), c'est l'opposé de b. Si b = −7, alors −b = +7.</LI>
+          <LI><strong>Ne pas vérifier le signe de Δ</strong> avant d'appliquer les formules.</LI>
+        </UL>
+      </>
+    ),
+    faq: [
+      { q: "Peut-on toujours factoriser un trinôme du second degré ?", a: "Seulement si Δ ≥ 0. Si Δ < 0, le trinôme ne se factorise pas dans ℝ." },
+      { q: "Comment résoudre une équation qui n'est pas directement sous forme ax²+bx+c=0 ?", a: "On développe, on regroupe tout d'un côté, et on l'amène sous forme standard avant de calculer le discriminant." },
+      { q: "À quoi sert la forme factorisée ?", a: "Elle permet de résoudre des inéquations du second degré et d'étudier le signe du trinôme — très utile pour les tableaux de signes en terminale." },
+    ],
+  },
+
+  {
+    slug: "derivee-calcul-tableau-variations-lycee",
+    title: "La dérivée en 1ère — calcul, règles et tableau de variations",
+    description: "Comment calculer la dérivée d'une fonction en 1ère et construire un tableau de variations. Formules essentielles, règles de dérivation et exemples corrigés.",
+    date: "2026-03-15",
+    category: "Mathématiques",
+    readingMinutes: 7,
+    cover: "/images/hero-photo.jpg",
+    intro: "La dérivée est l'outil central de l'étude de fonctions au lycée. Elle permet de savoir quand une fonction monte, quand elle descend, et où elle atteint ses extremums. Voici la méthode complète, des formules de base au tableau de variations.",
+    body: (
+      <>
+        <H2>Les formules de dérivation à connaître</H2>
+        <UL>
+          <LI>(xⁿ)' = nxⁿ⁻¹</LI>
+          <LI>(k)' = 0 (constante)</LI>
+          <LI>(ku)' = ku'</LI>
+          <LI>(u + v)' = u' + v'</LI>
+          <LI>(uv)' = u'v + uv'</LI>
+          <LI>(u/v)' = (u'v − uv')/v²</LI>
+          <LI>(√x)' = 1/(2√x)</LI>
+          <LI>(eˣ)' = eˣ</LI>
+          <LI>(ln x)' = 1/x</LI>
+        </UL>
+        <svg viewBox="0 0 290 180" width="100%" style={{maxWidth:"350px",display:"block",margin:"1.5rem auto",borderRadius:"8px",border:"1px solid #e2e8f0",background:"white"}} aria-label="Courbe et tangente en un point">
+          <line x1="20" y1="120" x2="270" y2="120" stroke="#94a3b8" strokeWidth="1.5"/>
+          <line x1="120" y1="10" x2="120" y2="170" stroke="#94a3b8" strokeWidth="1.5"/>
+          <path d="M 30,165 C 80,160 100,120 150,65 C 190,25 230,15 265,10" fill="none" stroke="#D42E25" strokeWidth="2.5"/>
+          <circle cx="150" cy="65" r="4" fill="#1e293b"/>
+          <line x1="90" y1="101" x2="210" y2="29" stroke="#F9BC15" strokeWidth="2" strokeDasharray="5"/>
+          <text x="215" y="28" fill="#92400e" fontSize="10">tangente</text>
+          <text x="160" y="60" fill="#475569" fontSize="10">f'(a) = pente</text>
+        </svg>
+
+        <H2>Exemple : dériver f(x) = 2x³ − 9x² + 12x − 4</H2>
+        <UL>
+          <LI>f'(x) = 3×2x² − 2×9x + 12</LI>
+          <LI>f'(x) = <strong>6x² − 18x + 12</strong></LI>
+        </UL>
+
+        <H2>Construire le tableau de variations</H2>
+        <P>Le signe de f'(x) donne le sens de variation de f :</P>
+        <UL>
+          <LI>f'(x) {">"} 0 → f est <strong>croissante</strong></LI>
+          <LI>f'(x) {"<"} 0 → f est <strong>décroissante</strong></LI>
+          <LI>f'(x) = 0 → extremum potentiel</LI>
+        </UL>
+        <P><strong>Suite de l'exemple :</strong> Résoudre f'(x) = 0</P>
+        <UL>
+          <LI>6x² − 18x + 12 = 0 → x² − 3x + 2 = 0</LI>
+          <LI>Δ = 9 − 8 = 1 → x₁ = 1 et x₂ = 2</LI>
+          <LI>f'(x) = 6(x−1)(x−2)</LI>
+          <LI>f' {">"} 0 sur ]−∞;1[ et ]2;+∞[ → f croissante</LI>
+          <LI>f' {"<"} 0 sur ]1;2[ → f décroissante</LI>
+          <LI>f(1) = 2−9+12−4 = <strong>1</strong> (maximum local)</LI>
+          <LI>f(2) = 16−36+24−4 = <strong>0</strong> (minimum local)</LI>
+        </UL>
+
+        <H2>Les erreurs à éviter</H2>
+        <UL>
+          <LI><strong>Appliquer (uv)' = u'v'</strong> — faux. La bonne formule est u'v + uv'.</LI>
+          <LI><strong>Oublier de résoudre f'(x) = 0</strong> pour trouver les extremums.</LI>
+          <LI><strong>Confondre f'(a) = 0 avec un extremum garanti</strong> — c'est une condition nécessaire mais pas toujours suffisante.</LI>
+        </UL>
+      </>
+    ),
+    faq: [
+      { q: "Quelle est la signification géométrique de la dérivée ?", a: "f'(a) est la pente de la tangente à la courbe de f au point d'abscisse a. Si f'(a) > 0, la tangente monte ; si f'(a) < 0, elle descend." },
+      { q: "La dérivée d'une somme est-elle toujours la somme des dérivées ?", a: "Oui — (u+v)' = u'+v'. En revanche, (uv)' ≠ u'v'. Le produit a sa propre règle." },
+      { q: "Comment étudier les variations d'une fraction de fonctions ?", a: "On calcule la dérivée avec la règle du quotient (u'v−uv')/v², puis on étudie son signe. Attention : le dénominateur v ne doit pas s'annuler." },
+    ],
+  },
+
+  {
+    slug: "suites-arithmetiques-geometriques-methode",
+    title: "Suites arithmétiques et géométriques — méthode complète en 1ère",
+    description: "Comprendre et calculer les suites arithmétiques et géométriques en première : formule du terme général, somme des termes et sens de variation.",
+    date: "2026-03-10",
+    category: "Mathématiques",
+    readingMinutes: 7,
+    cover: "/images/hero-photo.jpg",
+    intro: "Les suites sont un des chapitres les plus importants de la première — et l'un des plus bien notés aux examens quand on maîtrise la méthode. Il y a deux types principaux : arithmétique et géométrique. Voici tout ce qu'il faut savoir.",
+    body: (
+      <>
+        <H2>Les suites arithmétiques</H2>
+        <P>Une suite est arithmétique si on passe d'un terme au suivant en <strong>ajoutant toujours la même valeur</strong> (la raison r).</P>
+        <UL>
+          <LI><strong>Terme général :</strong> uₙ = u₀ + n×r (ou uₙ = u₁ + (n−1)×r)</LI>
+          <LI><strong>Somme des n premiers termes :</strong> Sₙ = n × (u₁ + uₙ) / 2</LI>
+          <LI><strong>Sens de variation :</strong> croissante si r {">"} 0, décroissante si r {"<"} 0</LI>
+        </UL>
+        <P><strong>Exemple :</strong> u₁ = 3, r = 5. Calculer u₁₀ et la somme des 10 premiers termes.</P>
+        <UL>
+          <LI>u₁₀ = 3 + (10−1)×5 = 3 + 45 = <strong>48</strong></LI>
+          <LI>S₁₀ = 10 × (3 + 48)/2 = 10 × 25,5 = <strong>255</strong></LI>
+        </UL>
+
+        <H2>Les suites géométriques</H2>
+        <P>Une suite est géométrique si on passe d'un terme au suivant en <strong>multipliant toujours par la même valeur</strong> (la raison q).</P>
+        <UL>
+          <LI><strong>Terme général :</strong> uₙ = u₀ × qⁿ (ou uₙ = u₁ × qⁿ⁻¹)</LI>
+          <LI><strong>Somme des n premiers termes (q ≠ 1) :</strong> Sₙ = u₁ × (1 − qⁿ) / (1 − q)</LI>
+        </UL>
+        <P><strong>Exemple :</strong> u₁ = 2, q = 3. Calculer u₅.</P>
+        <UL>
+          <LI>u₅ = 2 × 3⁴ = 2 × 81 = <strong>162</strong></LI>
+        </UL>
+
+        <H2>Comment reconnaître le type d'une suite ?</H2>
+        <UL>
+          <LI>Calculer uₙ₊₁ − uₙ : si c'est constant → <strong>arithmétique</strong></LI>
+          <LI>Calculer uₙ₊₁ / uₙ : si c'est constant → <strong>géométrique</strong></LI>
+        </UL>
+
+        <H2>Le raisonnement par récurrence (introduction)</H2>
+        <P>Pour démontrer qu'une propriété est vraie pour tout n, on utilise le raisonnement par récurrence :</P>
+        <UL>
+          <LI><strong>Initialisation :</strong> vérifier pour n = 0 (ou n = 1).</LI>
+          <LI><strong>Hérédité :</strong> supposer vrai au rang n et démontrer au rang n+1.</LI>
+          <LI><strong>Conclusion :</strong> la propriété est vraie pour tout n.</LI>
+        </UL>
+
+        <H2>Erreurs fréquentes</H2>
+        <UL>
+          <LI><strong>Confondre u₀ et u₁</strong> dans la formule du terme général.</LI>
+          <LI><strong>Oublier l'exposant dans la suite géométrique</strong> : uₙ = u₁ × qⁿ⁻¹, pas u₁ × q×n.</LI>
+          <LI><strong>Utiliser la formule de somme avec q = 1</strong> — dans ce cas Sₙ = n × u₁.</LI>
+        </UL>
+      </>
+    ),
+    faq: [
+      { q: "Comment savoir à quel rang n une suite dépasse une valeur donnée ?", a: "On résout l'inéquation uₙ > valeur. Pour une suite arithmétique : u₁ + (n−1)r > valeur → on isole n. Pour une suite géométrique, on utilise la fonction logarithme." },
+      { q: "Une suite peut-elle être à la fois arithmétique et géométrique ?", a: "Oui — une suite constante (tous les termes égaux) est à la fois arithmétique (r = 0) et géométrique (q = 1)." },
+      { q: "Qu'est-ce qu'une suite bornée ?", a: "Une suite bornée est encadrée entre deux valeurs : il existe M et m tels que m ≤ uₙ ≤ M pour tout n. Une suite arithmétique de raison non nulle n'est pas bornée." },
+    ],
+  },
+
+  {
+    slug: "probabilites-conditionnelles-bayes",
+    title: "Probabilités conditionnelles et formule de Bayes en terminale",
+    description: "Maîtriser les probabilités conditionnelles en terminale : définition, arbre de probabilités, formule des probabilités totales et formule de Bayes.",
+    date: "2026-03-05",
+    category: "Mathématiques",
+    readingMinutes: 8,
+    cover: "/images/hero-photo.jpg",
+    intro: "Les probabilités conditionnelles sont un des sujets les plus redoutés en terminale — et pourtant les plus présents aux examens. La clé est de toujours construire un arbre avant de calculer quoi que ce soit.",
+    body: (
+      <>
+        <H2>La probabilité conditionnelle</H2>
+        <P>P(B|A) se lit "probabilité de B sachant A" — c'est la probabilité de B si on sait déjà que A est réalisé.</P>
+        <UL>
+          <LI><strong>Formule :</strong> P(B|A) = P(A ∩ B) / P(A) (avec P(A) ≠ 0)</LI>
+          <LI>Ou encore : P(A ∩ B) = P(A) × P(B|A)</LI>
+        </UL>
+        <svg viewBox="0 0 300 190" width="100%" style={{maxWidth:"360px",display:"block",margin:"1.5rem auto",borderRadius:"8px",border:"1px solid #e2e8f0",background:"white"}} aria-label="Arbre de probabilités">
+          <circle cx="40" cy="95" r="5" fill="#1e293b"/>
+          <line x1="45" y1="85" x2="120" y2="45" stroke="#94a3b8" strokeWidth="1.5"/>
+          <line x1="45" y1="105" x2="120" y2="145" stroke="#94a3b8" strokeWidth="1.5"/>
+          <circle cx="125" cy="45" r="5" fill="#D42E25"/>
+          <circle cx="125" cy="145" r="5" fill="#475569"/>
+          <line x1="130" y1="40" x2="210" y2="20" stroke="#94a3b8" strokeWidth="1.5"/>
+          <line x1="130" y1="50" x2="210" y2="70" stroke="#94a3b8" strokeWidth="1.5"/>
+          <line x1="130" y1="140" x2="210" y2="120" stroke="#94a3b8" strokeWidth="1.5"/>
+          <line x1="130" y1="150" x2="210" y2="170" stroke="#94a3b8" strokeWidth="1.5"/>
+          <text x="70" y="55" fill="#D42E25" fontSize="11" fontWeight="bold">A</text>
+          <text x="70" y="125" fill="#475569" fontSize="11">Ā</text>
+          <text x="180" y="18" fill="#1e293b" fontSize="10">B</text>
+          <text x="180" y="75" fill="#1e293b" fontSize="10">B̄</text>
+          <text x="180" y="118" fill="#1e293b" fontSize="10">B</text>
+          <text x="180" y="175" fill="#1e293b" fontSize="10">B̄</text>
+          <text x="215" y="20" fill="#475569" fontSize="9">P(A)×P(B|A)</text>
+          <text x="215" y="72" fill="#475569" fontSize="9">P(A)×P(B̄|A)</text>
+        </svg>
+
+        <H2>La formule des probabilités totales</H2>
+        <P>Si {"{"}A, Ā{"}"} est une partition de Ω :</P>
+        <UL>
+          <LI>P(B) = P(A ∩ B) + P(Ā ∩ B)</LI>
+          <LI>P(B) = P(A) × P(B|A) + P(Ā) × P(B|Ā)</LI>
+        </UL>
+
+        <H2>La formule de Bayes</H2>
+        <P>Elle permet d'"inverser" un arbre : connaissant B, quelle est la probabilité que A soit réalisé ?</P>
+        <UL>
+          <LI>P(A|B) = P(A ∩ B) / P(B) = [P(A) × P(B|A)] / P(B)</LI>
+        </UL>
+
+        <H2>Exemple corrigé : test médical</H2>
+        <P>Un test détecte une maladie. P(malade) = 0,01. P(test+ | malade) = 0,95. P(test+ | sain) = 0,02.</P>
+        <UL>
+          <LI>P(test+) = 0,01×0,95 + 0,99×0,02 = 0,0095 + 0,0198 = 0,0293</LI>
+          <LI>P(malade | test+) = 0,0095 / 0,0293 ≈ <strong>32,4 %</strong></LI>
+          <LI>Interprétation : même avec un test positif, seulement 32 % des personnes sont malades — à cause de la rareté de la maladie.</LI>
+        </UL>
+
+        <Q>C'est exactement ce résultat contre-intuitif que les jurys adorent poser au bac. Construire l'arbre d'abord, calculer ensuite — toujours dans cet ordre.</Q>
+      </>
+    ),
+    faq: [
+      { q: "Quelle est la différence entre événements indépendants et probabilités conditionnelles ?", a: "A et B sont indépendants si P(B|A) = P(B) — connaître A ne change pas la probabilité de B. Si P(B|A) ≠ P(B), les événements sont liés." },
+      { q: "Quand utilise-t-on la formule de Bayes ?", a: "Quand on veut 'remonter' dans l'arbre — connaissant le résultat final (B), on cherche quelle cause (A) est responsable." },
+      { q: "Faut-il toujours faire un arbre ?", a: "Oui, pour les exercices à deux étapes. Le tableau à double entrée est une alternative utile quand on a des effectifs." },
+    ],
+  },
+
+  {
+    slug: "nombres-complexes-forme-algebrique-terminale",
+    title: "Nombres complexes en terminale — forme algébrique, module et argument",
+    description: "Maîtriser les nombres complexes en terminale : forme algébrique, opérations, module, argument, forme trigonométrique et représentation dans le plan.",
+    date: "2026-02-25",
+    category: "Mathématiques",
+    readingMinutes: 8,
+    cover: "/images/hero-photo.jpg",
+    intro: "Les nombres complexes effrayent beaucoup d'élèves de terminale — à tort. Ce sont des outils puissants qui permettent de résoudre des équations sans solution réelle, et de représenter des transformations géométriques. Voici la méthode complète.",
+    body: (
+      <>
+        <H2>La forme algébrique z = a + bi</H2>
+        <UL>
+          <LI>a = partie réelle : Re(z)</LI>
+          <LI>b = partie imaginaire : Im(z)</LI>
+          <LI>i est le nombre imaginaire tel que i² = −1</LI>
+          <LI>Le conjugué de z = a+bi est z̄ = a−bi</LI>
+        </UL>
+        <svg viewBox="0 0 280 190" width="100%" style={{maxWidth:"340px",display:"block",margin:"1.5rem auto",borderRadius:"8px",border:"1px solid #e2e8f0",background:"white"}} aria-label="Plan complexe ou plan d'Argand">
+          <line x1="20" y1="120" x2="260" y2="120" stroke="#94a3b8" strokeWidth="1.5"/>
+          <line x1="120" y1="15" x2="120" y2="175" stroke="#94a3b8" strokeWidth="1.5"/>
+          <defs><marker id="arr2" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#D42E25"/></marker></defs>
+          <line x1="120" y1="120" x2="210" y2="60" stroke="#D42E25" strokeWidth="2" markerEnd="url(#arr2)"/>
+          <line x1="210" y1="120" x2="210" y2="60" stroke="#475569" strokeWidth="1" strokeDasharray="4"/>
+          <line x1="120" y1="60" x2="210" y2="60" stroke="#475569" strokeWidth="1" strokeDasharray="4"/>
+          <text x="218" y="65" fill="#1e293b" fontSize="11" fontWeight="bold">M(a+bi)</text>
+          <text x="165" y="138" fill="#475569" fontSize="11">a (réel)</text>
+          <text x="215" y="93" fill="#475569" fontSize="11">b (imag.)</text>
+          <text x="130" y="95" fill="#92400e" fontSize="10">|z| (module)</text>
+          <text x="238" y="122" fill="#94a3b8" fontSize="11">Re</text>
+          <text x="122" y="12" fill="#94a3b8" fontSize="11">Im</text>
+        </svg>
+
+        <H2>Opérations en forme algébrique</H2>
+        <P>Soient z₁ = 2+3i et z₂ = 1−i.</P>
+        <UL>
+          <LI><strong>Addition :</strong> z₁+z₂ = (2+1) + (3−1)i = 3+2i</LI>
+          <LI><strong>Multiplication :</strong> z₁×z₂ = (2+3i)(1−i) = 2−2i+3i−3i² = 2+i+3 = 5+i</LI>
+          <LI><strong>Division :</strong> z₁/z₂ = (2+3i)(1+i)/((1−i)(1+i)) = (2+2i+3i+3i²)/(1+1) = (−1+5i)/2</LI>
+        </UL>
+
+        <H2>Module et argument</H2>
+        <UL>
+          <LI><strong>Module :</strong> |z| = √(a² + b²)</LI>
+          <LI><strong>Argument :</strong> θ = arctan(b/a) (attention aux quadrants)</LI>
+          <LI><strong>Forme trigonométrique :</strong> z = |z|(cos θ + i sin θ)</LI>
+          <LI><strong>Formule d'Euler :</strong> z = |z|e^(iθ)</LI>
+        </UL>
+        <P><strong>Exemple :</strong> z = 1+i√3</P>
+        <UL>
+          <LI>|z| = √(1+3) = 2</LI>
+          <LI>θ = arctan(√3/1) = π/3</LI>
+          <LI>z = 2(cos(π/3) + i sin(π/3)) = 2e^(iπ/3)</LI>
+        </UL>
+
+        <H2>Résoudre az² + bz + c = 0 dans ℂ</H2>
+        <P>Si Δ {"<"} 0 dans ℝ, on pose Δ = −δ² avec δ {">"} 0, et les solutions sont z = (−b ± iδ)/(2a).</P>
+      </>
+    ),
+    faq: [
+      { q: "Pourquoi i² = −1 et pas quelque chose d'autre ?", a: "C'est une définition qui étend les nombres réels pour que l'équation x²+1=0 ait des solutions. C'est une construction mathématique cohérente, pas un 'tour de passe-passe'." },
+      { q: "Le module d'un complexe peut-il être négatif ?", a: "Non — le module est toujours positif ou nul (|z| = 0 uniquement si z = 0)." },
+      { q: "À quoi sert l'argument ?", a: "L'argument est l'angle que fait le vecteur OM avec l'axe réel dans le plan complexe. Il est essentiel pour la forme trigonométrique et les rotations géométriques." },
+    ],
+  },
+
+  {
+    slug: "geometrie-espace-vecteurs-plans-terminale",
+    title: "Géométrie dans l'espace en terminale — vecteurs, droites et équations de plans",
+    description: "Maîtriser la géométrie dans l'espace en terminale : coordonnées 3D, vecteur normal, équation cartésienne d'un plan et positions relatives.",
+    date: "2026-02-15",
+    category: "Mathématiques",
+    readingMinutes: 7,
+    cover: "/images/hero-photo.jpg",
+    intro: "La géométrie dans l'espace est souvent le chapitre le plus redouté de terminale — parce que la visualisation en 3D est difficile. Mais avec une méthode rigoureuse et des coordonnées bien posées, les calculs deviennent accessibles.",
+    body: (
+      <>
+        <H2>Repère et vecteurs en 3D</H2>
+        <P>Dans l'espace, on travaille dans un repère (O, i⃗, j⃗, k⃗). Chaque point a trois coordonnées (x, y, z).</P>
+        <UL>
+          <LI>AB⃗ = (x_B−x_A ; y_B−y_A ; z_B−z_A)</LI>
+          <LI>‖AB⃗‖ = √((x_B−x_A)² + (y_B−y_A)² + (z_B−z_A)²)</LI>
+          <LI><strong>Produit scalaire :</strong> u⃗·v⃗ = x_u×x_v + y_u×y_v + z_u×z_v</LI>
+          <LI>u⃗ ⊥ v⃗ si et seulement si u⃗·v⃗ = 0</LI>
+        </UL>
+
+        <H2>Équation cartésienne d'un plan</H2>
+        <P>Un plan est entièrement déterminé par un point et un vecteur normal n⃗ = (a ; b ; c).</P>
+        <UL>
+          <LI>Équation : ax + by + cz + d = 0</LI>
+          <LI>Pour trouver d : remplacer les coordonnées d'un point connu du plan.</LI>
+        </UL>
+        <P><strong>Exemple :</strong> Plan passant par A(1 ; 2 ; 3) avec n⃗ = (2 ; −1 ; 3).</P>
+        <UL>
+          <LI>2x − y + 3z + d = 0</LI>
+          <LI>2×1 − 2 + 3×3 + d = 0 → 2−2+9+d = 0 → d = −9</LI>
+          <LI>Plan : <strong>2x − y + 3z − 9 = 0</strong></LI>
+        </UL>
+
+        <H2>Droite dans l'espace</H2>
+        <UL>
+          <LI>Une droite passant par A(x₀,y₀,z₀) de direction v⃗=(a,b,c) a pour représentation paramétrique :</LI>
+          <LI>x = x₀ + ta, y = y₀ + tb, z = z₀ + tc (t ∈ ℝ)</LI>
+        </UL>
+
+        <H2>Positions relatives de deux plans</H2>
+        <UL>
+          <LI><strong>Parallèles :</strong> leurs vecteurs normaux sont colinéaires et ils n'ont aucun point commun.</LI>
+          <LI><strong>Confondus :</strong> mêmes vecteurs normaux et même équation (à un facteur près).</LI>
+          <LI><strong>Sécants :</strong> leurs vecteurs normaux ne sont pas colinéaires → intersection = droite.</LI>
+        </UL>
+
+        <H2>Distance d'un point à un plan</H2>
+        <P>Distance de M(x₀,y₀,z₀) au plan ax+by+cz+d=0 :</P>
+        <UL>
+          <LI>d = |ax₀+by₀+cz₀+d| / √(a²+b²+c²)</LI>
+        </UL>
+      </>
+    ),
+    faq: [
+      { q: "Comment trouver un vecteur normal à un plan quand on connaît deux vecteurs du plan ?", a: "On calcule le produit vectoriel des deux vecteurs du plan. Ce produit vectoriel est orthogonal aux deux vecteurs, donc normal au plan." },
+      { q: "Un plan est-il entièrement déterminé par trois points ?", a: "Oui, à condition que les trois points ne soient pas alignés. Trois points non alignés définissent un unique plan." },
+      { q: "Comment démontrer que deux droites sont coplanaires ?", a: "On vérifie que le vecteur reliant un point de chaque droite est dans le plan engendré par les deux vecteurs directeurs — c'est-à-dire une combinaison linéaire des deux." },
+    ],
+  },
+
+  {
+    slug: "integration-calcul-aire-primitive-terminale",
+    title: "L'intégrale en terminale — primitives, calcul d'aire et méthode complète",
+    description: "Maîtriser l'intégrale en terminale : primitives des fonctions usuelles, calcul de ∫f(x)dx, interprétation géométrique et exemples corrigés.",
+    date: "2026-02-05",
+    category: "Mathématiques",
+    readingMinutes: 7,
+    cover: "/images/hero-photo.jpg",
+    intro: "L'intégrale est le pendant de la dérivée : si dériver, c'est trouver la vitesse à partir de la position, intégrer c'est retrouver la position à partir de la vitesse. En terminale, l'intégrale sert surtout à calculer des aires. Voici la méthode complète.",
+    body: (
+      <>
+        <H2>Les primitives des fonctions usuelles</H2>
+        <UL>
+          <LI>∫xⁿ dx = xⁿ⁺¹/(n+1) + C (n ≠ −1)</LI>
+          <LI>∫1/x dx = ln|x| + C</LI>
+          <LI>∫eˣ dx = eˣ + C</LI>
+          <LI>∫cos(x) dx = sin(x) + C</LI>
+          <LI>∫sin(x) dx = −cos(x) + C</LI>
+          <LI>∫k dx = kx + C (constante)</LI>
+        </UL>
+        <svg viewBox="0 0 290 185" width="100%" style={{maxWidth:"350px",display:"block",margin:"1.5rem auto",borderRadius:"8px",border:"1px solid #e2e8f0",background:"white"}} aria-label="Aire sous une courbe">
+          <line x1="20" y1="140" x2="270" y2="140" stroke="#94a3b8" strokeWidth="1.5"/>
+          <line x1="60" y1="10" x2="60" y2="165" stroke="#94a3b8" strokeWidth="1.5"/>
+          <path d="M 30,125 C 60,120 80,90 120,60 C 160,30 200,25 250,20" fill="none" stroke="#D42E25" strokeWidth="2.5"/>
+          <path d="M 100,140 L 100,87 C 120,60 160,50 180,44 L 180,140 Z" fill="#fecaca" fillOpacity="0.6" stroke="none"/>
+          <path d="M 100,140 L 100,87 C 120,60 160,50 180,44 L 180,140 Z" fill="none" stroke="#D42E25" strokeWidth="1"/>
+          <line x1="100" y1="140" x2="100" y2="155" stroke="#475569" strokeWidth="1"/>
+          <line x1="180" y1="140" x2="180" y2="155" stroke="#475569" strokeWidth="1"/>
+          <text x="100" y="163" textAnchor="middle" fill="#475569" fontSize="11">a</text>
+          <text x="180" y="163" textAnchor="middle" fill="#475569" fontSize="11">b</text>
+          <text x="140" y="125" textAnchor="middle" fill="#D42E25" fontSize="12" fontWeight="bold">Aire</text>
+          <text x="140" y="140" textAnchor="middle" fill="#D42E25" fontSize="10">= ∫ₐᵇ f(x)dx</text>
+        </svg>
+
+        <H2>Calcul d'une intégrale définie</H2>
+        <P>∫ₐᵇ f(x)dx = [F(x)]ₐᵇ = F(b) − F(a), où F est une primitive de f.</P>
+        <P><strong>Exemple :</strong> Calculer ∫₀² (x² + 1)dx</P>
+        <UL>
+          <LI>Primitive de x² + 1 : F(x) = x³/3 + x</LI>
+          <LI>F(2) = 8/3 + 2 = 8/3 + 6/3 = 14/3</LI>
+          <LI>F(0) = 0</LI>
+          <LI>∫₀² (x²+1)dx = 14/3 − 0 = <strong>14/3 ≈ 4,67</strong></LI>
+        </UL>
+
+        <H2>Interprétation géométrique</H2>
+        <UL>
+          <LI>Si f(x) ≥ 0 sur [a,b] : l'intégrale = aire entre la courbe et l'axe des x.</LI>
+          <LI>Si f(x) ≤ 0 sur [a,b] : l'intégrale est négative → aire = valeur absolue.</LI>
+          <LI>Si f change de signe : on coupe en intervalles où f garde un signe constant.</LI>
+        </UL>
+
+        <H2>Propriétés importantes</H2>
+        <UL>
+          <LI>∫ₐᵃ f(x)dx = 0</LI>
+          <LI>∫ₐᵇ f(x)dx = −∫ᵦᵃ f(x)dx</LI>
+          <LI>∫ₐᵇ (f+g)dx = ∫ₐᵇ f dx + ∫ₐᵇ g dx</LI>
+          <LI>∫ₐᵇ kf dx = k∫ₐᵇ f dx</LI>
+        </UL>
+      </>
+    ),
+    faq: [
+      { q: "Quelle est la différence entre une primitive et une intégrale définie ?", a: "Une primitive F(x) est une fonction (avec une constante +C). Une intégrale définie ∫ₐᵇ f(x)dx est un nombre — la différence F(b)−F(a)." },
+      { q: "Peut-on intégrer n'importe quelle fonction ?", a: "Toute fonction continue sur [a,b] est intégrable. En terminale, on intègre uniquement des fonctions dont on connaît une primitive usuelle." },
+      { q: "Comment calculer l'aire entre deux courbes ?", a: "On calcule ∫ₐᵇ |f(x)−g(x)| dx. Si f(x) ≥ g(x) sur [a,b], c'est simplement ∫ₐᵇ (f(x)−g(x)) dx." },
+    ],
+  },
+
+  {
+    slug: "logarithme-neperien-proprietes-equations",
+    title: "Le logarithme népérien en terminale — propriétés, calculs et équations",
+    description: "Maîtriser le logarithme népérien en terminale : définition, propriétés algébriques, dérivée, étude de fonctions et résolution d'équations.",
+    date: "2026-01-20",
+    category: "Mathématiques",
+    readingMinutes: 7,
+    cover: "/images/hero-photo.jpg",
+    intro: "Le logarithme est l'inverse de l'exponentielle — et ça, une fois compris, tout le reste découle naturellement. Voici la méthode complète pour maîtriser ln en terminale.",
+    body: (
+      <>
+        <H2>Définition et propriétés fondamentales</H2>
+        <P>ln est la fonction réciproque de exp : ln(eˣ) = x et e^(ln x) = x (pour x {">"} 0).</P>
+        <svg viewBox="0 0 290 185" width="100%" style={{maxWidth:"350px",display:"block",margin:"1.5rem auto",borderRadius:"8px",border:"1px solid #e2e8f0",background:"white"}} aria-label="Courbe du logarithme népérien">
+          <line x1="20" y1="110" x2="270" y2="110" stroke="#94a3b8" strokeWidth="1.5"/>
+          <line x1="60" y1="10" x2="60" y2="170" stroke="#94a3b8" strokeWidth="1.5"/>
+          <path d="M 65,105 C 80,80 110,60 150,45 C 190,32 230,22 265,15" fill="none" stroke="#D42E25" strokeWidth="2.5"/>
+          <circle cx="60" cy="110" r="0" fill="none"/>
+          <circle cx="120" cy="110" r="4" fill="#F9BC15" stroke="#92400e" strokeWidth="1.5"/>
+          <text x="120" y="125" textAnchor="middle" fill="#92400e" fontSize="10">ln(1)=0</text>
+          <circle cx="179" cy="79" r="4" fill="#F9BC15" stroke="#92400e" strokeWidth="1.5"/>
+          <text x="190" y="75" fill="#92400e" fontSize="10">ln(e)=1</text>
+          <text x="240" y="15" fill="#D42E25" fontSize="11" fontWeight="bold">y=ln(x)</text>
+          <line x1="60" y1="110" x2="60" y2="170" stroke="#D42E25" strokeWidth="2" strokeDasharray="3"/>
+          <text x="55" y="178" fill="#475569" fontSize="10">x=0 (asymptote)</text>
+        </svg>
+
+        <H2>Les propriétés algébriques à connaître par cœur</H2>
+        <UL>
+          <LI>ln(1) = 0</LI>
+          <LI>ln(e) = 1</LI>
+          <LI>ln(a × b) = ln(a) + ln(b)</LI>
+          <LI>ln(a/b) = ln(a) − ln(b)</LI>
+          <LI>ln(aⁿ) = n × ln(a)</LI>
+          <LI>ln(√a) = (1/2) × ln(a)</LI>
+          <LI>Domaine : x {">"} 0 uniquement</LI>
+        </UL>
+
+        <H2>Dérivée et étude de variations</H2>
+        <UL>
+          <LI>(ln x)' = 1/x</LI>
+          <LI>(ln u)' = u'/u (formule de dérivation composée)</LI>
+          <LI>ln est croissante sur ]0 ; +∞[</LI>
+          <LI>lim_{"{x→+∞}"} ln(x) = +∞ (mais très lentement)</LI>
+          <LI>lim_{"{x→0⁺}"} ln(x) = −∞</LI>
+        </UL>
+
+        <H2>Résoudre des équations avec ln</H2>
+        <P><strong>Exemple 1 :</strong> ln(x) = 3</P>
+        <UL>
+          <LI>x = e³ (on exponentielle les deux membres)</LI>
+        </UL>
+        <P><strong>Exemple 2 :</strong> ln(x) + ln(x−2) = ln(3)</P>
+        <UL>
+          <LI>Condition : x {">"} 0 et x − 2 {">"} 0 → x {">"} 2</LI>
+          <LI>ln(x(x−2)) = ln(3)</LI>
+          <LI>x(x−2) = 3 → x² − 2x − 3 = 0</LI>
+          <LI>Δ = 4 + 12 = 16 → x = 3 ou x = −1</LI>
+          <LI>Seule x = 3 vérifie la condition x {">"} 2 → <strong>x = 3</strong> ✓</LI>
+        </UL>
+
+        <H2>Erreurs classiques</H2>
+        <UL>
+          <LI><strong>Appliquer ln à un nombre négatif ou nul</strong> — ln n'est défini que sur ]0;+∞[.</LI>
+          <LI><strong>ln(a+b) ≠ ln(a) + ln(b)</strong> — la propriété porte sur le produit, pas la somme.</LI>
+          <LI><strong>Oublier les conditions de validité</strong> dans les équations — toujours vérifier les solutions trouvées.</LI>
+        </UL>
+      </>
+    ),
+    faq: [
+      { q: "Quelle est la différence entre ln et log ?", a: "En terminale française, ln désigne le logarithme de base e (népérien). log (ou log₁₀) est le logarithme de base 10. En maths, ln est quasi exclusivement utilisé." },
+      { q: "Pourquoi ln est-il si important ?", a: "Parce qu'il est la réciproque de l'exponentielle, qui modélise la croissance, la décroissance, la démographie, les intérêts composés… Il apparaît dans presque toutes les équations différentielles." },
+      { q: "Comment mémoriser que (ln u)' = u'/u ?", a: "On part de (ln x)' = 1/x = (x)'/x. En remplaçant x par u, on obtient u'/u. C'est la règle de composition appliquée à ln." },
+    ],
+  },
 ];
 
 export const POST_BY_SLUG: Record<string, Post> = Object.fromEntries(

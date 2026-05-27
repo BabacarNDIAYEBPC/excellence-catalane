@@ -181,7 +181,7 @@ export const POSTS: Post[] = [
     date: "2026-02-10",
     category: "Méthodologie",
     readingMinutes: 7,
-    cover: "/images/generated-cours-particulier.png",
+    cover: "/images/generated-etudiant-travail.png",
     intro:
       "L'offre de soutien scolaire à Perpignan est pléthorique : grandes enseignes nationales, plateformes en ligne, profs indépendants, étudiants. Comment ne pas se tromper ? Quelques critères concrets, par quelqu'un qui exerce ce métier depuis plus de dix ans.",
     body: (
@@ -774,7 +774,7 @@ export const POSTS: Post[] = [
     date: "2026-04-14",
     category: "Mathématiques",
     readingMinutes: 6,
-    cover: "/images/generated-cours-particulier.png",
+    cover: "/images/generated-maths-tableau.png",
     intro:
       "Les lacunes en maths au collège ne disparaissent pas — elles s'accumulent. Un blocage en 5ème sur les fractions devient une catastrophe en 3ème sur les équations. À Perpignan, j'interviens régulièrement dès la 6ème pour éviter que ces lacunes s'installent. Voici quand agir et comment.",
     body: (
@@ -971,7 +971,7 @@ export const POSTS: Post[] = [
     date: "2026-05-22",
     category: "Mathématiques",
     readingMinutes: 7,
-    cover: "/images/generated-cours-particulier.png",
+    cover: "/images/generated-etudiant-travail.png",
     intro:
       "En novembre, la mère de Lucas m'a contacté. Son fils était à 7 de moyenne en spé maths en terminale au lycée François Arago. Il voulait faire une prépa. Il avait quatre mois pour tout renverser. Voici exactement ce qu'on a fait — et ce que ça a donné.",
     body: (
@@ -1071,7 +1071,7 @@ export const POSTS: Post[] = [
     date: "2026-05-19",
     category: "Mathématiques",
     readingMinutes: 6,
-    cover: "/images/generated-cours-particulier.png",
+    cover: "/images/generated-maths-tableau.png",
     intro:
       "C'est une des situations les plus difficiles pour un parent : voir son enfant souffrir en maths, ne pas comprendre ce qui se passe, et ne pas savoir par où commencer. Ce guide est là pour vous aider à y voir clair — concrètement, sans jargon.",
     body: (
@@ -1251,7 +1251,7 @@ export const POSTS: Post[] = [
     date: "2026-05-13",
     category: "Mathématiques",
     readingMinutes: 6,
-    cover: "/images/generated-cours-particulier.png",
+    cover: "/images/generated-etudiant-travail.png",
     intro:
       "Quand la mère d'Inès m'a appelé en octobre, Inès avait 6 de moyenne en maths en seconde au lycée Aristide Maillol. Sa fille voulait prendre la spé maths en première. Tout le monde autour d'elle lui déconseillait. On a quand même essayé. Voici pourquoi — et ce que ça a donné.",
     body: (
@@ -2604,7 +2604,7 @@ export const POSTS: Post[] = [
     date: "2026-05-24",
     category: "Méthodologie",
     readingMinutes: 10,
-    cover: "/images/generated-cours-particulier.png",
+    cover: "/images/generated-maths-tableau.png",
     intro: "C'est une situation que vivent des milliers de parents chaque année : votre enfant rentre à la maison avec un 7 en maths, vous regardez le devoir — et vous n'y comprenez rien non plus. La tentation est de penser que vous ne pouvez rien faire. C'est faux. Vous pouvez faire énormément — même sans savoir résoudre une équation du second degré.",
     body: (
       <>

@@ -2596,6 +2596,229 @@ export const POSTS: Post[] = [
       { q: "Comment mémoriser que (ln u)' = u'/u ?", a: "On part de (ln x)' = 1/x = (x)'/x. En remplaçant x par u, on obtient u'/u. C'est la règle de composition appliquée à ln." },
     ],
   },
+
+  {
+    slug: "aider-enfant-maths-parent-que-faire",
+    title: "Comment aider son enfant en maths quand on n'y comprend rien — guide complet pour parents",
+    description: "Votre enfant est en difficulté en maths et vous ne savez pas comment l'aider ? Ce guide complet pour parents donne des stratégies concrètes, même sans bagage mathématique.",
+    date: "2026-05-24",
+    category: "Méthodologie",
+    readingMinutes: 10,
+    cover: "/images/hero-photo.jpg",
+    intro: "C'est une situation que vivent des milliers de parents chaque année : votre enfant rentre à la maison avec un 7 en maths, vous regardez le devoir — et vous n'y comprenez rien non plus. La tentation est de penser que vous ne pouvez rien faire. C'est faux. Vous pouvez faire énormément — même sans savoir résoudre une équation du second degré.",
+    body: (
+      <>
+        <P>Ce guide est destiné aux parents qui veulent aider leur enfant en maths sans pour autant devenir professeurs. Il ne s'agit pas de refaire les exercices à sa place — il s'agit de créer les conditions dans lesquelles votre enfant peut progresser. Ces deux choses sont très différentes, et la deuxième est entièrement à votre portée.</P>
+
+        <H2>Comprendre pourquoi votre enfant est en difficulté</H2>
+        <P>Avant de chercher des solutions, il faut comprendre ce qui se passe vraiment. Les difficultés en maths ont presque toujours une origine précise — et contrairement à ce qu'on entend souvent, ce n'est presque jamais "il n'est pas fait pour les maths".</P>
+        <P>Les causes les plus fréquentes sont les suivantes :</P>
+        <UL>
+          <LI><strong>Une lacune ancienne non comblée.</strong> Les maths sont une matière cumulative : chaque chapitre repose sur les précédents. Un élève qui n'a pas bien compris les fractions en CM2 aura des difficultés avec les équations en 5ème, puis avec les fonctions en 2nde. La cause visible n'est presque jamais la cause réelle.</LI>
+          <LI><strong>Un problème de méthode de travail.</strong> Beaucoup d'élèves "apprennent" leurs cours de maths comme ils apprennent leurs leçons d'histoire — en lisant. Or en maths, on ne comprend qu'en faisant. Si votre enfant ne refait pas les exercices type par lui-même avant le devoir, il ne travaille pas efficacement, même s'il passe du temps sur ses cahiers.</LI>
+          <LI><strong>Un blocage psychologique.</strong> L'anxiété liée aux maths est un phénomène réel et documenté. Certains élèves connaissent parfaitement leur cours mais "bloquent" en situation d'examen. D'autres se sont convaincus qu'ils "ne sont pas matheux" et abandonnent avant même d'essayer.</LI>
+          <LI><strong>Un problème de rythme ou d'attention en classe.</strong> Les classes de 30 élèves ne permettent pas toujours à chaque enfant de poser les questions qu'il a. Un élève distrait dix minutes pendant une explication clé peut rater le fil conducteur d'un chapitre entier.</LI>
+        </UL>
+        <P>Identifier la vraie cause prend du temps — mais c'est indispensable avant de chercher la bonne solution. Un soutien qui cible le mauvais problème est une perte de temps et d'argent.</P>
+
+        <H2>Les signaux d'alerte à ne pas ignorer</H2>
+        <P>Tous les élèves ont des hauts et des bas en maths. Mais certains signaux méritent une attention immédiate :</P>
+        <UL>
+          <LI><strong>Une moyenne qui baisse sur deux trimestres consécutifs</strong>, même légèrement. Une tendance baissière est plus préoccupante qu'une note isolée.</LI>
+          <LI><strong>Des devoirs laissés en blanc ou bâclés.</strong> Quand un élève n'essaie plus, c'est souvent le signe qu'il s'est convaincu de son incapacité à réussir.</LI>
+          <LI><strong>Des plaintes régulières sur le professeur ou le cours</strong> — "le prof explique mal", "les cours vont trop vite". Ces remarques cachent souvent une incompréhension profonde que l'élève n'arrive pas à nommer autrement.</LI>
+          <LI><strong>Une anxiété visible avant les devoirs surveillés.</strong> Maux de ventre, pleurs, refus d'aller à l'école les jours de DS — ces signes ne doivent pas être minimisés.</LI>
+          <LI><strong>Des résultats qui s'effondrent d'un coup</strong> entre deux niveaux — par exemple entre la 5ème et la 4ème, ou entre la 2nde et la 1ère. Ces transitions marquent souvent un saut de difficulté que l'élève n'a pas anticipé.</LI>
+        </UL>
+        <P>La règle générale : si le problème dure depuis plus d'un trimestre et que votre enfant ne peut pas expliquer ses propres erreurs, il est temps d'agir.</P>
+
+        <H2>Ce que vous pouvez faire à la maison — même sans bagage en maths</H2>
+        <P>Voici une vérité que peu de parents entendent : vous n'avez pas besoin de comprendre les maths de votre enfant pour l'aider efficacement. Ce dont vous avez besoin, c'est de créer les bonnes conditions de travail et d'adopter la bonne posture.</P>
+        <P><strong>Créer un environnement de travail propice.</strong> C'est banal — et pourtant c'est l'un des leviers les plus puissants. Un espace calme, une heure fixe chaque jour, pas de téléphone pendant le travail. Les études sur l'apprentissage montrent régulièrement que la régularité et l'absence de distractions ont un impact mesurable sur les performances scolaires. Vous pouvez agir sur ça sans connaître un seul théorème.</P>
+        <P><strong>Être présent sans faire à sa place.</strong> Il y a une grande différence entre s'asseoir à côté de votre enfant pendant qu'il travaille et résoudre les exercices à sa place. La première posture rassure et motive. La deuxième crée une dépendance et empêche l'apprentissage réel. Si votre enfant est bloqué sur un exercice, la meilleure question n'est pas "quelle est la réponse ?" mais "qu'est-ce que tu ne comprends pas dans la question ?"</P>
+        <P><strong>Valoriser l'effort, pas seulement la note.</strong> La recherche en psychologie de l'apprentissage (notamment les travaux de Carol Dweck sur le "growth mindset") montre clairement que les enfants à qui on dit "tu es intelligent" ont tendance à éviter les défis pour ne pas échouer. Ceux à qui on dit "tu as bien travaillé" sont plus enclins à persévérer face aux difficultés. Cette distinction simple, dans la façon dont vous parlez des maths à votre enfant, peut avoir un impact réel sur sa progression.</P>
+        <P><strong>Suivre les résultats sans dramatiser.</strong> Regarder régulièrement les cahiers, les devoirs rendus, les notes — pas pour punir ou féliciter, mais pour rester informé. Un parent qui connaît les difficultés précises de son enfant peut avoir une conversation utile avec le professeur et prendre des décisions éclairées sur le soutien à apporter.</P>
+
+        <H2>Comment parler des maths avec votre enfant</H2>
+        <P>Les mots que vous utilisez autour des maths ont plus d'importance que vous ne le pensez. Voici quelques pièges courants — et comment les éviter.</P>
+        <P><strong>Évitez "les maths c'est difficile".</strong> Même dit avec empathie, cette phrase renforce l'idée que la difficulté est normale et inévitable. Préférez : "ce chapitre est nouveau et complexe, mais on va trouver comment le comprendre".</P>
+        <P><strong>Évitez "moi non plus j'étais nul en maths".</strong> Ça part d'une bonne intention — montrer qu'on comprend. Mais ça signale à votre enfant que l'échec en maths est héréditaire et acceptable. Résultat : l'élève se donne une permission de ne pas essayer.</P>
+        <P><strong>Évitez les comparaisons avec les frères, sœurs, ou camarades.</strong> "Ton frère avait 15 à cet âge" est la phrase la plus démotivante qu'on puisse dire à un enfant en difficulté. Chaque parcours est différent — et ce qui compte, c'est la progression par rapport à soi-même, pas par rapport aux autres.</P>
+        <P><strong>Posez des questions ouvertes.</strong> "Comment s'est passé le cours de maths aujourd'hui ?" plutôt que "tu as compris ?". La deuxième question n'appelle qu'un "oui" ou "non" — souvent peu fiable. La première ouvre une vraie conversation.</P>
+
+        <H2>Les erreurs classiques des parents bien intentionnés</H2>
+        <P>Les parents qui s'impliquent font souvent des erreurs par excès de bonne volonté. Les voici :</P>
+        <UL>
+          <LI><strong>Attendre trop longtemps avant d'agir.</strong> "On va voir si ça s'améliore au prochain trimestre" — c'est la phrase que j'entends le plus souvent. En maths, les lacunes ne se comblent pas seules. Elles s'accumulent. Plus on attend, plus le rattrapage est difficile.</LI>
+          <LI><strong>Saturer l'emploi du temps de l'enfant.</strong> Deux heures de cours particuliers par semaine en plus des activités sportives et artistiques, c'est souvent contre-productif. Un enfant épuisé n'apprend pas. Mieux vaut une heure bien ciblée qu'un programme surchargé.</LI>
+          <LI><strong>Imposer un soutien que l'enfant n'a pas accepté.</strong> Un élève qui subit des cours particuliers sans les vouloir les sabote inconsciemment — il fait "acte de présence" sans s'investir. Prendre le temps d'expliquer pourquoi et d'impliquer l'enfant dans la décision change radicalement l'efficacité du soutien.</LI>
+          <LI><strong>Choisir un soutien pour son prix plutôt que pour sa qualité.</strong> Une heure de cours particulier avec quelqu'un qui sait seulement "faire les exercices" ne vaut pas grand-chose. Ce qui compte, c'est la capacité à identifier les lacunes et à expliquer différemment.</LI>
+          <LI><strong>Arrêter le soutien dès que la note remonte.</strong> La note remonte souvent avant que les bases soient vraiment consolidées. Arrêter trop tôt expose à rechuter au chapitre suivant.</LI>
+        </UL>
+
+        <H2>Quand faire appel à une aide extérieure</H2>
+        <P>Il existe une règle simple : si votre enfant ne peut pas corriger seul ses propres erreurs après avoir relu son cours, il a besoin d'une aide extérieure. Pas parce qu'il est "mauvais" — mais parce que quelque chose bloque, et que ce blocage se situe à un niveau qu'il ne peut pas identifier seul.</P>
+        <P>Les trois situations qui appellent clairement un professeur particulier :</P>
+        <UL>
+          <LI>La moyenne est en dessous de 10 depuis deux trimestres ou plus.</LI>
+          <LI>L'élève ne comprend pas pourquoi ses réponses sont fausses — il "voit" juste mais ne comprend pas l'erreur.</LI>
+          <LI>L'élève a un enjeu fort à court terme : passage en classe supérieure, brevet, bac, concours — et le temps manque pour combler les lacunes seul.</LI>
+        </UL>
+
+        <H2>Choisir le bon type de soutien selon le profil</H2>
+        <P>Tous les cours particuliers ne se valent pas — et tous les élèves ne répondent pas de la même façon au même type de soutien.</P>
+        <UL>
+          <LI><strong>Lycéen motivé avec des lacunes ciblées :</strong> un suivi hebdomadaire d'une heure, ciblé sur les chapitres difficiles. L'essentiel du travail se fait entre les séances.</LI>
+          <LI><strong>Collégien avec un manque de base global :</strong> un travail de fond sur 2 à 3 mois, en remontant aux lacunes d'origine. Inutile de "faire le programme" si les fondations ne sont pas là.</LI>
+          <LI><strong>Élève anxieux ou en blocage psychologique :</strong> priorité à reconstruire la confiance. Les premières séances ne doivent pas être stressantes — on commence par ce que l'élève sait faire, pour lui montrer qu'il est capable.</LI>
+          <LI><strong>Élève prépa ou BTS :</strong> volume et régularité. La charge de travail est telle qu'une heure par semaine bien ciblée peut faire la différence entre réussir et décrocher.</LI>
+        </UL>
+
+        <H2>Les bonnes questions à poser au professeur de classe</H2>
+        <P>Le professeur de classe est votre allié — et pourtant beaucoup de parents ne le contactent qu'en situation de crise. Quelques questions utiles à poser dès le début d'année ou à la première réunion parents-profs :</P>
+        <UL>
+          <LI>"Quelles sont les lacunes spécifiques que vous observez ?"</LI>
+          <LI>"Est-ce un problème de compréhension du cours, de méthode, ou de rapidité d'exécution ?"</LI>
+          <LI>"Quels chapitres arrivent dans les prochaines semaines, et lesquels nécessitent d'avoir bien compris les précédents ?"</LI>
+          <LI>"Y a-t-il des ressources — annales, exercices types — que vous recommandez pour travailler à la maison ?"</LI>
+        </UL>
+        <P>Ces questions signalent que vous êtes un parent impliqué, et elles donnent souvent des informations précieuses pour orienter le soutien.</P>
+
+        <H2>Ce qu'un bon professeur particulier fait — et ce qu'il ne fait pas</H2>
+        <P>Un bon professeur particulier ne fait pas les devoirs à la place de l'élève. Il ne passe pas la séance à expliquer le cours que l'élève aurait dû écouter en classe. Et il ne "fait du programme" sans regarder si les bases sont solides.</P>
+        <P>Ce qu'il fait :</P>
+        <UL>
+          <LI>Il diagnostique le vrai niveau de l'élève — pas le niveau affiché par la note, le niveau réel de compréhension.</LI>
+          <LI>Il remonte aussi loin que nécessaire pour trouver l'origine du blocage.</LI>
+          <LI>Il explique différemment — pas plus fort, pas plus lentement, mais différemment. Certains élèves comprennent par l'abstrait, d'autres par l'exemple concret, d'autres encore par le dessin ou le schéma.</LI>
+          <LI>Il donne des exercices adaptés à faire entre les séances, et il les corrige à la séance suivante.</LI>
+          <LI>Il est honnête avec les parents sur ce qui bloque et sur ce qui est réaliste d'atteindre dans le temps imparti.</LI>
+        </UL>
+
+        <Q>"Quand j'ai compris que je n'avais pas besoin de connaître les maths pour aider mon fils — juste de créer les bonnes conditions et de choisir le bon soutien — tout a changé. Il a pris confiance, et sa note est passée de 8 à 13 en un trimestre." — Parent d'un élève en 3ème, Perpignan</Q>
+
+        <H2>Conclusion : vous pouvez faire bien plus que vous ne le pensez</H2>
+        <P>Aider son enfant en maths quand on "n'y comprend rien" n'est pas une contradiction. C'est même souvent plus efficace que de vouloir tout expliquer soi-même — parce que ça force à se concentrer sur ce qui compte vraiment : l'environnement de travail, la posture, la détection précoce des problèmes, et le choix du bon soutien au bon moment.</P>
+        <P>Si votre enfant est en difficulté en maths à Perpignan — au collège, au lycée, en BTS ou en prépa — la première séance de diagnostic est offerte. On regarde ensemble ce qui bloque vraiment, et on construit un plan adapté à son profil et à votre calendrier.</P>
+      </>
+    ),
+    faq: [
+      { q: "À partir de quelle note faut-il s'inquiéter en maths ?", a: "Une note isolée ne dit pas grand-chose. C'est la tendance qui compte : si la moyenne baisse sur deux trimestres consécutifs, ou si elle est sous 10 de façon stable, il faut agir. Sous 8, c'est urgent." },
+      { q: "Mon enfant dit qu'il comprend en classe mais rate ses devoirs. Pourquoi ?", a: "Comprendre une explication et savoir reproduire un raisonnement seul sont deux compétences très différentes. Ce qu'on appelle 'comprendre en classe', c'est souvent suivre le fil de l'explication du prof — ce n'est pas la même chose que maîtriser. La maîtrise se construit en refaisant les exercices seul, sans regarder le cours." },
+      { q: "Peut-on faire des cours particuliers en ligne ?", a: "Oui — pour les lycéens et étudiants avec un bon niveau d'autonomie, le format visio est très efficace. Pour les collégiens ou les élèves en blocage profond, le présentiel est souvent préférable, au moins au début." },
+      { q: "Combien de temps faut-il pour voir des résultats ?", a: "En général, une progression visible sur les devoirs surveillés apparaît après 4 à 8 séances, soit 1 à 2 mois. Une remontée significative de la moyenne (3 à 5 points) prend généralement un trimestre complet de travail régulier." },
+      { q: "Mon enfant refuse les cours particuliers. Comment le convaincre ?", a: "Ne pas imposer, mais proposer un essai sans engagement. La première séance de diagnostic est l'occasion de montrer à l'élève qu'on peut avancer rapidement sur un point précis qui le bloque. Voir du progrès concret en une heure change souvent le regard sur le soutien." },
+      { q: "Faut-il prévenir le professeur de classe qu'on prend des cours particuliers ?", a: "Ce n'est pas obligatoire, mais c'est utile. Le professeur peut indiquer précisément les lacunes qu'il observe et les chapitres à venir. Un bon professeur particulier travaille en cohérence avec le cours de classe — pas en parallèle." },
+    ],
+  },
+
+  {
+    slug: "bts-cg-dcg-but-gea-formation-comptabilite-apres-bac",
+    title: "BTS CG, DCG ou BUT GEA : quelle formation en comptabilité choisir après le bac ?",
+    description: "BTS Comptabilité Gestion, DCG ou BUT GEA : comparatif complet pour choisir la bonne formation après le bac. Niveau requis, débouchés, durée et conseils selon votre profil.",
+    date: "2026-05-23",
+    category: "Comptabilité",
+    readingMinutes: 10,
+    cover: "/images/portrait.jpg",
+    intro: "Après le bac, les élèves qui veulent travailler dans la comptabilité, la gestion ou la finance font face à un choix complexe : BTS Comptabilité et Gestion, DCG, BUT GEA — sans oublier les licences professionnelles et les écoles de commerce. Ce guide compare ces formations honnêtement, sans jargon, pour vous aider à faire le bon choix selon votre profil et vos ambitions.",
+    body: (
+      <>
+        <P>La filière comptable en France est l'une des plus riches en termes de formations — et l'une des plus confuses pour les lycéens qui doivent choisir. À chaque formation correspond un niveau de difficulté, un type de débouchés et un profil d'étudiant différent. Voici le tour complet de la question.</P>
+
+        <H2>Le BTS Comptabilité et Gestion (BTS CG) — la voie courte et professionnalisante</H2>
+        <P>Le BTS CG est un diplôme bac+2 qui s'obtient en deux ans, en lycée ou en école privée. C'est la formation la plus accessible de la filière comptable après le bac, et la plus directement connectée au marché du travail.</P>
+        <P><strong>Ce qu'on y apprend.</strong> Le BTS CG couvre la comptabilité financière (écritures comptables, bilan, compte de résultat), la gestion de la paie, la fiscalité de base (TVA, impôt sur les sociétés), le contrôle de gestion élémentaire et des notions de droit des affaires. La formation est très orientée "praticien" — on apprend à faire des choses concrètes dans un contexte d'entreprise réel.</P>
+        <P><strong>Le niveau requis.</strong> Le BTS CG est accessible à tous les bacs — général, technologique (STMG de préférence), professionnel. Les étudiants issus du bac général sans option comptabilité réussissent mais doivent fournir un effort de mise à niveau en première année, notamment sur les écritures comptables et la fiscalité. La maîtrise des mathématiques de base est suffisante — pas besoin d'avoir pris la spécialité maths.</P>
+        <P><strong>Les épreuves et le rythme.</strong> Le BTS se prépare en deux ans avec des épreuves finales en juin de la deuxième année. Les épreuves clés sont l'E4 (traitement comptable et fiscal), l'E5 (contrôle de gestion et analyse financière) et l'E6 (l'oral professionnel basé sur le stage). Le contrôle continu représente une part significative de la note finale.</P>
+        <P><strong>Les débouchés directs.</strong> Le BTS CG ouvre directement sur des postes d'assistant comptable, de collaborateur comptable en cabinet, de comptable auxiliaire ou de gestionnaire de paie. Le secteur recrute activement — les cabinets d'expertise comptable dans le 66 ont régulièrement des postes ouverts pour des titulaires de BTS CG.</P>
+        <P><strong>La poursuite d'études.</strong> Le BTS CG permet de poursuivre vers le DCG (avec des allègements d'UE), vers une licence professionnelle en un an, ou vers certaines écoles de commerce par la voie parallèle. Environ 40 % des titulaires de BTS CG poursuivent leurs études.</P>
+
+        <H2>Le DCG — Diplôme de Comptabilité et de Gestion — la voie vers l'expertise</H2>
+        <P>Le DCG est un diplôme d'État de niveau bac+3 (grade licence) qui constitue la première étape du cursus d'expertise comptable : DCG → DSCG → DEC (Expert-Comptable). C'est une formation exigeante, longue, mais qui ouvre sur les postes les plus qualifiés de la filière.</P>
+        <P><strong>La structure du diplôme.</strong> Le DCG se compose de 13 unités d'enseignement (UE), chacune évaluée par un examen écrit. On peut les passer toutes en même temps ou les valider progressivement — c'est ce qui rend le diplôme accessible aux candidats libres et aux salariés en reconversion. Les UE couvrent : droit des sociétés, droit fiscal, management, comptabilité, contrôle de gestion, finance d'entreprise, systèmes d'information, économie, et anglais des affaires.</P>
+        <P><strong>Le niveau requis.</strong> Le DCG est nettement plus exigeant que le BTS CG, notamment sur les aspects juridiques (droit fiscal, droit des sociétés) et théoriques. Il demande une vraie capacité à lire et comprendre des textes de loi, à construire des raisonnements juridiques, et à maîtriser des notions de finance avancées. Le niveau de mathématiques requis reste raisonnable — mais la charge de travail globale est importante.</P>
+        <P><strong>Les deux voies d'accès.</strong> On peut préparer le DCG en école (IGC, instituts de formation, lycées avec classe de DCG) ou en candidat libre. La voie école offre un cadre structuré et un suivi pédagogique. La voie candidat libre coûte moins cher (environ 100 € par UE d'inscription) mais demande plus d'autonomie et de discipline. De nombreux salariés préparent le DCG en candidat libre tout en travaillant — c'est tout à fait faisable avec la bonne organisation.</P>
+        <P><strong>Les allègements pour les titulaires de BTS CG.</strong> Un titulaire de BTS CG bénéficie d'allègements automatiques sur plusieurs UE du DCG (UE 2 droit des sociétés, UE 3 management, UE 6 partiellement). Cela réduit significativement le nombre d'épreuves à passer et accélère le parcours.</P>
+        <P><strong>Les débouchés.</strong> Le DCG ouvre sur des postes de chef comptable, de contrôleur de gestion, de responsable administratif et financier (RAF), ou de collaborateur senior en cabinet d'expertise comptable. C'est aussi le premier diplôme du cursus qui mène, via le DSCG puis le stage de 3 ans, au titre d'Expert-Comptable.</P>
+
+        <H2>Le BUT GEA — Gestion des Entreprises et des Administrations</H2>
+        <P>Le BUT GEA (anciennement DUT GEA) est un diplôme bac+3 préparé en IUT (Institut Universitaire de Technologie) en trois ans. Il a été profondément réformé en 2021 et constitue désormais une alternative sérieuse au BTS et à la licence pour les étudiants qui veulent une formation alliant théorie et pratique, avec une forte dimension professionnelle.</P>
+        <P><strong>La spécificité du BUT.</strong> Le BUT GEA se décline en plusieurs parcours selon les IUT : comptabilité et finance, management des organisations, gestion des ressources humaines... Le parcours "Comptabilité et Finance" (CF) est le plus proche du BTS CG et du DCG en termes de contenu, mais avec une approche plus académique et transversale. Les étudiants réalisent plusieurs stages et un projet tutoré de longue durée — la dimension professionnelle est forte.</P>
+        <P><strong>Le niveau requis.</strong> Le BUT GEA est sélectif — les IUT recrutent sur dossier (Parcoursup), avec une préférence marquée pour les bacs généraux avec de bons résultats. Les bacheliers STMG sont également admis, mais souvent en plus petit nombre. Le rythme est intensif — les trois premières semaines de la première année sont réputées difficiles, notamment pour ceux qui découvrent la comptabilité.</P>
+        <P><strong>Les débouchés après le BUT.</strong> Le BUT GEA en trois ans permet d'entrer directement sur le marché du travail sur des postes de niveau bac+3 : collaborateur comptable, contrôleur de gestion junior, assistant RAF. Il permet aussi de poursuivre en licence professionnelle (bac+3 bis), en master CCA (Comptabilité Contrôle Audit, bac+5), ou de s'orienter vers le DCG.</P>
+
+        <H2>Comparatif synthétique des trois formations</H2>
+        <UL>
+          <LI><strong>Durée :</strong> BTS CG = 2 ans / BUT GEA = 3 ans / DCG = 3 à 5 ans (selon le rythme)</LI>
+          <LI><strong>Niveau de difficulté :</strong> BTS CG ★★☆ / BUT GEA ★★★ / DCG ★★★★</LI>
+          <LI><strong>Orientation :</strong> BTS CG = très pratique / BUT GEA = pratique + théorique / DCG = théorique + juridique</LI>
+          <LI><strong>Sélectivité à l'entrée :</strong> BTS CG = faible / BUT GEA = modérée / DCG = ouverte (candidat libre)</LI>
+          <LI><strong>Coût :</strong> BTS CG public = gratuit / BUT GEA = gratuit / DCG candidat libre = 100€/UE</LI>
+          <LI><strong>Débouchés immédiats :</strong> BTS CG = oui / BUT GEA = oui / DCG = partiellement</LI>
+          <LI><strong>Progression vers Expert-Comptable :</strong> BTS CG = indirect / BUT GEA = indirect / DCG = direct</LI>
+        </UL>
+
+        <H2>Quel profil pour quelle formation ?</H2>
+        <P>Voici les profils types pour chaque formation — sur la base de mes années d'accompagnement d'étudiants en comptabilité à Perpignan et dans le 66.</P>
+        <P><strong>Le BTS CG est fait pour vous si :</strong></P>
+        <UL>
+          <LI>Vous voulez travailler rapidement — deux ans et vous êtes sur le marché.</LI>
+          <LI>Vous venez d'un bac STMG ou d'un bac général sans forte appétence pour le droit et la théorie.</LI>
+          <LI>Vous avez un projet professionnel clair : cabinet comptable, service comptable d'une PME, paie.</LI>
+          <LI>Vous n'êtes pas sûr de vouloir poursuivre des études longues — le BTS laisse la porte ouverte.</LI>
+        </UL>
+        <P><strong>Le DCG est fait pour vous si :</strong></P>
+        <UL>
+          <LI>Vous visez à terme le titre d'Expert-Comptable — ou au moins un poste de direction financière.</LI>
+          <LI>Vous avez déjà un BTS CG et voulez progresser.</LI>
+          <LI>Vous êtes en reconversion et voulez un diplôme d'État reconnu, préparable en candidat libre à votre rythme.</LI>
+          <LI>Vous avez une vraie appétence pour le droit, la fiscalité et les aspects théoriques de la comptabilité.</LI>
+        </UL>
+        <P><strong>Le BUT GEA est fait pour vous si :</strong></P>
+        <UL>
+          <LI>Vous sortez d'un bac général avec de bonnes notes et vous voulez une formation bac+3 complète en trois ans.</LI>
+          <LI>Vous hésitez entre comptabilité, contrôle de gestion et RH — le BUT GEA offre plus de transversalité.</LI>
+          <LI>Vous appréciez l'environnement académique de l'IUT et la pédagogie par projet.</LI>
+          <LI>Vous envisagez de poursuivre en master CCA ou en école de commerce.</LI>
+        </UL>
+
+        <H2>La réalité du niveau demandé — ce qu'on ne vous dit pas toujours</H2>
+        <P>Un point que j'aborde systématiquement avec mes étudiants : la difficulté réelle de ces formations dépend beaucoup du bagage de départ — et les étudiants qui arrivent sans base comptable sont souvent surpris par la vitesse à laquelle les premiers mois avancent.</P>
+        <P>En BTS CG, les trois premiers mois sont décisifs. Les étudiants qui n'ont jamais fait de comptabilité (notamment ceux issus du bac général sans STMG) arrivent dans un cours qui suppose des bases — on parle de débit/crédit, de plan comptable, d'opérations courantes — sans qu'on les pose vraiment. Le premier trimestre ressemble à un mur pour ceux qui n'ont pas préparé en amont.</P>
+        <P>En DCG, la première année est souvent sous-estimée. L'UE 1 (Introduction au droit) et l'UE 4 (Droit fiscal) sont réputées difficiles même pour les étudiants qui viennent du BTS. La charge de lecture est importante, le vocabulaire juridique est dense, et les examens ne pardonnent pas l'approximation.</P>
+        <P>En BUT GEA, le premier semestre est intense en volume. Les IUT fonctionnent avec beaucoup de travaux dirigés et de contrôles continus — le rythme est soutenu et l'absentéisme pénalise fortement.</P>
+        <P>Dans tous les cas, un accompagnement ciblé en début de formation — pour consolider les bases avant que le rythme s'emballe — fait souvent la différence entre une première année réussie et une première année en difficulté.</P>
+
+        <H2>Perpignan et le 66 : les établissements et les opportunités</H2>
+        <P>Dans les Pyrénées-Orientales, les opportunités de formation en comptabilité et gestion sont réelles :</P>
+        <UL>
+          <LI>Le <strong>lycée François Arago</strong> et d'autres lycées perpignanais proposent des BTS CG en voie scolaire.</LI>
+          <LI>L'<strong>IUT de Perpignan</strong> (site de Carcassonne pour certains parcours) propose des formations de la filière GEA.</LI>
+          <LI>L'<strong>Université de Perpignan Via Domitia</strong> offre des licences et masters dans les filières économie-gestion.</LI>
+          <LI>Le marché local est actif : les cabinets d'expertise comptable du 66 recrutent régulièrement — notamment pour des profils BTS CG et DCG.</LI>
+        </UL>
+        <P>Pour le DCG en candidat libre, l'inscription se fait auprès du rectorat de l'académie de Montpellier. Les épreuves ont lieu chaque année en novembre et en juin selon les UE.</P>
+
+        <H2>La question du financement</H2>
+        <P>Pour les étudiants en formation initiale (BTS CG, BUT GEA), les frais de scolarité en établissement public sont quasi nuls. Les aides classiques (bourses CROUS, APL) s'appliquent.</P>
+        <P>Pour le DCG en candidat libre, le Compte Personnel de Formation (CPF) peut financer une partie de la préparation si vous passez par un organisme de formation référencé. Pour les salariés en reconversion, des dispositifs comme le CPF de transition professionnelle ou France Travail peuvent couvrir les frais restants.</P>
+
+        <Q>"J'avais le choix entre le BTS CG et le DCG candidat libre. On a pris le temps de regarder mon profil, mon emploi du temps, mon objectif à 5 ans — et le DCG en candidat libre s'est imposé comme l'évidence. Deux ans plus tard, je valide mes cinquième et sixième UE." — Nathalie, ancienne commerciale en reconversion, Perpignan</Q>
+
+        <H2>Conclusion : le bon diplôme est celui qui correspond à votre projet, pas à la réputation</H2>
+        <P>Il n'y a pas de formation "meilleure" que les autres dans l'absolu. Il y a la formation qui correspond à votre niveau de départ, à votre projet professionnel, à votre capacité à investir du temps et à vos contraintes personnelles.</P>
+        <P>Si vous êtes lycéen en terminale à Perpignan et que vous hésitez entre ces filières, ou si vous êtes étudiant en BTS CG qui cherche à s'orienter vers le DCG, je propose une première rencontre offerte pour faire le point ensemble et construire un plan adapté.</P>
+      </>
+    ),
+    faq: [
+      { q: "Peut-on passer du BTS CG au DCG facilement ?", a: "Oui — c'est même le parcours le plus courant. Le BTS CG donne des allègements automatiques sur plusieurs UE du DCG (UE 2, UE 3, partiellement UE 6). Il reste généralement 9 à 10 UE à valider." },
+      { q: "Le BUT GEA est-il mieux coté que le BTS CG par les recruteurs ?", a: "Ils sont différents, pas nécessairement hiérarchisés. Le BUT GEA (bac+3) donne accès à des postes de niveau supérieur au BTS (bac+2), mais les compétences pratiques du BTS CG sont très appréciées des cabinets comptables pour les postes d'entrée." },
+      { q: "Faut-il avoir fait STMG pour réussir en BTS CG ?", a: "Non — les bacheliers généraux réussissent très bien, parfois mieux. Mais ils arrivent sans base comptable et doivent rattraper cela rapidement en première année. Un accompagnement ciblé au premier semestre est souvent décisif." },
+      { q: "Combien de temps faut-il pour devenir Expert-Comptable ?", a: "DCG (3-5 ans) + DSCG (2-3 ans) + stage professionnel (3 ans) + DEC = environ 10 ans après le bac, en comptant les étapes réalistes. C'est long, mais chaque étape ouvre des débouchés intermédiaires." },
+      { q: "Peut-on préparer le DCG tout seul sans formation ?", a: "Techniquement oui — le candidat libre passe les épreuves sans être inscrit dans un établissement. En pratique, la quasi-totalité des candidats libres utilisent au moins des manuels et un soutien ciblé sur les UE difficiles (droit fiscal, comptabilité approfondie)." },
+      { q: "Le secteur de la comptabilité recrute-t-il encore à Perpignan ?", a: "Oui, et beaucoup. Les cabinets d'expertise comptable du 66 sont en recherche permanente de collaborateurs formés — notamment pour les profils BTS CG et DCG. C'est l'une des filières les plus sûres en termes d'emploi dans la région." },
+    ],
+  },
 ];
 
 export const POST_BY_SLUG: Record<string, Post> = Object.fromEntries(

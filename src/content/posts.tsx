@@ -43,7 +43,7 @@ export const POSTS: Post[] = [
     date: "2026-03-12",
     category: "Mathématiques",
     readingMinutes: 8,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro:
       "Chaque année, les terminales spé maths d'Arago, de François Arago, d'Aristide Maillol ou de Pablo Picasso arrivent en mars avec la même crainte : trop de chapitres, pas assez de temps. Voici la méthode que j'applique avec mes élèves à Perpignan pour transformer ce sprint final en parcours maîtrisé.",
     body: (
@@ -107,7 +107,7 @@ export const POSTS: Post[] = [
     date: "2026-02-26",
     category: "Comptabilité",
     readingMinutes: 9,
-    cover: "/images/portrait.jpg",
+    cover: "/images/generated-comptabilite-bureau.png",
     intro:
       "Le BTS Comptabilité Gestion est l'un des diplômes les plus demandés dans les Pyrénées-Orientales — et l'un des plus exigeants. Voici comment l'aborder pour réussir dès la première session, sans s'épuiser.",
     body: (
@@ -181,7 +181,7 @@ export const POSTS: Post[] = [
     date: "2026-02-10",
     category: "Méthodologie",
     readingMinutes: 7,
-    cover: "/images/portrait-fondateur.jpg",
+    cover: "/images/generated-cours-particulier.png",
     intro:
       "L'offre de soutien scolaire à Perpignan est pléthorique : grandes enseignes nationales, plateformes en ligne, profs indépendants, étudiants. Comment ne pas se tromper ? Quelques critères concrets, par quelqu'un qui exerce ce métier depuis plus de dix ans.",
     body: (
@@ -253,7 +253,7 @@ export const POSTS: Post[] = [
     date: "2026-01-22",
     category: "Prépa",
     readingMinutes: 9,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro:
       "Deux ans de prépa HEC voie scientifique. Une expérience formatrice, parfois brutale, qui forge plus qu'elle n'enseigne. Voici, avec le recul de dix ans d'enseignement, ce que j'aurais aimé qu'on me dise à 18 ans.",
     body: (
@@ -323,7 +323,7 @@ export const POSTS: Post[] = [
     date: "2026-01-05",
     category: "Comptabilité",
     readingMinutes: 8,
-    cover: "/images/portrait.jpg",
+    cover: "/images/generated-comptabilite-bureau.png",
     intro:
       "Le contrôle de gestion est l'une des matières-clés du BUT GEA. Souvent perçue comme aride, elle devient lumineuse dès qu'on comprend la question simple qui structure toute la discipline.",
     body: (
@@ -400,7 +400,7 @@ export const POSTS: Post[] = [
     date: "2025-12-14",
     category: "Mathématiques",
     readingMinutes: 6,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-etudiant-travail.png",
     intro:
       "La 3ème est l'année où se cristallisent les difficultés mathématiques accumulées depuis la 5ème. Voici les cinq erreurs que je vois revenir chez la grande majorité des élèves perpignanais — et comment les corriger en quelques semaines.",
     body: (
@@ -454,7 +454,7 @@ export const POSTS: Post[] = [
     date: "2025-11-20",
     category: "Reconversion",
     readingMinutes: 9,
-    cover: "/images/portrait-fondateur.jpg",
+    cover: "/images/generated-comptabilite-bureau.png",
     intro:
       "Les métiers de la comptabilité manquent cruellement de bras dans les Pyrénées-Orientales — les cabinets recrutent, les entreprises peinent à pourvoir leurs postes. Une opportunité réelle pour les adultes en reconversion. Voici comment s'y prendre.",
     body: (
@@ -543,7 +543,7 @@ export const POSTS: Post[] = [
     date: "2025-11-02",
     category: "Finance",
     readingMinutes: 8,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-comptabilite-bureau.png",
     intro:
       "Lire un bilan en cinq minutes, formuler un diagnostic en quinze. Ce n'est pas un don, c'est une compétence qu'on construit avec une poignée de ratios bien maîtrisés. Voici lesquels et comment les interpréter.",
     body: (
@@ -643,7 +643,7 @@ export const POSTS: Post[] = [
     date: "2026-05-15",
     category: "Mathématiques",
     readingMinutes: 7,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro:
       "La seconde générale est une rupture. Le rythme change, le niveau monte, et les lacunes accumulées depuis la 4ème remontent toutes en même temps. À Perpignan, je vois chaque rentrée le même scénario : des élèves brillants au brevet qui se retrouvent en grande difficulté dès octobre. Voici comment éviter ça — et comment s'en sortir quand c'est déjà arrivé.",
     body: (
@@ -706,7 +706,7 @@ export const POSTS: Post[] = [
     date: "2026-04-28",
     category: "Mathématiques",
     readingMinutes: 8,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro:
       "La spécialité maths est l'une des plus choisies dans les lycées de Perpignan — et l'une des plus exigeantes. Entre la première et la terminale, le programme double en difficulté. Voici comment la travailler efficacement pour arriver serein au bac.",
     body: (
@@ -774,7 +774,7 @@ export const POSTS: Post[] = [
     date: "2026-04-14",
     category: "Mathématiques",
     readingMinutes: 6,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-cours-particulier.png",
     intro:
       "Les lacunes en maths au collège ne disparaissent pas — elles s'accumulent. Un blocage en 5ème sur les fractions devient une catastrophe en 3ème sur les équations. À Perpignan, j'interviens régulièrement dès la 6ème pour éviter que ces lacunes s'installent. Voici quand agir et comment.",
     body: (
@@ -842,7 +842,7 @@ export const POSTS: Post[] = [
     date: "2026-03-28",
     category: "Mathématiques",
     readingMinutes: 6,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-etudiant-travail.png",
     intro:
       "Le brevet des collèges en maths est souvent sous-estimé. Pourtant, c'est le premier examen officiel — et la façon dont on le prépare conditionne souvent les habitudes de travail pour le lycée. Voici comment l'aborder sereinement, depuis Perpignan.",
     body: (
@@ -909,7 +909,7 @@ export const POSTS: Post[] = [
     date: "2026-03-20",
     category: "Mathématiques",
     readingMinutes: 8,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro:
       "La prépa HEC voie scientifique, c'est deux ans intenses de maths qui ne ressemblent à rien de ce qu'on a fait au lycée. J'y suis passé — maths sup et maths spé à Emmanuel d'Alzon, Nîmes — et j'accompagne depuis dix ans des préparationnaires du Roussillon et d'ailleurs. Voici ce qu'il faut savoir.",
     body: (
@@ -971,7 +971,7 @@ export const POSTS: Post[] = [
     date: "2026-05-22",
     category: "Mathématiques",
     readingMinutes: 7,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-cours-particulier.png",
     intro:
       "En novembre, la mère de Lucas m'a contacté. Son fils était à 7 de moyenne en spé maths en terminale au lycée François Arago. Il voulait faire une prépa. Il avait quatre mois pour tout renverser. Voici exactement ce qu'on a fait — et ce que ça a donné.",
     body: (
@@ -1021,7 +1021,7 @@ export const POSTS: Post[] = [
     date: "2026-05-21",
     category: "Comptabilité",
     readingMinutes: 7,
-    cover: "/images/portrait.jpg",
+    cover: "/images/generated-comptabilite-bureau.png",
     intro:
       "En janvier, Camille m'a contacté après son bulletin du premier trimestre de BTS CG à Perpignan : 8 de moyenne générale, 6 en comptabilité financière, 7 en contrôle de gestion. Elle était à deux doigts d'abandonner. Six mois plus tard, elle valide son BTS à la première session. Voici ce qui s'est passé.",
     body: (
@@ -1071,7 +1071,7 @@ export const POSTS: Post[] = [
     date: "2026-05-19",
     category: "Mathématiques",
     readingMinutes: 6,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-cours-particulier.png",
     intro:
       "C'est une des situations les plus difficiles pour un parent : voir son enfant souffrir en maths, ne pas comprendre ce qui se passe, et ne pas savoir par où commencer. Ce guide est là pour vous aider à y voir clair — concrètement, sans jargon.",
     body: (
@@ -1139,7 +1139,7 @@ export const POSTS: Post[] = [
     date: "2026-05-17",
     category: "Reconversion",
     readingMinutes: 8,
-    cover: "/images/portrait-fondateur.jpg",
+    cover: "/images/generated-comptabilite-bureau.png",
     intro:
       "Nathalie avait 42 ans, quinze ans d'expérience comme commerciale dans une entreprise de négoce de Perpignan, et une certitude : elle voulait changer de métier. Elle avait repéré que les cabinets comptables du 66 cherchaient désespérément du monde. Elle m'a contacté en septembre. En juin, elle avait validé ses trois premières UE du DCG.",
     body: (
@@ -1196,7 +1196,7 @@ export const POSTS: Post[] = [
     date: "2026-05-16",
     category: "Comptabilité",
     readingMinutes: 7,
-    cover: "/images/portrait.jpg",
+    cover: "/images/generated-etudiant-travail.png",
     intro:
       "Thomas avait 29 ans, un poste de comptable auxiliaire dans une PME de Cabestany, et une ambition : valider le DCG pour évoluer vers un poste de chef comptable. Problème : il travaillait 35 heures par semaine et avait peu de temps. Voici comment il a validé 4 UE en un an — sans sacrifier sa vie personnelle.",
     body: (
@@ -1251,7 +1251,7 @@ export const POSTS: Post[] = [
     date: "2026-05-13",
     category: "Mathématiques",
     readingMinutes: 6,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-cours-particulier.png",
     intro:
       "Quand la mère d'Inès m'a appelé en octobre, Inès avait 6 de moyenne en maths en seconde au lycée Aristide Maillol. Sa fille voulait prendre la spé maths en première. Tout le monde autour d'elle lui déconseillait. On a quand même essayé. Voici pourquoi — et ce que ça a donné.",
     body: (
@@ -1301,7 +1301,7 @@ export const POSTS: Post[] = [
     date: "2026-05-12",
     category: "Mathématiques",
     readingMinutes: 6,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-etudiant-travail.png",
     intro: "Les identités remarquables sont au cœur du programme de 4ème et de 3ème. Mal comprises, elles génèrent des erreurs en cascade jusqu'au lycée. Bien comprises, elles deviennent un outil redoutable pour simplifier n'importe quel calcul algébrique.",
     body: (
       <>
@@ -1375,7 +1375,7 @@ export const POSTS: Post[] = [
     date: "2026-05-10",
     category: "Mathématiques",
     readingMinutes: 5,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-etudiant-travail.png",
     intro: "Les fractions bloquent beaucoup d'élèves de 4ème — et les erreurs faites ici persistent souvent jusqu'au lycée. La bonne nouvelle : il n'y a que trois opérations à maîtriser, et chacune suit une règle claire.",
     body: (
       <>
@@ -1440,7 +1440,7 @@ export const POSTS: Post[] = [
     date: "2026-05-08",
     category: "Mathématiques",
     readingMinutes: 5,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-etudiant-travail.png",
     intro: "Une équation du premier degré, c'est une égalité avec une inconnue (souvent x) qu'on cherche à isoler. La méthode est toujours la même — et une fois qu'elle est comprise, elle s'applique à tous les exercices du même type.",
     body: (
       <>
@@ -1502,7 +1502,7 @@ export const POSTS: Post[] = [
     date: "2026-05-05",
     category: "Mathématiques",
     readingMinutes: 5,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro: "Le théorème de Pythagore est l'un des outils les plus utilisés en géométrie. Il permet de calculer un côté manquant d'un triangle rectangle — à condition de l'appliquer dans le bon sens et avec la bonne méthode.",
     body: (
       <>
@@ -1562,7 +1562,7 @@ export const POSTS: Post[] = [
     date: "2026-05-02",
     category: "Mathématiques",
     readingMinutes: 6,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro: "Le théorème de Thalès fait peur à beaucoup d'élèves — pas parce qu'il est difficile, mais parce que la configuration géométrique à reconnaître est souvent mal comprise. Une fois qu'on la voit clairement, le calcul est simple.",
     body: (
       <>
@@ -1624,7 +1624,7 @@ export const POSTS: Post[] = [
     date: "2026-04-29",
     category: "Mathématiques",
     readingMinutes: 6,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro: "La trigonométrie fait son apparition en 3ème et revient dans tous les niveaux du lycée. Bien comprise, elle se réduit à trois formules simples et une méthode claire. Voici comment ne plus jamais confondre sin, cos et tan.",
     body: (
       <>
@@ -1691,7 +1691,7 @@ export const POSTS: Post[] = [
     date: "2026-04-25",
     category: "Mathématiques",
     readingMinutes: 6,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro: "Les fonctions affines sont la base de tout ce qu'on fera en maths jusqu'au lycée. Comprendre f(x) = ax + b — vraiment comprendre, pas juste appliquer — c'est poser les fondations de l'algèbre, de la géométrie et même des probabilités.",
     body: (
       <>
@@ -1754,7 +1754,7 @@ export const POSTS: Post[] = [
     date: "2026-04-20",
     category: "Mathématiques",
     readingMinutes: 5,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-etudiant-travail.png",
     intro: "Les statistiques au collège se résument à quelques indicateurs clés. L'essentiel n'est pas de savoir les calculer mécaniquement — c'est de comprendre ce qu'ils disent sur une série de données.",
     body: (
       <>
@@ -1825,7 +1825,7 @@ export const POSTS: Post[] = [
     date: "2026-04-15",
     category: "Mathématiques",
     readingMinutes: 6,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro: "En seconde, les fonctions ne se calculent plus seulement — elles se lisent, se décrivent, se représentent. Ce chapitre fait trébucher beaucoup d'élèves parce que le vocabulaire est nouveau. Voici comment le maîtriser complètement.",
     body: (
       <>
@@ -1883,7 +1883,7 @@ export const POSTS: Post[] = [
     date: "2026-04-10",
     category: "Mathématiques",
     readingMinutes: 6,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-etudiant-travail.png",
     intro: "Un système d'équations, c'est deux équations avec deux inconnues (souvent x et y) à satisfaire simultanément. Il existe deux méthodes pour les résoudre : la substitution et la combinaison linéaire. On choisit la plus rapide selon la forme du système.",
     body: (
       <>
@@ -1943,7 +1943,7 @@ export const POSTS: Post[] = [
     date: "2026-04-05",
     category: "Mathématiques",
     readingMinutes: 6,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro: "Les vecteurs sont un outil fondamental qui traverse toutes les branches des maths et de la physique. En seconde, on en pose les bases : coordonnées, opérations, colinéarité. Ces notions reviendront en première et terminale — autant les comprendre bien dès maintenant.",
     body: (
       <>
@@ -2004,7 +2004,7 @@ export const POSTS: Post[] = [
     date: "2026-04-01",
     category: "Mathématiques",
     readingMinutes: 5,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-etudiant-travail.png",
     intro: "Les probabilités en seconde introduisent un vocabulaire précis qu'il faut maîtriser avant de pouvoir calculer quoi que ce soit. Une fois ce vocabulaire en place, les calculs deviennent mécaniques.",
     body: (
       <>
@@ -2057,7 +2057,7 @@ export const POSTS: Post[] = [
     date: "2026-03-25",
     category: "Mathématiques",
     readingMinutes: 7,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro: "L'équation du second degré est l'une des plus importantes de tout le lycée. Elle revient dans l'étude des fonctions, les suites, les probabilités et même la physique. Voici la méthode complète, pas à pas, avec les trois cas du discriminant.",
     body: (
       <>
@@ -2131,7 +2131,7 @@ export const POSTS: Post[] = [
     date: "2026-03-15",
     category: "Mathématiques",
     readingMinutes: 7,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro: "La dérivée est l'outil central de l'étude de fonctions au lycée. Elle permet de savoir quand une fonction monte, quand elle descend, et où elle atteint ses extremums. Voici la méthode complète, des formules de base au tableau de variations.",
     body: (
       <>
@@ -2203,7 +2203,7 @@ export const POSTS: Post[] = [
     date: "2026-03-10",
     category: "Mathématiques",
     readingMinutes: 7,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-etudiant-travail.png",
     intro: "Les suites sont un des chapitres les plus importants de la première — et l'un des plus bien notés aux examens quand on maîtrise la méthode. Il y a deux types principaux : arithmétique et géométrique. Voici tout ce qu'il faut savoir.",
     body: (
       <>
@@ -2267,7 +2267,7 @@ export const POSTS: Post[] = [
     date: "2026-03-05",
     category: "Mathématiques",
     readingMinutes: 8,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro: "Les probabilités conditionnelles sont un des sujets les plus redoutés en terminale — et pourtant les plus présents aux examens. La clé est de toujours construire un arbre avant de calculer quoi que ce soit.",
     body: (
       <>
@@ -2335,7 +2335,7 @@ export const POSTS: Post[] = [
     date: "2026-02-25",
     category: "Mathématiques",
     readingMinutes: 8,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro: "Les nombres complexes effrayent beaucoup d'élèves de terminale — à tort. Ce sont des outils puissants qui permettent de résoudre des équations sans solution réelle, et de représenter des transformations géométriques. Voici la méthode complète.",
     body: (
       <>
@@ -2401,7 +2401,7 @@ export const POSTS: Post[] = [
     date: "2026-02-15",
     category: "Mathématiques",
     readingMinutes: 7,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro: "La géométrie dans l'espace est souvent le chapitre le plus redouté de terminale — parce que la visualisation en 3D est difficile. Mais avec une méthode rigoureuse et des coordonnées bien posées, les calculs deviennent accessibles.",
     body: (
       <>
@@ -2461,7 +2461,7 @@ export const POSTS: Post[] = [
     date: "2026-02-05",
     category: "Mathématiques",
     readingMinutes: 7,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro: "L'intégrale est le pendant de la dérivée : si dériver, c'est trouver la vitesse à partir de la position, intégrer c'est retrouver la position à partir de la vitesse. En terminale, l'intégrale sert surtout à calculer des aires. Voici la méthode complète.",
     body: (
       <>
@@ -2528,7 +2528,7 @@ export const POSTS: Post[] = [
     date: "2026-01-20",
     category: "Mathématiques",
     readingMinutes: 7,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-maths-tableau.png",
     intro: "Le logarithme est l'inverse de l'exponentielle — et ça, une fois compris, tout le reste découle naturellement. Voici la méthode complète pour maîtriser ln en terminale.",
     body: (
       <>
@@ -2604,7 +2604,7 @@ export const POSTS: Post[] = [
     date: "2026-05-24",
     category: "Méthodologie",
     readingMinutes: 10,
-    cover: "/images/hero-photo.jpg",
+    cover: "/images/generated-cours-particulier.png",
     intro: "C'est une situation que vivent des milliers de parents chaque année : votre enfant rentre à la maison avec un 7 en maths, vous regardez le devoir — et vous n'y comprenez rien non plus. La tentation est de penser que vous ne pouvez rien faire. C'est faux. Vous pouvez faire énormément — même sans savoir résoudre une équation du second degré.",
     body: (
       <>
@@ -2719,7 +2719,7 @@ export const POSTS: Post[] = [
     date: "2026-05-23",
     category: "Comptabilité",
     readingMinutes: 10,
-    cover: "/images/portrait.jpg",
+    cover: "/images/generated-comptabilite-bureau.png",
     intro: "Après le bac, les élèves qui veulent travailler dans la comptabilité, la gestion ou la finance font face à un choix complexe : BTS Comptabilité et Gestion, DCG, BUT GEA — sans oublier les licences professionnelles et les écoles de commerce. Ce guide compare ces formations honnêtement, sans jargon, pour vous aider à faire le bon choix selon votre profil et vos ambitions.",
     body: (
       <>

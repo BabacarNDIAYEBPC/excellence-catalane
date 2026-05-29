@@ -24,6 +24,18 @@ uri = "file://public/images/generated-etudiant-travail.png"
 type = "image"
 title = "étudiant bureau travail"
 
+[[generated]]
+id = "GKR6b85NchT9M01LK73qE"
+uri = "file://public/images/generated-cours-particuliers-premium.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "qf-FrXVIwam99bjcaiQcZ"
+uri = "file://public/images/generated-maths-flat-lay.png"
+type = "image"
+title = "generated_image"
+
 [[outputs]]
 id = "_nqjec01O6cD5Y_8ixGfa"
 uri = "file://public/favicon.svg"

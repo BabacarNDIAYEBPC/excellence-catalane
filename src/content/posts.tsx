@@ -2819,6 +2819,158 @@ export const POSTS: Post[] = [
       { q: "Le secteur de la comptabilité recrute-t-il encore à Perpignan ?", a: "Oui, et beaucoup. Les cabinets d'expertise comptable du 66 sont en recherche permanente de collaborateurs formés — notamment pour les profils BTS CG et DCG. C'est l'une des filières les plus sûres en termes d'emploi dans la région." },
     ],
   },
+  {
+    slug: "cours-particuliers-perpignan-guide-complet",
+    title: "Cours particuliers à Perpignan : guide complet 2026 — comment choisir, prix et résultats",
+    description: "Vous cherchez un professeur particulier à Perpignan ? Ce guide complet compare les options, explique les prix réels, les critères de choix et ce que vous pouvez attendre comme résultats. Rédigé depuis le 66.",
+    date: "2026-05-29",
+    category: "Méthodologie",
+    readingMinutes: 12,
+    cover: "/images/generated-cours-particuliers-premium.png",
+    intro: "Vous cherchez un professeur particulier à Perpignan. Vous avez tapé la requête sur Google, vous avez trouvé plusieurs résultats, et vous ne savez pas par où commencer. Agence ou indépendant ? Étudiant ou professionnel ? En présentiel ou à distance ? Quel prix est normal ? Combien de séances avant de voir des résultats ? Ce guide répond à toutes ces questions — sans langue de bois, sans argument commercial. Il est rédigé depuis Perpignan, pour des familles et des étudiants des Pyrénées-Orientales. Que votre enfant soit en 5ème et commence à décrocher, ou que vous soyez en terminale à quelques semaines du bac, ou encore adulte en reconversion — vous trouverez ici les réponses pour faire le bon choix.",
+    body: (
+      <>
+        <P>Ce guide ne vend rien. Il compare honnêtement les options disponibles à Perpignan et dans le 66, explique ce que les prix reflètent réellement, et vous donne les clés pour choisir avec discernement. Les informations sont issues de l'expérience terrain dans le département — pas de statistiques nationales appliquées à une réalité locale qui ne leur correspond pas toujours.</P>
+
+        <H2>Le cours particulier à Perpignan : un marché qui a profondément changé</H2>
+        <P>Il y a dix ans, trouver un professeur particulier à Perpignan voulait dire appeler une association étudiante, consulter une petite annonce sur un panneau de lycée, ou passer par une agence nationale avec des frais d'inscription. Le bouche-à-oreille faisait le reste. Aujourd'hui, le marché s'est profondément recomposé, et cette transformation a eu des effets contradictoires : plus de choix, mais aussi plus de confusion.</P>
+        <P>Plusieurs phénomènes se sont croisés. D'un côté, l'essor des plateformes numériques a permis à des enseignants indépendants de se rendre visibles sans passer par des intermédiaires coûteux. De l'autre, des applications de cours à distance ont prétendu remplacer la relation humaine par de l'algorithmique. Entre les deux, des agences traditionnelles continuent d'envoyer des étudiants en deuxième année de licence faire cours à des élèves de terminale — avec des résultats très variables.</P>
+        <P>À Perpignan, ce mouvement a une couleur particulière. La ville est de taille intermédiaire : suffisamment grande pour avoir une offre diversifiée, suffisamment petite pour que la réputation d'un professeur circule vite. Les familles du 66 — qu'elles soient à Perpignan intramuros, à Canet-en-Roussillon, à Rivesaltes ou à Saint-Cyprien — ont de plus en plus accès à des professionnels formés, expérimentés, et spécialisés. Ce changement est réel, et il s'accompagne d'une exigence plus grande des familles : elles ne cherchent plus simplement "quelqu'un qui peut aider", elles cherchent quelqu'un qui peut transformer la situation.</P>
+        <P>Ce guide vous aide à naviguer dans cette offre avec lucidité.</P>
+
+        <H2>Quelles matières ? Les besoins les plus fréquents dans les Pyrénées-Orientales</H2>
+        <P>La demande de cours particuliers à Perpignan se concentre sur quelques matières avec une régularité frappante. Les mathématiques arrivent très largement en tête — à tous les niveaux, du CM2 à la terminale, en passant par les classes préparatoires et les formations supérieures. C'est la matière où le décalage entre "avoir l'impression de comprendre" et "savoir faire" est le plus fort, et c'est aussi celle où une lacune non comblée se répercute pendant des années.</P>
+        <P>Vient ensuite la comptabilité et la gestion, portées par la présence de nombreuses formations dans le 66 : BTS Comptabilité et Gestion, BUT GEA, DCG, licences professionnelles. Ces filières réclament une montée en compétences rapide en première année, et beaucoup d'étudiants — notamment ceux qui arrivent d'un bac général sans comptabilité — se retrouvent en difficulté dès les premières semaines.</P>
+        <UL>
+          <LI><strong>Mathématiques collège</strong> — la demande explose à partir de la 5ème et atteint un pic en 3ème avant le brevet. Voir notre article sur les <a href="/blog/cours-maths-college-perpignan" className="text-primary underline underline-offset-2">cours de maths au collège à Perpignan</a> pour comprendre les enjeux spécifiques à ce niveau.</LI>
+          <LI><strong>Mathématiques lycée (seconde, première, terminale)</strong> — la seconde est souvent le moment où les difficultés s'installent durablement si rien n'est fait. La <a href="/blog/cours-maths-seconde-perpignan" className="text-primary underline underline-offset-2">seconde en maths à Perpignan</a> mérite une attention particulière.</LI>
+          <LI><strong>Spécialité maths en première et terminale</strong> — choisir la spécialité maths sans méthode de travail solide est un pari risqué. Nous avons détaillé le <a href="/blog/soutien-maths-premiere-terminale-perpignan" className="text-primary underline underline-offset-2">soutien en maths première et terminale</a> dans un article dédié.</LI>
+          <LI><strong>Comptabilité et gestion (BTS, DCG, BUT GEA)</strong> — un secteur très demandé dans le 66. Notre guide sur le <a href="/blog/bts-cg-dcg-but-gea-formation-comptabilite-apres-bac" className="text-primary underline underline-offset-2">choix entre BTS CG, DCG et BUT GEA</a> peut vous aider à vous orienter.</LI>
+          <LI><strong>Préparation aux concours et classes prépa</strong> — quelques élèves perpignanais intègrent chaque année des CPGE (classes préparatoires aux grandes écoles), souvent en dehors du 66. Le niveau attendu dépasse largement celui du lycée.</LI>
+          <LI><strong>Reconversion professionnelle</strong> — une demande croissante chez les adultes qui reprennent des études comptables ou financières, souvent en parallèle d'une activité professionnelle.</LI>
+        </UL>
+        <P>Si votre situation correspond à l'un de ces profils, les articles de ce blog vous donnent des repères précis sur ce qui vous attend, chapitre par chapitre, niveau par niveau.</P>
+
+        <img src="/images/generated-cours-particuliers-premium.png" alt="Bureau d'étude élégant avec manuels de mathématiques et lumière naturelle méditerranéenne" className="w-full rounded-xl my-8 object-cover" style={{maxHeight: "400px"}} />
+
+        <H2>Le prix des cours particuliers à Perpignan en 2026</H2>
+        <P>C'est la question que tout le monde pose en premier, et celle à laquelle on répond rarement de façon honnête. Voici les vrais niveaux de prix à Perpignan en 2026, selon les profils.</P>
+        <H3>Les associations étudiantes et petites annonces : 10 à 18 €/h</H3>
+        <P>Ce sont les options les moins chères. L'intervenant est généralement un étudiant en licence ou master, qui donne des cours pour arrondir ses fins de mois. L'avantage est le prix. Les inconvénients sont réels : disponibilité aléatoire (surtout en période d'examens universitaires, quand l'élève en a justement le plus besoin), pédagogie non formée, et risque que l'étudiant quitte le 66 en cours d'année.</P>
+        <H3>Les agences nationales avec accréditation : 25 à 45 €/h nets pour les familles</H3>
+        <P>Ces agences prélèvent une commission importante sur le tarif horaire. Ce que vous payez ne va pas entièrement au professeur — une part significative sert à financer la structure. La qualité des intervenants est très variable selon l'agence et selon la disponibilité dans votre secteur géographique. Certaines agences envoient des profils inadaptés faute de disponibilité, sans toujours le signaler clairement. Le crédit d'impôt de 50 % s'applique si l'agence est déclarée en tant que prestataire de services à la personne.</P>
+        <H3>Les professeurs indépendants spécialisés : 35 à 65 €/h</H3>
+        <P>C'est la plage tarifaire des professionnels qui exercent de façon autonome, avec une spécialisation réelle (enseignants de l'Éducation Nationale en exercice ou retraités, anciens ingénieurs, professionnels de la comptabilité). Le tarif est plus élevé, mais il reflète une expertise précise et une disponibilité assumée sur le long terme. Le crédit d'impôt de 50 % réduit le coût réel à 17,50–32,50 €/h — un niveau souvent comparable aux agences, pour un niveau d'expertise supérieur.</P>
+        <Q>Le vrai coût d'un cours particulier n'est pas son prix à l'heure — c'est son prix divisé par le résultat obtenu. Une heure à 60 € qui transforme durablement la méthode de travail d'un élève est moins chère qu'une heure à 20 € qu'il faudra répéter indéfiniment sans résultat.</Q>
+        <P>Consultez notre page <a href="/tarifs" className="text-primary underline underline-offset-2">tarifs</a> pour connaître les niveaux de prix pratiqués à Excellence Catalane, avec les modalités du crédit d'impôt détaillées.</P>
+
+        <H2>Les 7 critères pour choisir le bon professeur particulier</H2>
+        <P>Choisir un professeur particulier à Perpignan ne se résume pas à comparer des tarifs horaires. Voici les sept questions à poser — ou à se poser — avant de signer quoi que ce soit.</P>
+        <H3>1. Quelle est sa formation et son parcours réel ?</H3>
+        <P>Un professeur de mathématiques en terminale devrait avoir au minimum un niveau master en mathématiques ou en ingénierie, ou une longue expérience d'enseignement au lycée. Demandez sans gêne : quel diplôme ? Quelle expérience dans ce niveau précis ? Un étudiant en L2 de maths peut très bien aider un élève de 4ème — mais pas nécessairement un élève de terminale spécialité qui prépare un 20 au bac.</P>
+        <H3>2. A-t-il l'habitude de ce niveau et de cette matière spécifique ?</H3>
+        <P>La mécanique des fluides et l'algèbre linéaire n'ont rien en commun pédagogiquement. Un professeur brillant en physique n'est pas forcément efficace pour enseigner la comptabilité. La spécialisation est un gage de qualité — méfiez-vous des profils qui se présentent comme capables de tout enseigner de la 6ème à la terminale dans toutes les matières.</P>
+        <H3>3. Comment se déroule la première séance ?</H3>
+        <P>Un bon professeur ne commence pas par faire les devoirs avec l'élève. Il évalue d'abord les lacunes réelles — pas seulement le dernier chapitre du cours, mais les notions fondamentales sur lesquelles le chapitre repose. Cette phase de diagnostic prend du temps mais est indispensable. Si dès la première séance le professeur s'attaque aux exercices du devoir de la semaine sans vous expliquer comment il a évalué l'élève, c'est un mauvais signe.</P>
+        <H3>4. Propose-t-il un suivi entre les séances ?</H3>
+        <P>Les progrès ne se font pas uniquement pendant l'heure de cours. Ils se consolident dans le travail personnel qui suit. Un professeur engagé propose à minima un retour sur les exercices réalisés entre les séances, des corrections annotées, et un programme de travail clair pour la semaine. C'est ce qui fait la différence entre une présence rassurante et un vrai levier de progression.</P>
+        <H3>5. Peut-il vous donner des références ou des témoignages vérifiables ?</H3>
+        <P>Pas nécessairement des noms — la confidentialité est normale — mais au moins des résultats anonymisés : "j'ai suivi cet élève de septembre à juin, il est passé de 8 à 16 de moyenne en terminale". Des données concrètes valent mieux que des formules vagues sur la "passion pour l'enseignement".</P>
+        <H3>6. Est-il disponible au bon moment ?</H3>
+        <P>Un professeur disponible uniquement le samedi matin alors que votre enfant est épuisé en fin de semaine n'est pas le bon profil, même s'il est excellent. La régularité et le timing des séances comptent autant que leur contenu. Idéalement, les séances ont lieu le lendemain ou le surlendemain d'un cours du lycée — quand la matière est encore fraîche et les questions précises.</P>
+        <H3>7. Accepte-t-il de faire un premier bilan avant de s'engager ?</H3>
+        <P>Une séance d'évaluation initiale — parfois gratuite, parfois au tarif normal — est le signe d'un professionnel qui fait passer l'intérêt de l'élève avant la signature d'un contrat. Elle permet aussi à l'élève de voir si le courant passe, ce qui est loin d'être anecdotique : un bon professeur dont l'élève ne supporte pas le style pédagogique n'obtiendra pas de bons résultats.</P>
+
+        <H2>Cours particuliers, agence, association ou application : le comparatif honnête</H2>
+        <img src="/images/generated-maths-flat-lay.png" alt="Cahier de mathématiques ouvert avec formules, compas et règle sur surface élégante" className="w-full rounded-xl my-6 object-cover" style={{maxHeight: "360px"}} />
+        <P>Le marché propose aujourd'hui quatre grandes formes de soutien scolaire. Elles ne sont pas équivalentes, et aucune n'est universellement supérieure — tout dépend du profil de l'élève, de ses objectifs et du budget disponible.</P>
+        <H3>Les professeurs indépendants spécialisés</H3>
+        <P><strong>Pour :</strong> expertise réelle dans la matière, relation suivie dans la durée, adaptabilité pédagogique, pas d'intermédiaire qui dilue la relation. <strong>Contre :</strong> tarif horaire plus élevé à première vue, trouver le bon profil demande un effort de recherche. C'est l'option qui génère le plus de résultats durables quand le profil du professeur correspond au besoin de l'élève.</P>
+        <H3>Les agences traditionnelles</H3>
+        <P><strong>Pour :</strong> process de mise en relation structuré, parfois une garantie de remplacement si l'intervenant ne convient pas. <strong>Contre :</strong> commission prélevée sur le tarif (vous payez plus pour une heure de cours qui revient moins à l'enseignant), qualité très variable des profils envoyés, logique de volume qui peut nuire à la personnalisation. Certaines agences sérieuses existent — mais la sélection des intervenants est rarement aussi rigoureuse qu'annoncé.</P>
+        <H3>Les associations étudiantes</H3>
+        <P><strong>Pour :</strong> prix très bas, proximité d'âge parfois aidante pour certains élèves. <strong>Contre :</strong> absence de formation pédagogique, turn-over élevé, risque d'indisponibilité en période clé (examens universitaires = même période que les examens du lycée). Option acceptable pour un accompagnement léger sur des niveaux simples ; déconseillée pour une préparation sérieuse au baccalauréat ou pour combler des lacunes profondes.</P>
+        <H3>Les applications et plateformes de cours en ligne</H3>
+        <P><strong>Pour :</strong> disponibilité 24h/24, prix souvent modique, format adapté à l'autonomie. <strong>Contre :</strong> aucune personnalisation réelle, absence de diagnostic, incapacité à identifier pourquoi un élève bloque. Une application peut compléter un suivi humain — elle ne le remplace pas. Les études sur l'apprentissage montrent régulièrement que la présence d'un interlocuteur humain qui adapte son discours en temps réel est irremplaçable pour les matières abstraites.</P>
+
+        <H2>À quel moment commencer les cours particuliers à Perpignan ?</H2>
+        <P>La réponse que personne ne veut entendre : le plus tôt possible. Pas parce que les cours particuliers sont une panacée, mais parce que les lacunes en maths et en comptabilité s'accumulent. Chaque semaine sans intervention est une semaine pendant laquelle l'élève continue d'enregistrer des notions nouvelles sur des bases instables.</P>
+        <P>Les moments les plus fréquents où les familles font appel à un professeur particulier sont :</P>
+        <UL>
+          <LI><strong>Septembre — rentrée :</strong> après un été de décrochage ou pour repartir sur de bonnes bases dans un niveau nouveau.</LI>
+          <LI><strong>Octobre-novembre :</strong> après les premières notes du premier trimestre, quand la réalité du niveau s'impose.</LI>
+          <LI><strong>Janvier :</strong> après le conseil de classe du premier trimestre et les alertes des professeurs.</LI>
+          <LI><strong>Mars-avril :</strong> urgence avant le bac ou le brevet. C'est possible — mais les résultats sont mécaniquement limités par le temps disponible. <a href="/blog/preparer-bac-maths-perpignan" className="text-primary underline underline-offset-2">Préparer le bac de maths à Perpignan</a> en quelques semaines demande une méthode précise et un travail intensif.</LI>
+        </UL>
+        <P>Commencer en septembre plutôt qu'en mars, c'est multiplier par cinq le temps de travail disponible pour le même budget annuel. C'est aussi éviter de devoir travailler dans l'urgence, ce qui est le pire contexte pédagogique possible.</P>
+        <P>Si votre enfant décroche en collège et que vous ne savez pas comment réagir, lisez notre guide : <a href="/blog/enfant-decroche-maths-college-que-faire" className="text-primary underline underline-offset-2">que faire quand un enfant décroche en maths au collège</a>. Et si vous vous demandez comment l'aider à la maison, notre article <a href="/blog/aider-enfant-maths-parent-que-faire" className="text-primary underline underline-offset-2">comment aider son enfant en maths quand on n'y comprend rien</a> vous donnera des pistes concrètes.</P>
+
+        <H2>Quelle fréquence de cours pour progresser vraiment ?</H2>
+        <P>La fréquence idéale dépend de deux variables : l'urgence de la situation et la capacité de travail autonome de l'élève entre les séances. Voici ce que l'expérience terrain indique :</P>
+        <UL>
+          <LI><strong>1 séance de 1h30 par semaine :</strong> c'est le minimum pour maintenir une continuité pédagogique. C'est adapté aux élèves qui ont une méthode de travail autonome correcte et qui ont besoin d'un appui régulier plutôt que d'un rattrapage profond.</LI>
+          <LI><strong>2 séances par semaine :</strong> recommandé pour les rattrapages de lacunes importantes ou pour les périodes de préparation aux examens. Cela permet d'avancer sur le programme actuel tout en revenant sur les bases manquantes.</LI>
+          <LI><strong>Stages intensifs (vacances scolaires) :</strong> très efficaces pour les rattrapes thématiques. Une semaine de stage à plein temps peut couvrir deux mois de cours à raison d'une séance hebdomadaire — à condition que l'élève suive ensuite un programme de consolidation. Sans ce suivi, les gains disparaissent rapidement.</LI>
+        </UL>
+        <P>Il n'existe pas de formule universelle. Ce qui compte, c'est la régularité sur la durée — pas l'intensité ponctuelle. Un élève qui travaille avec un professeur particulier de septembre à juin, une heure et demie par semaine, obtiendra presque toujours de meilleurs résultats qu'un élève qui fait deux stages d'une semaine en décembre et en mars.</P>
+
+        <H2>Résultats concrets : ce que vivent les élèves après quelques mois à Perpignan</H2>
+        <P>Les chiffres nationaux sur l'efficacité du soutien scolaire sont souvent manipulés par les agences pour servir leurs intérêts commerciaux. Nous préférons vous montrer des trajectoires réelles — anonymisées, mais précises.</P>
+        <P>Parmi les élèves accompagnés à Perpignan et dans le 66, plusieurs profils reviennent régulièrement :</P>
+        <H3>L'élève en décrochage progressif depuis la 5ème</H3>
+        <P>C'est l'un des cas les plus fréquents. L'élève a accumulé des lacunes depuis plusieurs années — souvent depuis les fractions et les opérations sur les relatifs au collège. Il arrive en 3ème avec une moyenne autour de 7-9, convaincu qu'il "ne comprend pas les maths". En réalité, il n'a jamais eu l'occasion de comprendre les fondations. Après un travail de fond sur plusieurs mois, ces élèves passent régulièrement dans la tranche 12-15 — suffisant pour décrocher un brevet correct et aborder la seconde avec confiance. Lisez <a href="/blog/cours-maths-college-perpignan" className="text-primary underline underline-offset-2">notre article sur le soutien au collège</a> pour comprendre la mécanique de ce type de rattrapage.</P>
+        <H3>L'élève de terminale qui veut valider sa spécialité maths</H3>
+        <P>Il est en spécialité maths, mais sa moyenne plafonne à 10-11. Il a choisi la spé par intérêt ou pour ses options, pas parce qu'il est "un matheux naturel". L'enjeu n'est pas de décrocher 18, mais de solidifier suffisamment pour que le bac ne soit pas un mur. Ces élèves progressent régulièrement de 3 à 5 points en quelques mois de travail structuré. Voir aussi : <a href="/blog/de-7-a-15-spe-maths-terminale-perpignan" className="text-primary underline underline-offset-2">le témoignage de Lucas, passé de 7 à 15 en spé maths</a>.</P>
+        <H3>L'étudiant en BTS ou DCG en difficulté dès la première année</H3>
+        <P>La première année de BTS Comptabilité et Gestion est brutale pour les bacheliers généraux qui n'ont jamais ouvert un plan comptable. La comptabilité générale, la gestion de la trésorerie, l'analyse financière — tout arrive en même temps, à un niveau qui dépasse largement le programme du lycée. Un accompagnement hebdomadaire dès le début du semestre évite la spirale du découragement. Voir notre article sur <a href="/blog/reussir-bts-comptabilite-pyrenees-orientales" className="text-primary underline underline-offset-2">réussir son BTS en comptabilité dans les Pyrénées-Orientales</a>.</P>
+
+        <H2>Excellence Catalane : une approche différente du cours particulier à Perpignan</H2>
+        <P>Excellence Catalane est un cabinet de cours particuliers indépendant, basé à Perpignan, spécialisé en mathématiques, comptabilité, contrôle de gestion et finance. Ce n'est pas une agence. Il n'y a pas d'intermédiaire entre vous et le professeur. Chaque suivi est construit sur-mesure, à partir d'un diagnostic initial qui prend le temps d'identifier les vraies lacunes — pas seulement le dernier chapitre raté.</P>
+        <P>La philosophie est simple : un bon cours particulier ne vise pas à faire les devoirs à la place de l'élève. Il vise à rendre l'élève autonome — capable de comprendre seul, de chercher seul, de persévérer seul face à un problème difficile. C'est un travail de fond, qui demande de la régularité et de l'exigence. Mais c'est le seul qui fonctionne sur la durée.</P>
+        <P>Les niveaux couverts vont du collège (5ème, 4ème, 3ème) jusqu'aux formations supérieures (BTS, DCG, BUT GEA, classes préparatoires). Les séances se déroulent en présentiel à Perpignan ou dans le 66, avec un programme de travail remis à l'élève après chaque séance.</P>
+        <P>Si vous souhaitez discuter de la situation de votre enfant ou de votre projet de formation, la première étape est simple : <a href="/contact" className="text-primary underline underline-offset-2">prenez contact via le formulaire ou directement par téléphone</a>. Un échange de quelques minutes suffit souvent à identifier si un accompagnement personnalisé est adapté à votre situation.</P>
+        <Q>L'objectif n'est pas de dépendre d'un professeur particulier indéfiniment. L'objectif est de ne plus en avoir besoin — parce que l'élève a enfin compris comment apprendre.</Q>
+
+        <H2>Ce que les parents ne voient pas toujours : les effets collatéraux positifs</H2>
+        <P>Quand on parle de cours particuliers, on pense immédiatement aux notes. Mais les effets les plus durables ne sont pas toujours ceux qu'on mesure dans un carnet de notes.</P>
+        <P>Le premier effet, souvent sous-estimé, est la reconstruction de la confiance. Un élève qui ne comprend pas les maths depuis deux ans a généralement développé une conviction forte : "je suis nul en maths". Cette conviction n'est pas anodine — elle influence son comportement en classe (il ne lève plus la main), son travail à la maison (il évite ce qu'il ne comprend pas), et même ses choix d'orientation (il s'autocensure pour des filières qu'il aurait pu intégrer). Quand un professeur particulier prend le temps de lui montrer qu'il comprend — vraiment, pas par encouragement vide — cette conviction commence à se fissurer. C'est souvent le changement le plus visible pour les parents : leur enfant revient motivé, il recommence à poser des questions en classe.</P>
+        <P>Le deuxième effet est l'acquisition d'une méthode de travail transférable. Un élève qui apprend à décomposer un problème de maths, à chercher la définition précise d'un terme avant de tenter de l'appliquer, à vérifier chaque étape de son raisonnement — cet élève développe des compétences qui lui seront utiles bien au-delà des maths. La logique, la rigueur, la capacité à travailler sur un problème difficile sans abandonner : ces qualités se construisent en mathématiques et se transfèrent partout.</P>
+        <P>Pour les parents qui veulent comprendre comment soutenir ce travail à la maison, notre guide détaillé est disponible ici : <a href="/blog/aider-enfant-maths-parent-que-faire" className="text-primary underline underline-offset-2">comment aider son enfant en maths quand on n'y comprend rien</a>.</P>
+
+        <H2>Préparer le brevet et le baccalauréat à Perpignan : ce que ça change</H2>
+        <P>La préparation à un examen n'est pas un cours particulier ordinaire. C'est une discipline à part entière, avec ses propres règles et sa propre logique.</P>
+        <P>Pour le <strong>brevet des collèges</strong>, l'enjeu principal en maths est la gestion du temps et la couverture de tous les chapitres du programme de 3ème — sans oublier les notions de 5ème et 4ème sur lesquelles les exercices peuvent porter. Un élève qui n'a travaillé que les derniers chapitres se retrouve souvent pris de court face à un exercice de géométrie ou de statistiques. Notre article sur la <a href="/blog/preparer-brevet-maths-perpignan" className="text-primary underline underline-offset-2">préparation du brevet de maths à Perpignan</a> détaille la méthode de révision à adopter.</P>
+        <P>Pour le <strong>baccalauréat de mathématiques</strong>, la réforme de 2021 a transformé l'épreuve : les élèves qui n'ont pas choisi la spécialité maths passent désormais une épreuve de maths communes (ex-maths complémentaires), tandis que ceux qui ont conservé la spé affrontent une épreuve de 4 heures en juin. Dans les deux cas, la préparation doit commencer bien avant les deux dernières semaines. Voir notre guide complet sur la <a href="/blog/preparer-bac-maths-perpignan" className="text-primary underline underline-offset-2">préparation au bac de maths à Perpignan</a>.</P>
+        <P>Pour les étudiants en classes préparatoires aux grandes écoles (CPGE), le niveau de travail requis est d'une autre dimension. Le rythme, la densité des contenus et l'exigence de rigueur formelle dépassent largement ce que le lycée avait préparé. Un suivi spécifique en prépa — notamment pour les MPSI, PCSI ou ECG — peut faire la différence entre un premier trimestre de survie et un premier trimestre de construction solide. Voir notre article sur les <a href="/blog/cours-maths-prepa-hec-perpignan" className="text-primary underline underline-offset-2">cours de maths en prépa à Perpignan</a>.</P>
+      </>
+    ),
+    faq: [
+      {
+        q: "Combien coûte un cours particulier à Perpignan en 2026 ?",
+        a: "Les tarifs varient de 15 à 65 €/h selon le profil du professeur. Un étudiant en licence facture 15-20 €/h. Un professeur indépendant expérimenté facture 35-65 €/h. Après déduction du crédit d'impôt de 50 % (pour les services à la personne déclarés), le coût réel se situe entre 17,50 et 32,50 €/h — souvent moins cher qu'une agence nationale, pour un niveau d'expertise supérieur.",
+      },
+      {
+        q: "Le crédit d'impôt s'applique-t-il aux cours particuliers à Perpignan ?",
+        a: "Oui, sous conditions. Si le professeur est déclaré en tant que prestataire de services à la personne, vous bénéficiez d'un crédit d'impôt de 50 % sur les sommes versées, dans la limite de 12 000 € par an (soit 6 000 € d'avantage fiscal). Demandez systématiquement une attestation fiscale à votre prestataire en début d'année.",
+      },
+      {
+        q: "Combien de séances faut-il avant de voir des résultats ?",
+        a: "Pour des lacunes légères (mauvaise méthode, quelques chapitres mal compris), les résultats se voient souvent en 4 à 6 séances. Pour des lacunes profondes accumulées sur plusieurs années, comptez 2 à 3 mois de travail régulier avant une progression visible sur les notes. La confiance de l'élève s'améliore généralement avant les notes — c'est souvent le premier signe positif que les parents observent.",
+      },
+      {
+        q: "Vaut-il mieux choisir un cours particulier en présentiel ou à distance ?",
+        a: "Le présentiel reste supérieur pour les élèves qui ont besoin de supervision active et pour les matières abstraites (maths, comptabilité). À distance, l'élève doit être plus autonome et discipliné. Pour les lycéens et les étudiants en formation supérieure avec une bonne autonomie, le distanciel fonctionne bien. Pour les collégiens en difficulté, le présentiel est fortement recommandé.",
+      },
+      {
+        q: "Comment savoir si mon enfant a besoin de cours particuliers ou d'un suivi psychologique ?",
+        a: "Les deux peuvent coexister. Une baisse soudaine en maths accompagnée de changements de comportement (repli, anxiété, refus d'aller à l'école) mérite une attention globale. Mais dans la grande majorité des cas, les difficultés scolaires ont une cause pédagogique — lacune non comblée, méthode inadaptée — et un suivi ciblé suffit à inverser la tendance. Commencez par un diagnostic scolaire précis avant d'aller plus loin.",
+      },
+      {
+        q: "Peut-on commencer les cours particuliers en cours d'année scolaire ?",
+        a: "Absolument. Même en mars ou en avril avant le bac, un suivi intensif et bien ciblé peut faire progresser un élève de façon significative. Le timing idéal reste septembre — mais il n'existe pas de \"trop tard\" tant qu'il reste des semaines avant l'examen. L'important est de commencer avec un diagnostic honnête plutôt que de se concentrer uniquement sur les derniers chapitres du programme.",
+      },
+    ],
+  },
 ];
 
 export const POST_BY_SLUG: Record<string, Post> = Object.fromEntries(

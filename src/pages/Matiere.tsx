@@ -9,8 +9,16 @@ import { useSeo, breadcrumbsLd, faqLd } from "@/hooks/useSeo";
 import { localBusinessLd } from "@/lib/seo-presets";
 import { MATIERES_CONTENT } from "@/content/matieres";
 import { MATIERES, PHONE_DISPLAY, PRICE_HOURLY, CITY } from "@/lib/constants";
-import { Check, GraduationCap, BookOpen, Target, Users } from "lucide-react";
+import { Check, GraduationCap, BookOpen, Target, Users, Clock } from "lucide-react";
 import { Link } from "wouter";
+import { POSTS } from "@/content/posts";
+
+const matiereToBlogCategories: Record<string, string[]> = {
+  mathematiques: ["Mathématiques", "Prépa"],
+  comptabilite: ["Comptabilité"],
+  "controle-de-gestion": ["Comptabilité", "Finance"],
+  finance: ["Finance", "Comptabilité"],
+};
 
 export default function MatierePage() {
   const [, params] = useRoute("/matieres/:slug");
@@ -168,6 +176,58 @@ function MatiereView({ content }: { content: typeof MATIERES_CONTENT[string] }) 
         />
         <FaqAccordion items={content.faq} />
       </section>
+
+      {/* ARTICLES LIÉS */}
+      {(() => {
+        const cats = matiereToBlogCategories[content.slug] ?? [];
+        const relatedPosts = POSTS
+          .filter((p) => cats.includes(p.category))
+          .sort((a, b) => b.date.localeCompare(a.date))
+          .slice(0, 3);
+        if (relatedPosts.length === 0) return null;
+        return (
+          <section className="bg-muted/40 py-16">
+            <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+              <h2 className="font-serif text-2xl font-semibold text-foreground mb-2">
+                Articles liés
+              </h2>
+              <p className="text-muted-foreground mb-6 text-sm">Guides, méthodes et témoignages sur {content.label.toLowerCase()} à Perpignan.</p>
+              <div className="grid sm:grid-cols-3 gap-5">
+                {relatedPosts.map((p) => (
+                  <Link
+                    key={p.slug}
+                    href={`/blog/${p.slug}`}
+                    className="group bg-card border border-border rounded-xl overflow-hidden hover:border-primary hover:shadow-sm transition-all flex flex-col"
+                  >
+                    <div className="aspect-[16/9] bg-muted overflow-hidden">
+                      <img
+                        src={`${import.meta.env.BASE_URL}${p.cover.replace(/^\//, "")}`}
+                        alt={p.title}
+                        width={480}
+                        height={270}
+                        loading="lazy"
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      />
+                    </div>
+                    <div className="p-4 flex-1 flex flex-col">
+                      <div className="flex items-center gap-2 mb-2 text-xs">
+                        <span className="px-2 py-0.5 bg-secondary/20 text-slate-800 rounded-full font-medium">{p.category}</span>
+                        <span className="text-muted-foreground flex items-center gap-1"><Clock className="w-3 h-3" />{p.readingMinutes} min</span>
+                      </div>
+                      <h3 className="font-serif text-base font-semibold text-foreground leading-snug group-hover:text-primary transition-colors line-clamp-2">{p.title}</h3>
+                    </div>
+                  </Link>
+                ))}
+              </div>
+              <div className="mt-6">
+                <Link href="/blog" className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
+                  Tous les articles du blog →
+                </Link>
+              </div>
+            </div>
+          </section>
+        );
+      })()}
 
       {/* AUTRES MATIÈRES */}
       <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16">

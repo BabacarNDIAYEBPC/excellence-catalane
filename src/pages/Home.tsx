@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { Phone, Award, Users, MapPin, Star, BookOpen, Calculator, TrendingUp, Briefcase, CheckCircle2 } from "lucide-react";
+import { Phone, Award, Users, MapPin, Star, BookOpen, Calculator, TrendingUp, Briefcase, CheckCircle2, Clock } from "lucide-react";
 import Layout from "@/components/Layout";
 import { PrimaryCallButton, SecondaryButton, CtaBand } from "@/components/CallCTA";
 import SectionHeading from "@/components/SectionHeading";
@@ -7,6 +7,7 @@ import FaqAccordion from "@/components/FaqAccordion";
 import { useSeo, breadcrumbsLd, faqLd } from "@/hooks/useSeo";
 import { homeSeo, localBusinessLd } from "@/lib/seo-presets";
 import { PHONE_DISPLAY, PRICE_HOURLY, COMMUNES, MATIERES } from "@/lib/constants";
+import { POSTS } from "@/content/posts";
 
 const subjectIcons: Record<string, any> = {
   mathematiques: Calculator,
@@ -360,6 +361,55 @@ export default function HomePage() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* BLOG */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div className="flex items-end justify-between mb-10">
+          <SectionHeading
+            eyebrow="Blog"
+            title="Méthodes, conseils et témoignages"
+            subtitle="Articles concrets rédigés depuis Perpignan — pour les élèves, les parents et les adultes en reconversion."
+          />
+          <Link href="/blog" className="hidden sm:inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline shrink-0 mb-2">
+            Tous les articles →
+          </Link>
+        </div>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {[...POSTS].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3).map((p) => (
+            <Link
+              key={p.slug}
+              href={`/blog/${p.slug}`}
+              className="group bg-card border border-border rounded-xl overflow-hidden hover:border-primary hover:shadow-md transition-all flex flex-col"
+            >
+              <div className="aspect-[16/9] bg-muted overflow-hidden">
+                <img
+                  src={`${import.meta.env.BASE_URL}${p.cover.replace(/^\//, "")}`}
+                  alt={p.title}
+                  width={640}
+                  height={360}
+                  loading="lazy"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-5 flex-1 flex flex-col">
+                <div className="flex items-center gap-3 mb-3 text-xs">
+                  <span className="px-2 py-0.5 bg-secondary/20 text-slate-800 rounded-full font-medium">{p.category}</span>
+                  <span className="text-muted-foreground flex items-center gap-1"><Clock className="w-3 h-3" /> {p.readingMinutes} min</span>
+                </div>
+                <h3 className="font-serif text-lg font-semibold text-foreground leading-snug mb-2 group-hover:text-primary transition-colors line-clamp-2">
+                  {p.title}
+                </h3>
+                <p className="text-sm text-muted-foreground line-clamp-2 flex-1">{p.description}</p>
+              </div>
+            </Link>
+          ))}
+        </div>
+        <div className="mt-8 text-center sm:hidden">
+          <Link href="/blog" className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
+            Voir tous les articles →
+          </Link>
         </div>
       </section>
 

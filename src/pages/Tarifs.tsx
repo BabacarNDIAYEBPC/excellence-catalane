@@ -180,6 +180,26 @@ export default function TarifsPage() {
         <FaqAccordion items={faq} />
       </section>
 
+      {/* LIENS UTILES */}
+      <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+        <div className="bg-muted/40 rounded-2xl p-8">
+          <h2 className="font-serif text-xl font-semibold text-foreground mb-5">Pour aller plus loin</h2>
+          <div className="grid sm:grid-cols-2 gap-4">
+            {[
+              { href: "/matieres/mathematiques", label: "Cours de mathématiques à Perpignan", sub: "Collège, lycée, prépa" },
+              { href: "/matieres/comptabilite", label: "Cours de comptabilité à Perpignan", sub: "BTS CG, DCG, BUT GEA" },
+              { href: "/blog/cours-particuliers-perpignan-guide-complet", label: "Guide complet : cours particuliers à Perpignan", sub: "Prix, critères, résultats" },
+              { href: "/blog/cours-de-maths-perpignan-lycee-college", label: "Cours de maths lycée et collège à Perpignan", sub: "Guide 2026" },
+            ].map((l) => (
+              <a key={l.href} href={l.href} className="flex flex-col p-4 bg-card border border-border rounded-xl hover:border-primary hover:shadow-sm transition-all">
+                <span className="font-semibold text-sm text-foreground hover:text-primary">{l.label}</span>
+                <span className="text-xs text-muted-foreground mt-0.5">{l.sub}</span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <CtaBand />
     </Layout>
   );

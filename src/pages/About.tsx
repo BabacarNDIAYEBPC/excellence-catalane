@@ -1,3 +1,4 @@
+import { Link } from "wouter";
 import Layout from "@/components/Layout";
 import SectionHeading from "@/components/SectionHeading";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -191,6 +192,52 @@ export default function AboutPage() {
               qu'une manière d'apprendre : fiches synthétiques, plan d'attaque d'un sujet,
               gestion du stress en examen, organisation du temps de révision.
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* MATIERES + BLOG */}
+      <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 grid sm:grid-cols-2 gap-10">
+        <div>
+          <h2 className="font-serif text-2xl font-semibold text-foreground mb-4">Matières enseignées</h2>
+          <ul className="space-y-3">
+            {[
+              { href: "/matieres/mathematiques", label: "Mathématiques", desc: "Collège, lycée, prépa HEC" },
+              { href: "/matieres/comptabilite", label: "Comptabilité", desc: "BTS CG, DCG, BUT GEA, reconversion" },
+              { href: "/matieres/controle-de-gestion", label: "Contrôle de gestion", desc: "Coûts, budgets, tableaux de bord" },
+              { href: "/matieres/finance", label: "Finance", desc: "Analyse financière, ESC, master" },
+            ].map((m) => (
+              <li key={m.href}>
+                <Link href={m.href} className="flex items-start gap-3 p-4 bg-card border border-border rounded-xl hover:border-primary hover:shadow-sm transition-all group">
+                  <div>
+                    <div className="font-semibold text-foreground group-hover:text-primary transition-colors">{m.label}</div>
+                    <div className="text-xs text-muted-foreground mt-0.5">{m.desc}</div>
+                  </div>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h2 className="font-serif text-2xl font-semibold text-foreground mb-4">Sur le blog</h2>
+          <ul className="space-y-3">
+            {[
+              { href: "/blog/cours-de-maths-perpignan-lycee-college", label: "Cours de maths à Perpignan : guide complet" },
+              { href: "/blog/cours-particuliers-perpignan-guide-complet", label: "Comment choisir un cours particulier à Perpignan" },
+              { href: "/blog/aider-enfant-maths-parent-que-faire", label: "Comment aider son enfant en maths" },
+              { href: "/blog/bts-cg-dcg-but-gea-formation-comptabilite-apres-bac", label: "BTS CG, DCG ou BUT GEA : quel choix ?" },
+            ].map((a) => (
+              <li key={a.href}>
+                <Link href={a.href} className="flex items-start gap-3 p-4 bg-card border border-border rounded-xl hover:border-primary hover:shadow-sm transition-all group">
+                  <div className="font-medium text-foreground group-hover:text-primary transition-colors text-sm leading-snug">{a.label}</div>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-4">
+            <Link href="/blog" className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">
+              Tous les articles →
+            </Link>
           </div>
         </div>
       </section>

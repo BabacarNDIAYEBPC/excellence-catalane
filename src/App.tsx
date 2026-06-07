@@ -14,6 +14,7 @@ import ServicesPage from "@/pages/Services";
 import ServiceDetailPage from "@/pages/ServiceDetail";
 import MentionsPage from "@/pages/Mentions";
 import ConfidentialitePage from "@/pages/Confidentialite";
+import MathsLocalPage from "@/pages/MathsLocal";
 import NotFound from "@/pages/not-found";
 
 const queryClient = new QueryClient();
@@ -30,6 +31,7 @@ function Router() {
       <Route path="/matieres/:slug" component={MatierePage} />
       <Route path="/services" component={ServicesPage} />
       <Route path="/services/:slug" component={ServiceDetailPage} />
+      <Route path="/cours-maths/:slug" component={MathsLocalPage} />
       <Route path="/mentions-legales" component={MentionsPage} />
       <Route path="/politique-confidentialite" component={ConfidentialitePage} />
       <Route component={NotFound} />

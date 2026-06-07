@@ -5,7 +5,7 @@ import { PrimaryCallButton, SecondaryButton, CtaBand } from "@/components/CallCT
 import SectionHeading from "@/components/SectionHeading";
 import FaqAccordion from "@/components/FaqAccordion";
 import { useSeo, breadcrumbsLd, faqLd } from "@/hooks/useSeo";
-import { homeSeo, localBusinessLd } from "@/lib/seo-presets";
+import { homeSeo, localBusinessLd, websiteLd, siteNavigationLd } from "@/lib/seo-presets";
 import { PHONE_DISPLAY, PRICE_HOURLY, COMMUNES, MATIERES } from "@/lib/constants";
 import { POSTS } from "@/content/posts";
 import { SERVICES } from "@/content/services";
@@ -99,6 +99,8 @@ export default function HomePage() {
     ...homeSeo,
     jsonLd: [
       localBusinessLd,
+      websiteLd,
+      siteNavigationLd,
       breadcrumbsLd([{ name: "Accueil", path: "/" }]),
       faqLd(homeFaq.map((f) => ({ q: f.q, a: typeof f.a === "string" ? f.a : "" }))),
     ],

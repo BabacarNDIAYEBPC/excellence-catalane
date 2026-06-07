@@ -16,6 +16,13 @@ const categoryBlogMap: Record<string, string[]> = {
   "Études de marché": ["Études"],
 };
 
+const serviceToResourceSlug: Record<string, string> = {
+  "business-plan": "business-plan",
+  "previsionnel-financier": "previsionnel-financier",
+  "etude-de-marche": "zone-de-chalandise",
+  "pitch-deck": "pitch-deck",
+};
+
 export default function ServiceDetailPage() {
   const [, params] = useRoute("/services/:slug");
   const slug = params?.slug ?? "";
@@ -204,6 +211,27 @@ export default function ServiceDetailPage() {
         </h2>
         <FaqAccordion items={service.faq} />
       </section>
+
+      {/* LIEN RESSOURCE */}
+      {serviceToResourceSlug[service.slug] && (
+        <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-10">
+          <Link
+            href={`/ressources/${serviceToResourceSlug[service.slug]}`}
+            className="group flex items-center justify-between gap-4 bg-primary/5 border border-primary/20 rounded-2xl px-7 py-5 hover:bg-primary/10 hover:border-primary/40 transition-all"
+          >
+            <div>
+              <div className="text-xs font-semibold uppercase tracking-widest text-primary mb-1">Guide complet</div>
+              <div className="font-serif text-lg font-semibold text-foreground group-hover:text-primary transition-colors">
+                Tout comprendre sur {service.shortTitle.toLowerCase()} — méthode, erreurs à éviter, exemples
+              </div>
+              <div className="text-sm text-muted-foreground mt-1">
+                Article de référence · ~4 000 mots · France entière
+              </div>
+            </div>
+            <ArrowRight className="w-5 h-5 text-primary flex-shrink-0 group-hover:translate-x-1 transition-transform" />
+          </Link>
+        </section>
+      )}
 
       {/* BLOG ARTICLES */}
       {relatedPosts.length > 0 && (

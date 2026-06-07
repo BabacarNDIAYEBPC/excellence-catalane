@@ -7,7 +7,7 @@ export default function FloatingCTAs() {
   if (location.startsWith("/contact")) return null;
 
   return (
-    <div className="lg:hidden fixed bottom-4 right-4 z-30 flex flex-col gap-3">
+    <div className="fixed bottom-4 right-4 z-30 flex flex-col gap-3">
       <a
         href={WHATSAPP_HREF}
         target="_blank"

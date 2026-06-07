@@ -35,6 +35,7 @@ const serviceIconsMap: Record<string, any> = {
   "grand-oral": Mic2,
   "etude-de-marche": Globe,
   "sondages-enquetes": ClipboardList,
+  "pitch-deck": TrendingUp,
 };
 
 const testimonials = [

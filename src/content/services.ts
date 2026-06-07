@@ -285,6 +285,46 @@ export const SERVICES: ServiceContent[] = [
       { q: "Puis-je commander juste l'analyse si j'ai déjà collecté des données ?", a: "Oui tout à fait. Si vous avez déjà un fichier de réponses (CSV, Excel, résultats Google Forms), je peux prendre en charge uniquement l'analyse et le rapport." },
     ],
   },
+
+  {
+    slug: "pitch-deck",
+    category: "Accompagnement académique",
+    title: "Pitch deck & présentation investisseurs",
+    shortTitle: "Pitch deck",
+    tagline: "Un pitch deck structuré, convaincant et visuellement soigné pour lever des fonds ou gagner un concours d'entrepreneuriat.",
+    seoTitle: "Pitch deck professionnel — levée de fonds, concours, accélérateurs — France entière",
+    seoDescription: "Création et amélioration de pitch deck pour startups, porteurs de projet et PME. Structuration narrative, cohérence financière, préparation à l'oral. Expert ESC. France entière.",
+    h1: "Pitch deck & présentation investisseurs",
+    intro: "Un pitch deck n'est pas un business plan condensé — c'est un outil de narration et de conviction. Les investisseurs voient des centaines de pitchs : ce qui les retient, c'est une histoire claire, une traction prouvée, et une équipe qui inspire confiance. Je vous aide à structurer votre pitch deck pour qu'il réponde exactement à ce que business angels, fonds de capital-risque et jurys de concours attendent.",
+    livrables: [
+      "Audit critique de votre pitch deck existant (ou brief de création)",
+      "Structure narrative complète : 12 slides prioritaires avec les messages clés",
+      "Cohérence entre pitch deck et prévisionnel financier",
+      "Conseils de design et de mise en page (Canva, PowerPoint, Google Slides)",
+      "Simulation de pitch oral avec debrief (questions investisseurs anticipées)",
+      "Version teaser deck (envoi par e-mail) et version présentation (oral)",
+    ],
+    process: [
+      { num: "01", titre: "Audit & brief", description: "J'analyse votre projet, votre stade de développement, votre cible d'investisseurs et votre traction actuelle. Si vous avez déjà un deck, je l'audite en détail." },
+      { num: "02", titre: "Structuration narrative", description: "On définit ensemble les 12 slides prioritaires, les messages clés, et l'accroche. L'histoire doit se lire en moins de 4 minutes." },
+      { num: "03", titre: "Construction & cohérence financière", description: "Je valide la cohérence entre votre slide financière et votre prévisionnel, et je m'assure que les métriques présentées sont défendables." },
+      { num: "04", titre: "Préparation à l'oral", description: "Simulation de pitch complète avec les questions que tout investisseur posera — debrief honnête et conseils de présentation." },
+    ],
+    pourQui: [
+      "Fondateurs de startup en amorçage cherchant leur premier tour de financement",
+      "Porteurs de projet participant à des concours d'entrepreneuriat",
+      "Entrepreneurs cherchant à intégrer un accélérateur ou un incubateur",
+      "PME en croissance préparant une levée de fonds de développement",
+      "Étudiants en école de commerce préparant un concours de pitch",
+    ],
+    faq: [
+      { q: "Quelle différence entre un pitch deck et un business plan ?", a: "Le pitch deck est un outil de conviction (10-20 slides, 10 minutes de présentation). Le business plan est un document de fond (20-50 pages, lecture approfondie). Le pitch ouvre la conversation, le business plan la prolonge. Les deux coexistent et se complètent dans un processus de levée de fonds." },
+      { q: "Combien de slides doit avoir un pitch deck ?", a: "Entre 10 et 15 slides pour un pitch deck standard. Au-delà de 20 slides, le pitch perd en impact. Les 12 slides essentielles : titre, problème, solution, marché, modèle économique, traction, concurrence, roadmap, équipe, projections financières, besoin et utilisation des fonds, conclusion." },
+      { q: "Pouvez-vous créer le pitch deck de A à Z ?", a: "Oui — à condition que vous ayez défini les éléments de base de votre projet (produit, cible, modèle de revenus, traction). Je ne peux pas inventer votre stratégie à votre place, mais je peux vous aider à la formaliser et à la présenter de façon convaincante." },
+      { q: "Intervenez-vous aussi pour la préparation à l'oral ?", a: "Oui — la simulation de pitch oral avec debrief est incluse dans la prestation standard. C'est souvent la partie la plus utile : anticiper les questions des investisseurs, travailler le rythme et les transitions, et corriger les formulations qui créent de la confusion." },
+      { q: "Travaillez-vous avec quel logiciel de présentation ?", a: "Je travaille sur PowerPoint, Google Slides ou Canva selon votre préférence. Canva est souvent le plus accessible pour obtenir un résultat visuellement soigné sans compétences graphiques avancées." },
+    ],
+  },
 ];
 
 export const SERVICE_BY_SLUG: Record<string, ServiceContent> = Object.fromEntries(

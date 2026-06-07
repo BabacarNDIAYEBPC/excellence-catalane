@@ -7,22 +7,31 @@ export default function FloatingCTAs() {
   if (location.startsWith("/contact")) return null;
 
   return (
-    <div className="fixed bottom-4 right-4 z-30 flex flex-col gap-3">
+    <div className="fixed bottom-5 right-4 z-30 flex items-center gap-2">
+
+      {/* WhatsApp */}
       <a
         href={WHATSAPP_HREF}
         target="_blank"
         rel="noopener noreferrer"
-        className="w-14 h-14 rounded-full bg-[#25D366] text-white shadow-lg flex items-center justify-center hover:scale-105 transition-transform"
+        className="relative w-14 h-14 rounded-full bg-[#25D366] text-white shadow-xl flex items-center justify-center hover:scale-105 transition-transform"
         aria-label="Écrire sur WhatsApp"
       >
-        <MessageCircle className="w-6 h-6" />
+        <span className="absolute inset-0 rounded-full bg-[#25D366] animate-ping opacity-25" />
+        <MessageCircle className="w-6 h-6 relative z-10" />
       </a>
+
+      {/* Téléphone — icône seule sur mobile, numéro visible sur desktop */}
       <a
         href={PHONE_HREF}
-        className="w-14 h-14 rounded-full bg-primary text-primary-foreground shadow-lg flex items-center justify-center hover:scale-105 transition-transform"
+        className="relative flex items-center gap-2 h-14 w-14 lg:w-auto lg:px-5 rounded-full bg-primary text-white shadow-xl justify-center hover:scale-105 transition-transform"
         aria-label={`Appeler le ${PHONE_DISPLAY}`}
       >
-        <Phone className="w-6 h-6" />
+        <span className="absolute inset-0 rounded-full bg-primary animate-ping opacity-25" />
+        <Phone className="w-6 h-6 relative z-10 flex-shrink-0" />
+        <span className="hidden lg:block relative z-10 font-semibold text-sm whitespace-nowrap pr-1">
+          {PHONE_DISPLAY}
+        </span>
       </a>
     </div>
   );

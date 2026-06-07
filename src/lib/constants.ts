@@ -46,6 +46,15 @@ export const MATIERES = [
   { slug: "finance", label: "Finance", short: "Finance" },
 ] as const;
 
+export const SERVICES_NAV = [
+  { slug: "business-plan", label: "Rédaction de business plan" },
+  { slug: "previsionnel-financier", label: "Prévisionnel financier" },
+  { slug: "memoire", label: "Mémoire & rapport" },
+  { slug: "grand-oral", label: "Grand oral & soutenance" },
+  { slug: "etude-de-marche", label: "Étude de marché" },
+  { slug: "sondages-enquetes", label: "Sondages & enquêtes" },
+] as const;
+
 export const NIVEAUX = [
   "Collège",
   "Seconde",

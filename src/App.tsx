@@ -10,6 +10,8 @@ import ContactPage from "@/pages/Contact";
 import BlogPage from "@/pages/Blog";
 import BlogPostPage from "@/pages/BlogPost";
 import MatierePage from "@/pages/Matiere";
+import ServicesPage from "@/pages/Services";
+import ServiceDetailPage from "@/pages/ServiceDetail";
 import MentionsPage from "@/pages/Mentions";
 import ConfidentialitePage from "@/pages/Confidentialite";
 import NotFound from "@/pages/not-found";
@@ -26,6 +28,8 @@ function Router() {
       <Route path="/blog" component={BlogPage} />
       <Route path="/blog/:slug" component={BlogPostPage} />
       <Route path="/matieres/:slug" component={MatierePage} />
+      <Route path="/services" component={ServicesPage} />
+      <Route path="/services/:slug" component={ServiceDetailPage} />
       <Route path="/mentions-legales" component={MentionsPage} />
       <Route path="/politique-confidentialite" component={ConfidentialitePage} />
       <Route component={NotFound} />

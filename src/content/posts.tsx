@@ -5,7 +5,7 @@ export interface Post {
   title: string;
   description: string;
   date: string; // ISO
-  category: "Mathématiques" | "Comptabilité" | "Méthodologie" | "Reconversion" | "Finance" | "Prépa";
+  category: "Mathématiques" | "Comptabilité" | "Méthodologie" | "Reconversion" | "Finance" | "Prépa" | "Accompagnement" | "Études";
   readingMinutes: number;
   cover: string;
   intro: string;
@@ -3100,6 +3100,372 @@ export const POSTS: Post[] = [
         q: "Mon enfant refuse d'aller aux cours de maths particuliers. Comment le convaincre ?",
         a: "Le refus est souvent lié à l'anticipation d'une honte — avoir un professeur particulier peut faire peur du jugement. Il est utile de recadrer : ce n'est pas une sanction, c'est un outil. Beaucoup d'élèves changent d'avis après la première séance, notamment quand le professeur sait créer un espace où l'erreur est normale et le progrès immédiatement visible. L'objectif n'est pas de forcer — c'est de trouver la bonne entrée.",
       },
+    ],
+  },
+
+  // ---- Services & accompagnement ----
+  {
+    slug: "rediger-business-plan-entreprise-services",
+    title: "Rédiger un business plan pour une entreprise de services : méthode et structure",
+    description: "Comment structurer un business plan convaincant pour une entreprise de services : executive summary, analyse de marché, stratégie commerciale, prévisionnel financier. Méthode complète.",
+    date: "2026-05-05",
+    category: "Accompagnement",
+    readingMinutes: 9,
+    cover: "images/generated-comptabilite-bureau.png",
+    intro: "Le business plan n'est pas qu'un document à remettre à la banque. Bien construit, c'est l'outil qui force le porteur de projet à poser par écrit ses hypothèses, à les confronter à des chiffres et à anticiper les risques avant que la réalité ne le fasse à sa place. Voici comment structurer un business plan solide pour une entreprise de services.",
+    body: (
+      <>
+        <H2>Pourquoi le business plan ne se réduit pas à la partie financière</H2>
+        <P>La plupart des porteurs de projet accordent 80% de leur attention au prévisionnel financier et expédient le reste en quelques pages. C'est une erreur. Un banquier ou un investisseur cherche à comprendre si vous connaissez votre marché et si votre modèle économique est crédible — pas seulement si vos tableaux s'équilibrent. La solidité des hypothèses narratives conditionne la crédibilité des chiffres.</P>
+
+        <H2>L'executive summary : écrivez-le en dernier, lisez-le en premier</H2>
+        <P>L'executive summary est une synthèse d'une à deux pages qui récapitule l'essentiel du projet. Elle doit permettre à un lecteur de comprendre votre activité, votre marché, votre positionnement et vos indicateurs clés en cinq minutes sans ouvrir la suite du dossier.</P>
+        <P>Conseil pratique : rédigez-le en tout dernier. Quand le business plan est finalisé, vous savez ce qui est vraiment important — et vous évitez de promettre dans l'executive summary des éléments que le corps du dossier ne confirme pas.</P>
+        <Q>Un bon executive summary ne résume pas tout le dossier — il donne envie de lire la suite et prouve que le porteur sait aller à l'essentiel.</Q>
+
+        <H2>La présentation de l'activité et du modèle économique</H2>
+        <P>Pour une entreprise de services, cette section doit répondre à quatre questions centrales :</P>
+        <UL>
+          <LI>Quelle est la prestation exacte ? Qu'obtient concrètement le client à l'issue de la mission ?</LI>
+          <LI>Quel est votre modèle de revenus : forfait, heure, abonnement, commission, freemium ?</LI>
+          <LI>Quelle est votre différenciation réelle par rapport à l'offre existante ?</LI>
+          <LI>Quelles sont vos ressources clés : compétences, certifications, réseau, outils propriétaires ?</LI>
+        </UL>
+
+        <H2>L'analyse du marché</H2>
+        <P>L'analyse de marché est souvent la partie la plus bâclée — et c'est précisément là que le lecteur évalue si le porteur connaît son environnement. Elle s'articule en deux niveaux :</P>
+        <P><strong>L'analyse macro</strong> passe en revue les tendances structurelles de votre secteur (outil PESTEL : Politique, Économique, Social, Technologique, Environnemental, Légal). Elle contextualise votre projet dans un environnement qui n'est pas neutre.</P>
+        <P><strong>L'analyse micro</strong> cartographie vos concurrents directs et indirects : qui propose quoi, à quel prix, avec quel positionnement. L'objectif n'est pas de prouver l'absence de concurrence — c'est de montrer que vous avez un angle crédible sur le marché.</P>
+
+        <H2>La stratégie commerciale et le prévisionnel</H2>
+        <P>Comment allez-vous trouver vos premiers clients ? La stratégie commerciale détaille vos canaux d'acquisition, votre plan d'actions sur 12 mois et la justification de vos hypothèses de chiffre d'affaires. C'est le pont entre la narrative et les chiffres : sans plan commercial concret, le CA prévisionnel est une fiction.</P>
+        <P>Le prévisionnel lui-même comprend a minima un compte de résultat sur 3 ans, un plan de trésorerie mensuel sur la première année, un bilan de départ et le calcul du point mort.</P>
+
+        <H2>Accompagnement à la rédaction de business plan</H2>
+        <P>Si vous souhaitez être accompagné sur la structure, la partie narrative ou le prévisionnel financier de votre business plan, <a href="/services/business-plan" className="text-primary underline underline-offset-2">découvrez notre service de rédaction de business plan</a> — 100% en ligne, France entière, devis gratuit sous 24h.</P>
+      </>
+    ),
+    faq: [
+      { q: "Combien de pages doit faire un business plan ?", a: "Entre 20 et 40 pages pour le corps du dossier, annexes financières incluses. Au-delà, les lecteurs n'iront pas au bout. En dessous de 15 pages, le projet paraît sous-documenté. La densité compte plus que le volume : chaque page doit apporter une information utile." },
+      { q: "Peut-on soumettre un business plan à une banque sans comptable ?", a: "Oui, à condition que le prévisionnel financier soit rigoureux et documenté. La banque vérifie la cohérence interne des chiffres, la crédibilité des hypothèses et la capacité de remboursement — pas la signature d'un expert-comptable (qui peut intervenir en phase de création pour les déclarations, pas obligatoirement pour le BP)." },
+      { q: "Quelle différence entre un business plan et un business model canvas ?", a: "Le business model canvas est un outil de réflexion rapide sur une page : il structure les blocs logiques de votre activité (valeur proposée, canaux, segments clients, revenus, coûts...). Le business plan est le document complet qui développe ces blocs avec les données de marché et les chiffres prévisionnels. Le canvas précède souvent le BP dans le processus de réflexion." },
+    ],
+  },
+
+  {
+    slug: "previsionnel-financier-construire-methode",
+    title: "Prévisionnel financier : construire son compte de résultat, son bilan et sa trésorerie",
+    description: "Comment construire un prévisionnel financier fiable pour un projet de création d'entreprise : compte de résultat, plan de trésorerie, bilan prévisionnel, scénarios. Méthode pas à pas.",
+    date: "2026-05-12",
+    category: "Accompagnement",
+    readingMinutes: 8,
+    cover: "images/generated-comptabilite-bureau.png",
+    intro: "Le prévisionnel financier est souvent l'élément qui fait ou défait un dossier de financement. Des hypothèses floues, un oubli de charges sociales, un plan de trésorerie mal construit — autant de signaux qui alertent immédiatement un banquier ou un investisseur. Voici comment le construire correctement, de zéro.",
+    body: (
+      <>
+        <H2>Ce qu'un prévisionnel doit prouver — et à qui</H2>
+        <P>Trois types de lecteurs examinent le prévisionnel avec des regards différents. <strong>La banque</strong> vérifie votre capacité de remboursement et votre solde de trésorerie mois par mois — elle cherche à voir si vous tenez sans rentrer dans le rouge. <strong>BPI France / France Initiative</strong> cherchent un modèle économique cohérent avec des hypothèses documentées. <strong>Un investisseur</strong> évalue le potentiel de croissance et le point mort. Construire le prévisionnel, c'est d'abord comprendre qui le lit.</P>
+
+        <H2>Le compte de résultat prévisionnel</H2>
+        <P>Le compte de résultat prévisionnel récapitule vos revenus et vos charges sur une période donnée. Pour une création, on construit généralement N en mensuel (première année) + N+1 et N+2 en annuel. Les erreurs classiques :</P>
+        <UL>
+          <LI>Oublier les charges sociales du dirigeant (40-45% du revenu selon le statut juridique)</LI>
+          <LI>Sous-estimer les charges fixes incompressibles (assurances, comptable, abonnements, téléphone)</LI>
+          <LI>Ne pas distinguer charges variables et fixes — ce qui rend le point mort incalculable</LI>
+          <LI>Projeter un CA trop ambitieux en N+1 et N+2 sans plan d'actions commercial qui le justifie</LI>
+        </UL>
+
+        <H2>Le plan de trésorerie : le document le plus regardé par les banques</H2>
+        <P>Le plan de trésorerie montre mois par mois ce qui entre et ce qui sort en cash. Il est distinct du compte de résultat : on raisonne en flux décaissés réels, pas en droits constatés. Une entreprise peut être rentable sur papier et couler faute de trésorerie si ses encaissements sont trop décalés.</P>
+        <Q>Un plan de trésorerie n'est pas un accessoire : c'est l'outil qui prouve que votre projet tient dans les premières semaines, même avant que les revenus arrivent.</Q>
+        <P>Points de vigilance : décalages de paiement (si vous facturez à 30 jours, la trésorerie encaisse en décalage), TVA collectée à reverser, cotisations sociales versées trimestriellement, investissements initiaux.</P>
+
+        <H2>Le bilan de départ et le plan de financement</H2>
+        <P>Le bilan prévisionnel dresse l'image de votre structure financière à la clôture de l'exercice N. Pour une entreprise de services légère en immobilisations, il reste simple — mais il est attendu dans tout dossier bancaire. Le plan de financement rapproche vos besoins au démarrage (investissements + BFR + trésorerie de sécurité) des ressources (apport personnel, emprunt, subventions). Il doit être équilibré.</P>
+
+        <H2>Scénarios et point mort</H2>
+        <P>Un prévisionnel sérieux présente au minimum deux scénarios : base (vos hypothèses raisonnables) et pessimiste (si vous atteignez 70% des objectifs les six premiers mois). L'enjeu : montrer que le projet tient même dans le pire cas raisonnable. Le point mort (seuil de rentabilité) calcule le CA minimum pour couvrir l'ensemble des charges fixes — c'est l'un des premiers indicateurs qu'un banquier calcule.</P>
+
+        <H2>Accompagnement pour votre prévisionnel</H2>
+        <P>Pour construire un prévisionnel financier rigoureux et présentable, <a href="/services/previsionnel-financier" className="text-primary underline underline-offset-2">découvrez notre service de prévisionnel financier</a> — livré sur Excel avec le fichier source commenté, 3 scénarios inclus, 100% en ligne, France entière.</P>
+      </>
+    ),
+    faq: [
+      { q: "Le prévisionnel est-il obligatoire pour ouvrir un compte professionnel ?", a: "Non obligatoire, mais très souvent demandé en pratique par les banques et les organismes d'accompagnement à la création. Même sans obligation formelle, le prévisionnel signale que le porteur a structuré sa réflexion — et ça change la perception du dossier." },
+      { q: "Sur combien d'années faire le prévisionnel ?", a: "3 ans est la norme pour la plupart des dossiers de financement (banques, BPI, France Initiative). Certains investisseurs demandent 5 ans, mais les projections à 4-5 ans sont par définition très incertaines — l'enjeu est de montrer une trajectoire cohérente, pas de prédire l'avenir." },
+      { q: "Peut-on utiliser Google Sheets plutôt qu'Excel ?", a: "Oui, la plupart des banques et organismes acceptent tout format lisible. Excel reste la référence car il est plus robuste pour les formules complexes et plus universel à ouvrir sans problème de mise en forme. Si vous travaillez sur Google Sheets, exportez toujours en .xlsx avant de partager." },
+    ],
+  },
+
+  {
+    slug: "preparer-memoire-fin-etudes-methode",
+    title: "Préparer son mémoire de fin d'études : problématique, plan et soutenance",
+    description: "Comment préparer son mémoire de fin d'études de BTS à master : choisir son sujet, formuler sa problématique, construire le plan, mener l'enquête de terrain et réussir la soutenance.",
+    date: "2026-05-19",
+    category: "Accompagnement",
+    readingMinutes: 8,
+    cover: "images/generated-etudiant-travail.png",
+    intro: "Le mémoire de fin d'études est souvent le travail le plus long et le plus stressant d'une formation. Trouver un sujet pertinent, formuler une problématique solide, construire un plan cohérent, mener les enquêtes terrain — et finalement défendre son travail devant un jury. Voici la méthode, étape par étape.",
+    body: (
+      <>
+        <H2>Choisir son sujet : la décision la plus structurante</H2>
+        <P>Le sujet du mémoire conditionne tout : la problématique, la méthode, les sources disponibles et votre niveau d'implication pendant plusieurs mois. Un bon sujet réunit trois critères : la <strong>faisabilité</strong> (les sources existent et sont accessibles), la <strong>pertinence</strong> (en lien avec la formation et les attentes du jury) et l'<strong>intérêt personnel</strong> (vous allez passer des mois dessus — choisissez quelque chose qui vous engage vraiment).</P>
+
+        <H2>Formuler une problématique solide</H2>
+        <P>La problématique n'est pas une question simple. C'est une question centrale qui met en tension deux éléments, crée un enjeu intellectuel et oriente l'ensemble du raisonnement. Elle doit être ni trop large (impossible à traiter en 60-80 pages), ni trop étroite (insuffisant pour un travail académique).</P>
+        <Q>Une bonne problématique est une question à laquelle on ne sait pas encore répondre — et dont la réponse intéresse quelqu'un d'autre que vous.</Q>
+        <P>Structure type : "Dans quelle mesure [phénomène] [condition ou contexte] [conséquence ou tension] ?" La réponse à cette question devient votre thèse, que le mémoire va construire et démontrer chapitre par chapitre.</P>
+
+        <H2>Construire le plan</H2>
+        <P>Deux structures dominent en gestion, management et sciences sociales :</P>
+        <UL>
+          <LI><strong>Plan dialectique</strong> (thèse / antithèse / synthèse) : adapté aux sujets qui appellent une prise de position après avoir examiné les deux faces d'une réalité.</LI>
+          <LI><strong>Plan analytique</strong> (constat / analyse des causes / recommandations) : adapté aux mémoires professionnels qui partent d'une situation observée pour proposer des solutions.</LI>
+        </UL>
+        <P>Un plan solide, c'est un plan où on ne peut pas intervertir les parties sans que le raisonnement s'effondre. Chaque partie répond à une question, et sa réponse contribue à la réponse globale de la problématique.</P>
+
+        <H2>La revue de littérature et la méthodologie</H2>
+        <P>La revue de littérature montre que vous connaissez ce qui a déjà été dit sur votre sujet. Elle n'est pas une accumulation de résumés d'auteurs — c'est une mise en perspective critique qui justifie votre angle de recherche. Sources à mobiliser : revues académiques (Google Scholar, Cairn), ouvrages de référence, rapports professionnels (INSEE, observatoires sectoriels).</P>
+        <P>Pour la méthodologie terrain : enquêtes quantitatives (sondages) pour mesurer des comportements ou des préférences, entretiens qualitatifs pour comprendre des motivations et des processus. Les mémoires les plus solides combinent les deux.</P>
+
+        <H2>Préparer la soutenance</H2>
+        <P>La soutenance est distincte du mémoire. Le jury a lu le document — ne lisez pas vos diapositives. Structurez une présentation de 10-15 minutes qui rappelle la problématique, les grandes conclusions et leurs implications pratiques. Préparez 15 questions difficiles et entraînez-vous à y répondre à voix haute, pas par écrit.</P>
+
+        <H2>Accompagnement et ressources</H2>
+        <P>Pour un accompagnement sur la problématique, le plan, la relecture ou la préparation à la soutenance, <a href="/services/memoire" className="text-primary underline underline-offset-2">découvrez notre service d'accompagnement mémoire</a>. Pour une prestation de rédaction intégrale, <a href="https://www.redacteurmemoire.com" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">redacteurmemoire.com</a> propose des prestations sur mesure par domaine.</P>
+      </>
+    ),
+    faq: [
+      { q: "Quelle longueur doit faire un mémoire de BTS ?", a: "Entre 30 et 50 pages pour un mémoire de BTS, hors annexes. Un mémoire de master se situe généralement entre 60 et 100 pages. Ce ne sont pas des règles universelles — les cahiers des charges varient selon les établissements. Demandez toujours à votre tuteur le cadrage précis attendu." },
+      { q: "Peut-on changer de sujet en cours de rédaction ?", a: "C'est possible mais coûteux en temps. Changer de sujet à mi-parcours signifie souvent tout reprendre depuis la revue de littérature. Mieux vaut prendre du temps en amont pour choisir un sujet solide, quitte à décaler légèrement le démarrage." },
+      { q: "Comment trouver des entreprises ou des professionnels pour les entretiens terrain ?", a: "LinkedIn est l'outil le plus efficace : identifiez des profils correspondant à votre cible, envoyez un message personnalisé et bref expliquant votre mémoire. Le taux de réponse est bas (5-15%) mais suffisant si vous contactez assez de monde. Les associations professionnelles, anciens étudiants de votre école et réseaux personnels sont des leviers complémentaires." },
+    ],
+  },
+
+  {
+    slug: "grand-oral-bac-preparation-methode",
+    title: "Grand oral du bac : comment structurer sa présentation et répondre au jury",
+    description: "Comment réussir le grand oral du baccalauréat : choisir son sujet, structurer une présentation de 10 minutes, préparer les questions du jury et gérer le stress de l'oral.",
+    date: "2026-05-26",
+    category: "Accompagnement",
+    readingMinutes: 7,
+    cover: "images/generated-etudiant-travail.png",
+    intro: "Le grand oral du bac terrifie beaucoup de lycéens — et pourtant, c'est un exercice qui se prépare méthodiquement. La plupart des difficultés ne viennent pas d'un manque de connaissances, mais d'une présentation mal structurée et d'une gestion des questions du jury inexistante. Voici la méthode.",
+    body: (
+      <>
+        <H2>Ce que le jury évalue — et ce qu'il n'évalue pas</H2>
+        <P>Le grand oral dure 20 minutes : 10 minutes de présentation, 5 minutes d'échange sur la présentation, 5 minutes sur le projet d'orientation. Le jury est composé de deux membres qui ne sont pas nécessairement spécialistes de votre matière. Ils évaluent votre capacité à présenter un raisonnement clair, à prendre du recul et à répondre à des questions imprévues — pas votre maîtrise exhaustive du sujet.</P>
+        <P>Ce qui compte vraiment : la clarté et la structure, la capacité à vulgariser sans simplifier, la réactivité face aux questions, la cohérence entre le sujet et le projet d'orientation. Ce qui ne suffit pas : avoir appris son exposé par cœur sans pouvoir déroger au script.</P>
+
+        <H2>Choisir et formuler son sujet</H2>
+        <P>Le sujet doit croiser deux spécialités (ou une spécialité et l'enseignement commun) et prendre la forme d'une question ouverte. Un bon sujet :</P>
+        <UL>
+          <LI>Est une vraie question (pas une affirmation déguisée)</LI>
+          <LI>Permet une réponse nuancée en 10 minutes (ni trop vaste, ni trop étroit)</LI>
+          <LI>Vous intéresse sincèrement — l'enthousiasme authentique se perçoit immédiatement</LI>
+          <LI>Se connecte naturellement à votre projet d'orientation pour la dernière partie</LI>
+        </UL>
+
+        <H2>Structurer la présentation en 10 minutes</H2>
+        <P>Une structure efficace qui fonctionne dans presque tous les contextes :</P>
+        <UL>
+          <LI><strong>Accroche</strong> (1 min) : chiffre surprenant, anecdote, paradoxe — quelque chose qui crée l'attention immédiatement</LI>
+          <LI><strong>Partie 1</strong> (3 min) : posez le problème, définissez les termes clés, présentez l'enjeu</LI>
+          <LI><strong>Partie 2</strong> (3 min) : premier angle de réponse avec exemple concret bien choisi</LI>
+          <LI><strong>Partie 3</strong> (2 min) : nuance, limite, ouverture — montrez que vous pensez en complexité</LI>
+          <LI><strong>Conclusion</strong> (1 min) : répondez directement à la question posée + lien avec le projet d'orientation</LI>
+        </UL>
+        <Q>Le jury n'attend pas un exposé parfait. Il attend quelqu'un qui pense devant lui — et qui assume ses limites avec méthode plutôt que de bluffer.</Q>
+
+        <H2>Préparer les questions du jury</H2>
+        <P>La phase d'échange (5 min) fait souvent la différence. Le jury peut creuser n'importe quel point de votre présentation — définition d'un concept, exemple alternatif, limite de votre raisonnement, contre-argument. Préparez 15-20 questions difficiles et entraînez-vous à y répondre à voix haute. Face à une question sans réponse : "C'est une limite que je n'ai pas eu le temps d'approfondir — mais je l'aborderais ainsi..." vaut infiniment mieux que le silence.</P>
+
+        <H2>La semaine avant l'oral</H2>
+        <P>Ne modifiez plus le sujet ni le plan. Répétez à voix haute en conditions réelles : debout, sans notes (ou avec une fiche très réduite), chronomètre en main. Faites au moins deux passages complets devant quelqu'un qui peut vous poser des questions. Le premier passage en conditions révèle toujours des problèmes invisibles à l'écrit.</P>
+
+        <H2>Accompagnement pour le grand oral</H2>
+        <P>Pour travailler votre présentation avec des simulations complètes et un debrief précis, <a href="/services/grand-oral" className="text-primary underline underline-offset-2">découvrez notre service de préparation au grand oral</a> — questions jury, entraînement, conseils de posture. Disponible en visio, France entière.</P>
+      </>
+    ),
+    faq: [
+      { q: "Peut-on amener des notes au grand oral ?", a: "Vous pouvez utiliser des supports visuels (fiche, tableau...) pendant le temps de préparation qui précède votre oral. Pendant la présentation, les conditions varient selon les académies. En général, vous pouvez avoir une fiche récapitulative — mais l'oral doit rester oral, pas lu. Vérifiez le règlement de votre académie." },
+      { q: "Le grand oral compte pour combien au bac ?", a: "Le grand oral est une épreuve du bac général à laquelle le coefficient est de 14 (sur 100 au total). C'est une épreuve terminale qui se passe en juin. Son coefficient en fait l'une des épreuves les plus impactantes sur la note finale avec les deux épreuves de spécialité." },
+      { q: "Et si on sèche sur une question du jury ?", a: "C'est normal et ça arrive à quasiment tout le monde. La bonne réponse n'est pas le silence : reformulez la question pour montrer que vous l'avez comprise, donnez la partie de réponse que vous pouvez donner, et indiquez honnêtement les limites de votre réflexion sur ce point. Les jurys valorisent l'honnêteté intellectuelle." },
+    ],
+  },
+
+  // ---- Études de marché ----
+  {
+    slug: "etude-de-marche-zone-de-chalandise-methode",
+    title: "Étude de marché et zone de chalandise : méthode complète pour créer votre activité",
+    description: "Comment réaliser une étude de marché complète : analyse PESTEL, benchmark concurrentiel, zone de chalandise, analyse de la demande. Méthode et outils pour porteurs de projet et étudiants.",
+    date: "2026-06-02",
+    category: "Études",
+    readingMinutes: 10,
+    cover: "images/generated-cours-particuliers-premium.png",
+    intro: "Lancer une activité sans connaître son marché, c'est jouer à la roulette. Une bonne étude de marché permet de valider (ou d'invalider) vos hypothèses de départ, d'identifier vos vrais concurrents, de comprendre qui sont vos clients potentiels et de dimensionner votre offre. Voici comment la construire de A à Z.",
+    body: (
+      <>
+        <H2>Étude primaire et étude secondaire : les deux piliers</H2>
+        <P>Une étude de marché s'appuie sur deux types de données. <strong>L'étude secondaire</strong> exploite des données existantes : statistiques INSEE, rapports de fédérations professionnelles, études de marché publiées, presse spécialisée. Elle est rapide et peu coûteuse. <strong>L'étude primaire</strong> collecte des données nouvelles directement auprès de vos cibles via sondages ou entretiens. Elle est plus longue mais produit des informations spécifiques à votre projet. Une étude solide combine les deux.</P>
+
+        <H2>L'analyse macro-environnementale (PESTEL)</H2>
+        <P>L'analyse PESTEL passe en revue les six catégories de facteurs externes qui structurent votre secteur :</P>
+        <UL>
+          <LI><strong>Politique</strong> : aides à la création, réglementation sectorielle, politique de la concurrence</LI>
+          <LI><strong>Économique</strong> : pouvoir d'achat des ménages, conjoncture, coûts des matières premières</LI>
+          <LI><strong>Social</strong> : tendances démographiques, évolutions des modes de vie, valeurs émergentes</LI>
+          <LI><strong>Technologique</strong> : innovations disruptives, numérisation, nouveaux usages</LI>
+          <LI><strong>Environnemental</strong> : contraintes écologiques, attentes RSE des consommateurs</LI>
+          <LI><strong>Légal</strong> : normes, certifications, droit du travail, protection des données</LI>
+        </UL>
+
+        <H2>L'analyse concurrentielle</H2>
+        <P>Cartographiez vos concurrents directs (même offre, même cible) et indirects (solutions alternatives que vos cibles utilisent aujourd'hui). Pour chacun, analysez le positionnement, la gamme de prix, les forces et faiblesses perçues, et la présence digitale.</P>
+        <Q>Un marché sans concurrence est souvent un marché sans demande. La concurrence prouve que des clients paient pour ce que vous proposez — votre rôle est de trouver où vous différencier de façon crédible.</Q>
+
+        <H2>La zone de chalandise</H2>
+        <P>Pour toute activité avec une composante locale, la zone de chalandise délimite la zone géographique depuis laquelle vous pouvez attirer des clients. Elle se structure en trois zones concentriques :</P>
+        <UL>
+          <LI><strong>Zone primaire</strong> : 60-70% de vos clients potentiels, haute fréquence, grande proximité</LI>
+          <LI><strong>Zone secondaire</strong> : 20-25% de clients, fréquence plus faible, distance acceptable</LI>
+          <LI><strong>Zone tertiaire</strong> : attraction ponctuelle, événements ou offre très différenciée</LI>
+        </UL>
+        <P>Les délimitations dépendent des isochrones de temps de trajet (5, 10, 20 min selon le mode de transport), des barrières naturelles et des concurrents intercepteurs. Des outils cartographiques permettent d'estimer le potentiel de population dans la zone.</P>
+
+        <H2>L'analyse de la demande</H2>
+        <P>Qui sont vos clients cibles ? Quels sont leurs besoins, comportements et critères de choix ? Cette analyse combine données secondaires (profils sociodémographiques INSEE, études comportementales sectorielles) et données primaires collectées par sondage. Des outils comme <a href="https://www.marketlens.fr" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">MarketLens</a> permettent de créer et analyser des questionnaires en ligne facilement.</P>
+
+        <H2>La synthèse : SWOT et recommandations</H2>
+        <P>L'étude ne s'arrête pas à la collecte. Elle doit déboucher sur une synthèse stratégique : matrice SWOT (Forces / Faiblesses / Opportunités / Menaces), positionnement recommandé et axes de différenciation. Cette synthèse alimentera directement la partie "Analyse du marché" de votre business plan.</P>
+
+        <H2>Accompagnement pour votre étude de marché</H2>
+        <P>Pour un accompagnement sur votre étude de marché — analyse documentaire, zone de chalandise, benchmark ou sondages primaires — <a href="/services/etude-de-marche" className="text-primary underline underline-offset-2">découvrez notre service d'étude de marché</a>. Rapport livré en PDF et slides, France entière.</P>
+      </>
+    ),
+    faq: [
+      { q: "Combien coûte une étude de marché professionnelle ?", a: "Les cabinets spécialisés facturent entre 3 000 et 15 000 € pour une étude complète. Pour les créateurs d'entreprise et les étudiants, un accompagnement externalisé moins coûteux couvre les étapes documentaires et l'analyse de la demande à partir de données primaires collectées avec vos propres outils. Le coût final dépend du périmètre et de la profondeur demandée." },
+      { q: "Une étude de marché peut-elle conclure que le projet n'est pas viable ?", a: "Oui — et c'est l'une de ses fonctions les plus utiles. Une étude qui conclut à un marché trop étroit, une concurrence trop forte ou une demande insuffisante vous évite d'investir du temps et de l'argent dans un projet condamné. Mieux vaut le savoir avant qu'après." },
+      { q: "L'étude de marché est-elle obligatoire pour créer une entreprise ?", a: "Non obligatoire juridiquement, mais requise dans la pratique par la plupart des organismes d'accompagnement (BGE, CCI, France Initiative) et des banques. Un dossier de financement sans étude de marché sérieuse passe rarement. Et même sans financement, c'est un outil indispensable pour créer avec des bases solides." },
+    ],
+  },
+
+  {
+    slug: "enquete-qualitative-quantitative-methode",
+    title: "Sondages et enquêtes : méthode pour les études quantitatives et qualitatives",
+    description: "Comment concevoir et analyser un sondage quantitatif ou une enquête qualitative pour une étude de marché, un mémoire ou un projet professionnel. Méthode complète et erreurs à éviter.",
+    date: "2026-06-09",
+    category: "Études",
+    readingMinutes: 8,
+    cover: "images/generated-cours-particuliers-premium.png",
+    intro: "Un sondage mal conçu produit des données inutilisables. Un entretien qualitatif mal structuré passe à côté de l'essentiel. Que ce soit pour valider un projet d'entreprise, enrichir un mémoire ou mener une enquête RH, la qualité de la collecte conditionne entièrement la qualité des conclusions. Voici la méthode.",
+    body: (
+      <>
+        <H2>Quantitatif ou qualitatif — le choix qui précède tout</H2>
+        <P>Les deux approches ne répondent pas aux mêmes questions. <strong>Le sondage quantitatif mesure</strong> : combien de personnes font X, quelle proportion préfère Y, à quel prix sont-ils prêts à acheter. Il demande suffisamment de répondants (50 minimum pour un usage exploratoire, 200+ pour un résultat représentatif). <strong>L'entretien qualitatif comprend</strong> : pourquoi les gens font X, quelles motivations profondes, quels freins, quels mots ils utilisent pour décrire leur besoin. Dix entretiens bien conduits apportent une richesse qu'un questionnaire ne peut pas capturer.</P>
+        <P>Les meilleures études combinent les deux : le qualitatif génère les bonnes hypothèses, le quantitatif les valide sur un échantillon plus large.</P>
+
+        <H2>Concevoir un questionnaire quantitatif</H2>
+        <P>Les erreurs classiques qui invalident les données :</P>
+        <UL>
+          <LI><strong>Questions suggestives</strong> : "Êtes-vous d'accord que X est important ?" oriente la réponse avant même qu'elle soit donnée.</LI>
+          <LI><strong>Questions doubles</strong> : "Êtes-vous satisfait de la qualité et du prix ?" — deux questions en une, impossible à analyser séparément.</LI>
+          <LI><strong>Modalités incomplètes</strong> : proposer des choix de réponse qui n'épuisent pas toutes les possibilités (toujours prévoir une option "autre" ou "ne sait pas").</LI>
+          <LI><strong>Questionnaire trop long</strong> : au-delà de 15-20 questions, le taux d'abandon grimpe fortement et les réponses de fin sont moins fiables.</LI>
+        </UL>
+        <Q>Règle d'or : chaque question doit avoir un objectif explicite. Si vous ne savez pas pourquoi vous posez une question, supprimez-la. Un questionnaire de 12 questions bien ciblées vaut mieux que 30 questions floues.</Q>
+
+        <H2>Mener un entretien semi-directif</H2>
+        <P>L'entretien semi-directif suit un guide de questions ouvertes — mais reste flexible. Bonnes pratiques :</P>
+        <UL>
+          <LI>Commencer par une question large pour mettre l'interlocuteur à l'aise ("Pouvez-vous me décrire comment vous procédez quand...")</LI>
+          <LI>Relancer sur les éléments inattendus ("Vous avez dit X — pouvez-vous développer ?")</LI>
+          <LI>Éviter systématiquement les questions fermées (oui/non) qui bloquent la conversation</LI>
+          <LI>Enregistrer avec accord plutôt que prendre des notes — vous perdrez la moitié des informations à la main</LI>
+        </UL>
+
+        <H2>Diffuser et collecter les données</H2>
+        <P>Pour un sondage en ligne, des outils comme <a href="https://www.marketlens.fr" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">MarketLens</a> permettent de créer un questionnaire structuré, de le partager par lien ou QR code et d'obtenir directement les tableaux d'analyse. La diffusion dans votre réseau (clients, prospects, communauté en ligne, groupes LinkedIn ou Facebook) reste de votre côté — vous connaissez votre cible mieux que quiconque.</P>
+
+        <H2>Analyser les résultats</H2>
+        <P>Pour le quantitatif : tris à plat (distribution de chaque variable), tris croisés (relation entre deux variables — par exemple, intention d'achat selon la tranche d'âge). Attention à la taille d'échantillon avant de tirer des conclusions sur des sous-groupes. Pour le qualitatif : analyse thématique des verbatims — regroupez les réponses par thèmes récurrents, identifiez les convergences et les divergences.</P>
+
+        <H2>Accompagnement pour vos sondages et enquêtes</H2>
+        <P>Pour concevoir votre questionnaire, analyser vos résultats ou mener des entretiens qualitatifs, <a href="/services/sondages-enquetes" className="text-primary underline underline-offset-2">découvrez notre service de sondages et enquêtes</a> — accès à MarketLens inclus, rapport de résultats commenté, France entière.</P>
+      </>
+    ),
+    faq: [
+      { q: "Combien de répondants faut-il pour un sondage valide ?", a: "Pour une étude exploratoire (mémoire, projet de création), 50 à 100 répondants permettent d'identifier des tendances. Pour une étude représentative d'un marché large, on vise 200 à 500 répondants. Le nombre idéal dépend de la taille de votre cible et du niveau de précision attendu. Un échantillon de 50 bien ciblés vaut souvent mieux que 200 mal recrutés." },
+      { q: "La diffusion du questionnaire est-elle incluse dans votre service ?", a: "La mise en ligne du questionnaire sur MarketLens est incluse. La diffusion dans votre réseau (clients, prospects, réseaux sociaux, association...) reste de votre côté — vous êtes le mieux placé pour atteindre votre cible spécifique. Je vous guide sur les canaux et les techniques de relance." },
+      { q: "Peut-on commander uniquement l'analyse si on a déjà collecté des données ?", a: "Oui, absolument. Si vous avez déjà un fichier de réponses (CSV, Excel, résultats Google Forms, Typeform...), je peux prendre en charge l'analyse statistique et la rédaction du rapport de résultats uniquement." },
+    ],
+  },
+
+  // ---- Mathématiques ----
+  {
+    slug: "derivees-fonctions-terminale-spe-maths",
+    title: "Fonctions dérivées en terminale spé maths : méthode complète et exercices types",
+    description: "Comprendre et maîtriser les fonctions dérivées en terminale spécialité mathématiques : définition, règles de dérivation, tableau de variations, extrema locaux. Méthode et exercices commentés.",
+    date: "2026-06-16",
+    category: "Mathématiques",
+    readingMinutes: 8,
+    cover: "images/generated-maths-tableau.png",
+    intro: "La dérivation est l'un des chapitres fondamentaux de la terminale spécialité mathématiques. Elle conditionne la réussite sur les fonctions, les suites, l'optimisation et les équations différentielles. Voici la méthode pour la maîtriser de fond en comble, avec les pièges classiques que l'on voit le plus souvent en cours particuliers.",
+    body: (
+      <>
+        <H2>Qu'est-ce qu'une dérivée — intuition avant formalisme</H2>
+        <P>La dérivée d'une fonction f en un point x₀ mesure le taux de variation instantané de f en ce point. Concrètement : f'(x₀) donne la pente de la tangente à la courbe de f au point d'abscisse x₀. Quand f'(x₀) {'>'} 0, la fonction monte localement. Quand f'(x₀) {'<'} 0, elle descend. Quand f'(x₀) = 0, on peut être face à un extremum — mais pas nécessairement (voir plus bas).</P>
+        <P>Cette définition intuitive est la clé de tout. Beaucoup d'élèves apprennent les règles de dérivation sans comprendre ce qu'ils calculent — et butent sur les applications parce qu'ils ne voient pas le sens du résultat.</P>
+
+        <H2>Les règles de dérivation à maîtriser en terminale</H2>
+        <P><strong>Fonctions de référence</strong> : (xⁿ)' = nxⁿ⁻¹ · (eˣ)' = eˣ · (ln x)' = 1/x · (sin x)' = cos x · (cos x)' = -sin x</P>
+        <P><strong>Opérations sur les fonctions</strong> :</P>
+        <UL>
+          <LI><strong>Somme</strong> : (u + v)' = u' + v'</LI>
+          <LI><strong>Produit</strong> : (uv)' = u'v + uv' — la plus utilisée, à automatiser absolument</LI>
+          <LI><strong>Quotient</strong> : (u/v)' = (u'v − uv') / v² — attention à l'ordre de la différence</LI>
+          <LI><strong>Composée</strong> : (f∘g)' = g' × f'(g) — la plus redoutée, mais systématique une fois le réflexe acquis</LI>
+        </UL>
+        <Q>Avant de dériver, identifiez la structure de la fonction : somme, produit, quotient ou composée ? La structure dicte la règle. Ne jamais dériver en aveugle.</Q>
+
+        <H2>Le tableau de variations : méthode pas à pas</H2>
+        <P>Le tableau de variations est l'outil central de l'étude de fonction. Méthode :</P>
+        <UL>
+          <LI><strong>1. Calculer f'(x)</strong> sur le domaine de définition de f</LI>
+          <LI><strong>2. Résoudre f'(x) = 0</strong> pour trouver les candidats aux extrema</LI>
+          <LI><strong>3. Étudier le signe de f'(x)</strong> sur chaque intervalle entre les solutions</LI>
+          <LI><strong>4. En déduire les variations de f</strong> : f' positive → f croissante / f' négative → f décroissante</LI>
+          <LI><strong>5. Calculer les images f(x₀)</strong> aux points critiques</LI>
+        </UL>
+        <P>L'erreur classique : confondre "f'(x₀) = 0" et "f admet un extremum en x₀". La dérivée nulle est une condition nécessaire mais pas suffisante — il faut vérifier que le signe de f' change de part et d'autre de x₀ (si f' ne change pas de signe, c'est un point d'inflexion).</P>
+
+        <H2>Les formes de fonctions les plus courantes au bac</H2>
+        <P>En spécialité maths terminale, les fonctions à dériver au bac prennent souvent ces formes :</P>
+        <UL>
+          <LI>f(x) = (ax + b)eᶜˣ — règle du produit + dérivée de la composée de l'exponentielle</LI>
+          <LI>f(x) = (ax² + bx + c) / (dx + e) — règle du quotient</LI>
+          <LI>f(x) = ln(ax² + b) — dérivée de ln(u) avec u' en numérateur</LI>
+          <LI>f(x) = √(ax + b) — dérivée de √u = u' / (2√u)</LI>
+        </UL>
+
+        <H2>Les applications de la dérivation en terminale</H2>
+        <P>La dérivation est mobilisée dans plusieurs contextes du programme :</P>
+        <UL>
+          <LI><strong>Étude de fonctions</strong> : variations, extrema locaux, tangentes</LI>
+          <LI><strong>Optimisation</strong> : maximiser un bénéfice, minimiser un coût, trouver le paramètre optimal</LI>
+          <LI><strong>Suites</strong> : monotonie d'une suite définie par f(n) via le signe de f'</LI>
+          <LI><strong>Équations différentielles</strong> : résoudre y' = ay ou y' = ay + b</LI>
+          <LI><strong>Probabilités</strong> : densité d'une loi normale ou exponentielle</LI>
+        </UL>
+
+        <H2>Cours de maths à Perpignan ou en visio</H2>
+        <P>Si la dérivation — ou d'autres chapitres de terminale spé maths — restent flous, un travail ciblé de quelques séances suffit souvent à tout remettre en place. <a href="/matieres/mathematiques" className="text-primary underline underline-offset-2">Découvrez nos cours de mathématiques à Perpignan</a> — du collège à la prépa HEC, en présentiel dans le 66 ou en visio partout en France.</P>
+      </>
+    ),
+    faq: [
+      { q: "Comment mémoriser toutes les règles de dérivation ?", a: "Par la pratique, pas par cœur. Les règles s'ancrent en les appliquant à des dizaines d'exercices variés. Commencez par les fonctions de référence (polynômes, exponentielle, logarithme), maîtrisez la règle du produit sur des exemples simples, puis attaquez la règle de la composée avec des fonctions du type e^(u) et ln(u). Deux semaines d'exercices quotidiens de 20 minutes sont plus efficaces qu'une session de mémorisation intensive." },
+      { q: "La dérivée d'une somme est-elle toujours la somme des dérivées ?", a: "Oui, la dérivation est linéaire : (u + v)' = u' + v' et (λu)' = λu'. Cette propriété est simple et s'applique sans condition (sur le domaine de définition). Ce n'est en revanche pas le cas pour le produit ou le quotient — erreur très fréquente : (uv)' ≠ u'v'." },
+      { q: "Qu'est-ce qu'un point d'inflexion et comment le trouver ?", a: "Un point d'inflexion est un point où la courbe change de concavité (elle passe de concave à convexe ou inversement). On le trouve en calculant f'' (la dérivée de la dérivée) et en cherchant les points où f'' change de signe. En terminale spé maths, les points d'inflexion apparaissent surtout dans les exercices sur les fonctions à deux paramètres ou les équations différentielles." },
     ],
   },
 ];

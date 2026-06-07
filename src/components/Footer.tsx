@@ -11,6 +11,7 @@ import {
   POSTAL_CODE,
   REGION,
   MATIERES,
+  SERVICES_NAV,
   COMMUNES,
 } from "@/lib/constants";
 
@@ -18,7 +19,7 @@ export default function Footer() {
   return (
     <footer className="bg-slate-900 text-slate-200 mt-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
           <div>
             <div className="flex items-center gap-2 mb-4">
               <span className="inline-block w-2 h-7 bg-primary rounded-sm" aria-hidden />
@@ -28,9 +29,9 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-sm text-slate-400 leading-relaxed">
-              Cours particuliers à Perpignan et dans les Pyrénées-Orientales.
-              Mathématiques, comptabilité, contrôle de gestion, finance —
-              du collège à l'enseignement supérieur.
+              Cours particuliers à Perpignan (maths, compta, gestion, finance) et
+              services d'accompagnement 100% en ligne partout en France :
+              business plan, étude de marché, mémoire, grand oral.
             </p>
           </div>
 
@@ -46,6 +47,24 @@ export default function Footer() {
                     className="text-slate-300 hover:text-secondary transition-colors"
                   >
                     {m.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="text-sm font-semibold uppercase tracking-widest text-white mb-4 font-sans">
+              Services
+            </h3>
+            <ul className="space-y-2 text-sm">
+              {SERVICES_NAV.map((s) => (
+                <li key={s.slug}>
+                  <Link
+                    href={`/services/${s.slug}`}
+                    className="text-slate-300 hover:text-secondary transition-colors"
+                  >
+                    {s.label}
                   </Link>
                 </li>
               ))}

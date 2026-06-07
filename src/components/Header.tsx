@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
 import { Menu, X, Phone, ChevronDown } from "lucide-react";
-import { PHONE_DISPLAY, PHONE_HREF, MATIERES, BRAND } from "@/lib/constants";
+import { PHONE_DISPLAY, PHONE_HREF, MATIERES, SERVICES_NAV, BRAND } from "@/lib/constants";
 
 const navLinks = [
   { href: "/", label: "Accueil" },
@@ -14,6 +14,7 @@ const navLinks = [
 export default function Header() {
   const [open, setOpen] = useState(false);
   const [matOpen, setMatOpen] = useState(false);
+  const [srvOpen, setSrvOpen] = useState(false);
   const [location] = useLocation();
 
   const isActive = (href: string) =>
@@ -73,6 +74,46 @@ export default function Header() {
                 </div>
               )}
             </div>
+            {/* Services dropdown */}
+            <div
+              className="relative"
+              onMouseEnter={() => setSrvOpen(true)}
+              onMouseLeave={() => setSrvOpen(false)}
+            >
+              <button
+                className={`px-3 py-2 text-sm font-medium rounded-md flex items-center gap-1 transition-colors ${location.startsWith("/services") ? "text-primary" : "text-foreground hover:text-primary"}`}
+                onClick={() => setSrvOpen((v) => !v)}
+                aria-expanded={srvOpen}
+                aria-haspopup="true"
+              >
+                Services <ChevronDown className="w-4 h-4" />
+              </button>
+              {srvOpen && (
+                <div className="absolute top-full left-0 pt-2 w-72">
+                  <div className="bg-card border border-border rounded-lg shadow-lg py-2">
+                    <Link
+                      href="/services"
+                      className="block px-4 py-2 text-xs font-semibold text-muted-foreground uppercase tracking-widest hover:bg-accent transition-colors"
+                      onClick={() => setSrvOpen(false)}
+                    >
+                      Tous les services →
+                    </Link>
+                    <div className="h-px bg-border mx-2 mb-1" />
+                    {SERVICES_NAV.map((s) => (
+                      <Link
+                        key={s.slug}
+                        href={`/services/${s.slug}`}
+                        className="block px-4 py-2 text-sm hover:bg-accent transition-colors"
+                        onClick={() => setSrvOpen(false)}
+                      >
+                        {s.label}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
+
             {navLinks.slice(1).map((l) => (
               <Link
                 key={l.href}
@@ -137,6 +178,19 @@ export default function Header() {
                 onClick={() => setOpen(false)}
               >
                 {m.label}
+              </Link>
+            ))}
+            <div className="pt-2 pb-1 px-3 text-xs uppercase tracking-widest text-muted-foreground">
+              Services
+            </div>
+            {SERVICES_NAV.map((s) => (
+              <Link
+                key={s.slug}
+                href={`/services/${s.slug}`}
+                className="block px-3 py-2 rounded-md text-base font-medium text-foreground hover:bg-accent"
+                onClick={() => setOpen(false)}
+              >
+                {s.label}
               </Link>
             ))}
           </div>

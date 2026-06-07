@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { Phone, Award, Users, MapPin, Star, BookOpen, Calculator, TrendingUp, Briefcase, CheckCircle2, Clock } from "lucide-react";
+import { Phone, Award, Users, MapPin, Star, BookOpen, Calculator, TrendingUp, Briefcase, CheckCircle2, Clock, ArrowRight, FileText, BarChart2, BookMarked, Mic2, Globe, ClipboardList } from "lucide-react";
 import Layout from "@/components/Layout";
 import { PrimaryCallButton, SecondaryButton, CtaBand } from "@/components/CallCTA";
 import SectionHeading from "@/components/SectionHeading";
@@ -8,6 +8,7 @@ import { useSeo, breadcrumbsLd, faqLd } from "@/hooks/useSeo";
 import { homeSeo, localBusinessLd } from "@/lib/seo-presets";
 import { PHONE_DISPLAY, PRICE_HOURLY, COMMUNES, MATIERES } from "@/lib/constants";
 import { POSTS } from "@/content/posts";
+import { SERVICES } from "@/content/services";
 
 const subjectIcons: Record<string, any> = {
   mathematiques: Calculator,
@@ -25,6 +26,15 @@ const subjectIntros: Record<string, string> = {
     "Coûts complets, partiels, ABC, budgets, tableaux de bord. Pour BTS, DCG, BUT GEA, écoles de commerce.",
   finance:
     "Analyse financière, ratios, choix d'investissement, finance d'entreprise. Étudiants ESC, master, pros.",
+};
+
+const serviceIconsMap: Record<string, any> = {
+  "business-plan": FileText,
+  "previsionnel-financier": BarChart2,
+  "memoire": BookMarked,
+  "grand-oral": Mic2,
+  "etude-de-marche": Globe,
+  "sondages-enquetes": ClipboardList,
 };
 
 const testimonials = [
@@ -215,6 +225,45 @@ export default function HomePage() {
               </Link>
             );
           })}
+        </div>
+      </section>
+
+      {/* SERVICES */}
+      <section className="py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <SectionHeading
+            eyebrow="Services · France entière"
+            title="Accompagnement et études de marché"
+            subtitle="Business plan, prévisionnel financier, mémoire, grand oral, étude de marché, sondages — 100% en ligne, pour toute la France."
+          />
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {SERVICES.map((s) => {
+              const Icon = serviceIconsMap[s.slug];
+              return (
+                <Link
+                  key={s.slug}
+                  href={`/services/${s.slug}`}
+                  className="group bg-card border border-border rounded-xl p-6 hover:border-primary hover:shadow-md transition-all"
+                >
+                  <div className="flex items-start gap-4 mb-3">
+                    <div className="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-primary transition-colors">
+                      <Icon className="w-5 h-5 text-primary group-hover:text-primary-foreground" />
+                    </div>
+                    <div className="flex-1">
+                      <div className="text-xs text-muted-foreground font-medium mb-0.5">{s.category}</div>
+                      <h3 className="font-serif text-lg font-semibold text-foreground group-hover:text-primary transition-colors">{s.shortTitle}</h3>
+                    </div>
+                  </div>
+                  <p className="text-sm text-muted-foreground leading-relaxed line-clamp-2">{s.tagline}</p>
+                </Link>
+              );
+            })}
+          </div>
+          <div className="mt-8 text-center">
+            <Link href="/services" className="inline-flex items-center gap-2 px-5 py-2.5 bg-primary text-primary-foreground rounded-lg text-sm font-semibold hover:bg-primary/90 transition-colors">
+              Voir tous les services <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
         </div>
       </section>
 
